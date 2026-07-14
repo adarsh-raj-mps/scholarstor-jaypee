@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE urlrewrite PUBLIC "-//tuckey.org//DTD UrlRewrite 4.0//EN" "http://www.tuckey.org/res/dtds/urlrewrite4.0.dtd">
+
+<urlrewrite default-match-type="wildcard">
+	<!-- Override default validation.js from WebWork -->
+	<rule match-type="regex">
+		<from>^.*/struts/css_xhtml/validation.js$</from>
+		<to>/template/css_xhtml/validation.js</to>
+	</rule>
+	
+	<!-- <rule>
+    	<from>^/paymentGateway</from>
+    	<run class="com.mps.webapp.servlet.PaymentServlet" method="doPost" />
+    </rule> -->
+		
+	<!-- Add rules here for anything that shouldn't be served up by Struts. -->
+	<rule>
+		<from>/userMasqueradeLogin</from>
+		<to>/userMasqueradeLogin</to>
+	</rule>
+	<rule>
+		<from>/userMasqueradeLogout</from>
+		<to>/userMasqueradeLogout</to>
+	</rule>
+
+	<rule>
+		<from>/masqueradefailure</from>
+		<to>/masqueradefailure.action</to>
+	</rule>
+
+	<rule>
+		<from>/masqueradeSuccessLogin</from>
+		<to>/masqueradeSuccessLogin.action</to>
+	</rule>
+	<rule>
+		<from>/action/ssostart</from>
+		<to>/ssoStart.action</to>
+	</rule>
+	<rule>
+		<from>shibbolethFailure</from>
+		<to>/shibbolethFailure.action</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/masquerade/(.*)$</from>
+		<to>/masquerade.action?jrCode=$1</to>
+	</rule>
+
+	<!-- START - Add to Favorite rules -->
+	<rule match-type="regex">
+		<from>^/addToFavourites/book/(.*)$</from>
+		<to last="true">/addBookToFavourites.action?videoId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/addToFavourites/video/(.*)$</from>
+		<to last="true">/addVideoToFavourites.action?videoId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/addToFavourites/journal/(.*)$</from>
+		<to last="true">/addJournalToFavourite.action?videoId=$1</to>
+	</rule>
+	
+	<!-- END - Add to Favorite rules-->
+
+	<rule match-type="regex">
+		<from>^/newsFeature/(.*)$</from>
+		<to>/newsAction.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/page/(.*)$</from>
+		<to>/staticContentDisplay.action?key=$1</to>
+	</rule>
+	
+	 <rule match-type="regex">
+		<from>^/termAndCondition/(.*)$</from>
+		<to>/termAndCondition.action?key=$1</to>
+	</rule> 
+	
+	<rule match-type="regex">
+		<from>^/journalPage/Contact-Us$</from>
+		<to last="true">/journalContactUs.action</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/journalPage/(.*)$</from>
+		<to>/journalHomeStaticPageContent.action?key=$1</to>
+	</rule>
+	
+<!-- 	<rule match-type="regex">
+    	<from>^/searchJournalAction/(.*)/(.*)$</from>
+	    <to >/searchAction.action?jCode=$1&amp;searchTerm=$2</to>
+    </rule> -->
+
+	<!-- <rule match-type="regex">
+		<from>^/search/(.*)/(.*)/(.*)$</from>
+		<to>/searchAction.action?key=$1&amp;jrcode=$2&amp;searchTerm=$3</to>
+	</rule> -->
+
+	<rule match-type="regex">
+		<from>^/secure</from>
+		<to>/shibboleth.action</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/Shibboleth.sso/Login</from>
+		<to>/shibboleth.action</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/action/ssostart</from>
+		<to>/ssostart.action</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/ealerts/(.*)/(.*)$</from>
+		<to>/ealertSignUp.action?jid=$1&amp;key=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/archive/(.*)/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jid=$1&amp;jVolume=$2&amp;jIssue=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/showMetrics/(.*)$</from>
+		<to>/showMetrics.action?doi=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/archives/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jid=$1&amp;jVolume=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ln/(.*)$</from>
+		<to>/home.action?request_locale=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/subscribe/(.*)$</from>
+		<to>/userSubscribe.action?jcode=$1</to>
+	</rule>
+	
+	
+	
+	<rule match-type="regex">
+		<from>^/journalLogin/(.*)$</from>
+		<to>/authenticate.action?jcode=$1&amp;journalFlag=true</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/journalLogin$</from>
+		<to>/authenticate.action?journalFlag=true</to>
+	</rule>
+	
+	
+	<rule match-type="regex">
+		<from>^/showCart/(.*)$</from>
+		<to>/showCart.action?jrCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/addToCart/article/(.*)$</from>
+		<to last="true">/addToCart.action?type=Article&amp;article=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/addToCart/journal/(.*)$</from>
+		<to last="true">/addToCart.action?type=Journal&amp;article=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/addToCart/book/(.*)$</from>
+		<to last="true">/addToCart.action?type=Article&amp;isbn=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/addToCart/chapter/(.*)$</from>
+		<to last="true">/addToCart.action?type=Article&amp;chapterId=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/addToCart/(.*)$</from>
+		<to>/addToCart.action?article=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/deleteFromCart/(.*)/(.*)$</from>
+		<to>/deleteFromCart.action?shoppingCartId=$1&amp;jrCode=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/deleteFromCart/(.*)$</from>
+		<to>/deleteFromCart.action?shoppingCartId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/removeFromCart/(.*)/(.*)$</from>
+		<to>/removeFromCart.action?shoppingCartId=$1&amp;jid=$2</to>	
+	</rule>
+	<rule match-type="regex">
+		<from>^/proceedToCheckout/(.*)$</from>
+		<to>/proceedToCheckout.action?jrCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/proceedToCheckout$</from>
+		<to>/proceedToCheckout.action</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/redirectToPaymentGateway/(.*)$</from>
+		<to>/redirectToPaymentGateway.action?jrCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/redirectToPaymentGateway$</from>
+		<to>/redirectToPaymentGateway.action</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/showJournalMetrics/(.*)$</from>
+		<to>/showJournalMetrics.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/subjectCategory/(.*)$</from>
+		<to>/subjectCategory.action?searchKey=$1&amp;keywordOpt=subject&amp;searchOpt=phrase</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/doi/abs/(.*)$</from>
+		<to>/renderArticle.action?doi=$1&amp;path=abstract</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/doi/full/(.*)$</from>
+		<to>/renderArticle.action?doi=$1&amp;path=fulltext</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/doi/pdfreader/(.*)$</from>
+		<to last="true">/pdfReader.action?doi=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/doi/pdf/(.*)/article/(.*)$</from>
+		<to>/renderSearchArticlePdfReader.action?jCode=$1&amp;doi=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/doi/pdf/(.*)$</from>
+		<to>/renderArticlePdf.action?doi=$1</to>
+	</rule>
+	<!-- <rule match-type="regex">
+		<from>^/doi/(.*)/pdf/(.*)$</from>
+		<to>/renderArticlePdf.action?jrCode=$1&amp;doi=$2</to>
+	</rule> -->
+ <rule match-type="regex">
+		<from>^/doi/(.*)/pdf/(.*)$</from>
+		<to>/renderJArticlePdf.action?jrCode=$1&amp;doi=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/doi/aop-pdf/(.*)$</from>
+		<to type="forward">/renderArticlePdf.action?doi=$1&amp;aop=true</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/doifull/(.*)$</from>
+		<to>/articleFull.action?articleId=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/(.*)/doi/(.*)$</from>
+		<to>/renderArticle.action?jCode=$1&amp;articleId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/(.*)/doifull/(.*)$</from>
+		<to>/articleFull.action?jCode=$1&amp;articleId=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/articles/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jPubId=$1&amp;jid=$2</to>
+	</rule>
+	<!-- Start Cipla Journal toc  -->
+	<rule match-type="regex">
+		<from>^/toc/(.*)/(.*)/(.*)/(.*)$</from>
+		<to>/ciplaPublicationArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3&amp;isCiplaUser=$4</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/toc/(.*)/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/asa/(.*)/(.*)/(.*)$</from>
+		<to>/accessstatsArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3</to>
+	</rule>	
+	<!-- Starts Jaypee Digital Journal All Issues  -->
+	<!-- Start Cipla Journal toc  -->
+	<rule match-type="regex">
+		<from>^/jtoc/(.*)/(.*)/(.*)/(.*)$</from>
+		<to>/ciplaPagePublicationArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3&amp;isCiplaUser=$4</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/jtoc/(.*)/(.*)/(.*)$</from>
+		<to>/jaypeePublicationArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/jasa/(.*)/(.*)/(.*)$</from>
+		<to>/jaypeeAccessstatsArticles.action?jCode=$1&amp;vol=$2&amp;issue=$3</to>
+	</rule>	
+	<!-- Ends Jaypee Digital Journal All Issues  -->
+	
+	<!-- Start Journal Specific Rules -->
+	<rule match-type="regex">
+		<from>^/journals/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/journals.action?category=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journals/(.*)/(.*)/(.*)$</from>
+		<to last="true">/journals.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/publications/(.*)/(.*)$</from>
+		<to>/publications.action?category=$1&amp;pageNo=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/publications/(.*)$</from>
+		<to>/publications.action?category=$1&amp;pageNo=1</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/editorialBoard/(.*)$</from>
+		<to>/editorialBoard.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/articleBoard/(.*)/(.*)/(.*)$</from>
+		<to>/articleBoard.action?jCode=$1&amp;vol=$2&amp;issue=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/jEditorialBoard/(.*)$</from>
+		<to>/jaypeeEditorialBoard.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/manuscriptTrack/(.*)$</from>
+		<to>/manuscriptTrack.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/manuscriptTrackDetail/(.*)/(.*)$</from>
+		<to>/manuscriptTrackDetail.action?manuscriptId=$1&amp;jCode=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/invoice/(.*)$</from>
+		<to>/invoice.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/reprints/(.*)$</from>
+		<to>/reprints.action?jCode=$1&amp;page=reprint</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/hardcopy/(.*)$</from>
+		<to>/reprints.action?jCode=$1&amp;page=hardcopy</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/rights/(.*)$</from>
+		<to>/rights.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)/page/purchaseForm/(.*)$</from>
+		<to last="true">/purchaseForm.action?jCode=$1&amp;doi=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/journal/(.*)/page/Contact-Us$</from>
+		<to last="true">/journalContactUs.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/(.*)/page/(.*)$</from>
+		<to last="true">/journalStaticPage.action?jCode=$1&amp;page=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/(.*)/aop/(.*)$</from>
+		<to last="true">/publicationOnlineArticles.action?jCode=$1&amp;page=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/aop/(.*)/(.*)$</from>
+		<to last="true">/aheadOfPrintArticles.action?jCode=$1&amp;pageNo=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/journal/(.*)/aop$</from>
+		<to last="true">/publicationOnlineArticles.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)/mostDownloadedArticles$</from>
+		<to last="true">/mostDownloadedArticles.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)/(.*)/full$</from>
+		<to last="true">/renderArticle.action?jCode=$1&amp;articleUrl=$2&amp;path=full</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)/(.*)/abs$</from>
+		<to last="true">/renderArticle.action?jCode=$1&amp;articleUrl=$2&amp;path=abs</to>
+	</rule>
+
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)/(.*)$</from>
+		<to last="true">/renderArticle.action?jCode=$1&amp;articleUrl=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journal/(.*)$</from>
+		<to>/publicationArticles.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/journalDetails/(.*)$</from>
+		<to>/publicationDetails.action?jCode=$1</to>
+	</rule>
+	
+	<!-- Abstract Article -->
+	<rule match-type="regex">
+		<from>^/abstractArticleContentBrowse/(.*)/(.*)/(.*)/(.*)/(.*)/(.*)/(.*)$</from>
+		<to>/abstractArticleContentBrowse.action?jCode=$1&amp;jid=$2&amp;art_volume=$3&amp;art_issue=$4&amp;id=$5&amp;flag=$6&amp;documentType=$7&amp;</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/searchAbstractArticle/(.*)/(.*)/(.*)/(.*)/(.*)/(.*)$</from>
+		<to>/abstractArticleContentBrowse.action?jCode=$1&amp;art_volume=$2&amp;art_issue=$3&amp;id=$4&amp;flag=$5&amp;documentType=$6&amp;</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/absOnline/aop/(.*)/(.*)/(.*)$</from>
+		<to last="true">/aheadOfPrintArticlesBrowse.action?jCode=$1&amp;flag=$2&amp;pageNo=$3</to>
+	</rule>
+	
+	<!--  <rule match-type="regex">
+		<from>^/journalVideo/(.*)/(.*)$</from>
+		<to last="true">/journalRelatedVideoDetails.action?jCode=$1&amp;videoId=$2</to>
+	</rule>-->
+	<rule match-type="regex">
+		<from>^/isbn/pdf/(.*)/(.*)$</from>
+		<to>/renderBookPdf.action?isbn=$1&amp;reviewType=$2</to>
+	</rule>
+	
+	<!-- End Journal Specific rules -->
+
+<!-- 
+	<rule match-type="regex">
+		<from>^/lov/(.*)/(.*)$</from>
+		<to last="true">/archiveArticleByVolume.action?jCode=$1&amp;volumeNo=$2</to>
+	</rule> 
+	
+	<rule match-type="regex">
+		<from>^/lov/(.*)$</from>
+		<to last="true">/archiveArticleByVolume.action?jCode=$1</to>
+	</rule>
+-->
+	<rule match-type="regex">
+		<from>^/lov/(.*)/(.*)$</from>
+		<to last="true">/archiveArticle.action?jCode=$1&amp;pageNo=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/lov/(.*)$</from>
+		<to last="true">/archiveArticle.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/jov/(.*)/(.*)$</from>
+		<to last="true">/archiveAllArticle.action?jCode=$1&amp;pageNo=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/jov/(.*)$</from>
+		<to last="true">/archiveAllArticle.action?jCode=$1</to>
+	</rule>
+	
+	<!-- new action configuration for journal flow -->
+	<rule match-type="regex">
+		<from>^/browseJournal/(.*)$</from>
+		<to last="true">/browseSpecificJournal.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+
+		<from>^/ciplaBrowseJournal/(.*)$</from>
+		<to last="true">/ciplaBrowseJournal.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/browseLockedJournal/(.*)/article/(.*)$</from>
+		<to last="true">/articleAbstract.action?jCode=$1&amp;articleId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/lockedJournalVideo/(.*)/(.*)$</from>
+		<to last="true">/lockedJournalVideo.action?jCode=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/proceeding/(.*)$</from>
+		<to>/proceedingDetails.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/newsFeature/(.*)$</from>
+		<to>/newsAction.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/accessStatus</from>
+		<to>/debug.jsp</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/fullTextPage/(.*)$</from>
+		<to>/fullTextPage.action?articleId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/absPage/(.*)$</from>
+		<to>/absPage.action?articleId=$1</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/ealerts/(.*)/(.*)$</from>
+		<to>/ealertSignUp.action?jid=$1&amp;key=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/archive/(.*)/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jid=$1&amp;jVolume=$2&amp;jIssue=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/showMetrics/(.*)$</from>
+		<to>/showMetrics.action?articleId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/archives/(.*)/(.*)$</from>
+		<to>/publicationArticles.action?jid=$1&amp;jVolume=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ln/(.*)$</from>
+		<to>/home.action?request_locale=$1</to>
+	</rule>
+	 
+	<!-- Collection URL rewrite rules -->
+	<rule match-type="regex">
+		<from>^/collection/(.*)$</from>
+		<to last="true">/collectionDetails.action?collectionCode=$1</to>
+	</rule>
+	
+	<!-- VIDEO URL rewrite rules -->
+	<rule match-type="regex">
+		<from>^/videoListings/(.*)/(.*)/(.*)$</from>
+		<to last="true">/videoListings.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/video/(.*)/(.*)$</from>
+		<to last="true">/videoDetails.action?isbn=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/journalVideo/(.*)/(.*)$</from>
+		<to last="true">/journalVideoDetails.action?jCode=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/jaypeeJournalVideo/(.*)/(.*)$</from>
+		<to last="true">/jaypeeJournalVideoDetails.action?jCode=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+
+		<from>^/ciplaJournalVideo/(.*)/(.*)$</from>
+		<to last="true">/ciplaJournalVideoDetails.action?jCode=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/ciplaVideo/(.*)/(.*)$</from>
+		<to last="true">/ciplaVideoDetails.action?isbn=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/showVideo/(.*)/(.*)$</from>
+		<to last="true">/renderVideo.action?isbn=$1&amp;videoId=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/showSelectedJournalVideo/(.*)/(.*)$</from>
+		<to last="true">/renderSelectedJournalVideo.action?jCode=$1&amp;videoId=$2amp</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/showJournalVideo/(.*)/(.*)$</from>
+		<to last="true">/renderJournalVideo.action?jCode=$1&amp;videoId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/showCiplaVideo/(.*)/(.*)$</from>
+		<to last="true">/renderCiplaVideo.action?isbn=$1&amp;videoId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/downloadVideo/(.*)/(.*)$</from>
+		<to last="true">/downloadVideo.action?isbn=$1&amp;videoId=$2&amp;download=Y</to>
+	</rule>
+	<!-- SCHOLARSTOR-1264 -->
+	<rule match-type="regex">
+		<from>^/journalDownloadVideo/(.*)/(.*)$</from>
+		<to last="true">/journalDownloadVideo.action?jCode=$1&amp;videoId=$2&amp;download=Y</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/videos/(.*)/(.*)$</from>
+		<to last="true">/videoAtlas.action?page=$1&amp;items=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/videoAtlas/(.*)$</from>
+		<to last="true">/videoAtlasDetails.action?isbn=$1</to>
+	</rule>
+	
+	<!-- Book URL rewrite rules -->
+	<rule match-type="regex">
+		<from>^/bookSeries/(.*)$</from>
+		<to last="true">/seriesBooks.action?collectionId=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/ciplaBooksSeries/(.*)$</from>
+		<to last="true">/ciplaBooksSeriesBooks.action?collectionId=$1</to>
+	    </rule>
+	
+	<rule match-type="regex">
+		<from>^/books/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/books.action?category=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/books/(.*)/(.*)/(.*)$</from>
+		<to last="true">/books.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/ciplaBooks/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaBooks.action?category=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/ciplaBooks/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaBooks.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/book/epub/download/(.*)$</from>
+		<to last="true">/downloadBookEpub.action?isbn=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/book/epub/download/(.*)$</from>
+		<to last="true">/downloadBookEpub.action?isbn=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/book/epub/(.*)$</from>
+		<to last="true">/ePubReader.action?isbn=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/book/(.*)/chapter/(.*)$</from>
+		<to last="true">/chapterDetails.action?isbn=$1&amp;chapterNo=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaBooks/(.*)/chapter/(.*)$</from>
+		<to last="true">/ciplaBooksChapterDetails.action?isbn=$1&amp;chapterNo=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/book/toc/(.*)$</from>
+		<to last="true">/chapterTOC.action?isbn=$1&amp;vol=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/book/(.*)$</from>
+		<to last="true">/bookDetails.action?isbn=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaBooks/(.*)$</from>
+		<to last="true">/ciplaBooksDetail.action?isbn=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/download/pdf/chapter/(.*)$</from>
+		<to last="true">/downloadChapterPdf.action?chapterId=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/eReader/chapter/(.*)/(.*)$</from>
+		<to last="true">/chapterReader.action?isbn=$1&amp;chapterNo=$2</to>
+	</rule>
+
+	
+	<rule match-type="regex">
+		<from>^/eReader/page/(.*)/(.*)$</from>
+		<to last="true">/chapterReader.action?isbn=$1&amp;pageNo=$2</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/ciplaEReader/chapter/(.*)/(.*)$</from>
+		<to last="true">/ciplaChapterReader.action?isbn=$1&amp;chapterNo=$2</to>
+	</rule>
+	
+	
+	<rule match-type="regex">
+		<from>^/ciplaEReader/page/(.*)/(.*)$</from>
+		<to last="true">/ciplaChapterReader.action?isbn=$1&amp;pageNo=$2</to>
+	</rule>
+   
+
+	<rule match-type="regex">
+		<from>^/bookReview/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/bookReview.action?reviewType=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/bookReview/(.*)/(.*)/(.*)$</from>
+		<to last="true">/bookReview.action?reviewType=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+
+
+	<rule match-type="regex">
+		<from>^/newsRating/(.*)$</from>
+		<to>/singleNews.action?nid=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/feeds/(.*)$</from>
+		<to>/rssFeed.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/kbartMetadata/(.*)$</from>
+		<to>/kbartMetadata.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/subscribe/(.*)$</from>
+		<to>/userSubscribe.action?jcode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/deleteFromCart/(.*)/(.*)$</from>
+		<to>/deleteFromCart.action?artifactType=$1&amp;id=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/secureCheckOut/(.*)$</from>
+		<to>/secureCheckOut.action?jCode=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/redirectToPaymentGateway</from>
+		<to>/redirectToPaymentGateway.action</to>
+	</rule>
+	<!-- Shibboleth and Token pair mapping -->
+	<rule match-type="regex">
+		<from>^/shibbolethLogin/(.*)$</from>
+		<to>/shibbolethLogin.action?jrCode=$1</to>
+	</rule>
+	
+	<!--  MCQ's -->
+	<rule match-type="regex">
+		<from>^/mcq/(.*)$</from>
+		<to>/mcqsByCategory.action?category=$1</to>
+	</rule>
+	
+	
+	<rule match-type="regex">
+		<from>^/mcqSelection/([^/]+)/([^/]+)$</from>
+    <to>/quesSelection.action?categoryId=$1&amp;specialityId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+    <from>^/examInstructions/([^/]+)/([^/]+)/([^/]+)$</from>
+    <to>/examInstructions.action?categoryId=$1&amp;specialityId=$2&amp;numberOfQues=$3</to>
+    </rule>
+	
+	<rule match-type="regex">
+    <from>^/mcqExam/([^/]+)/([^/]+)/([^/]+)$</from>
+    <to>/mcqQuestion.action?categoryId=$1&amp;specialityId=$2&amp;numberOfQues=$3</to>
+    </rule>
+	
+	<rule match-type="regex">
+    <from>^/mcqExamInstitute/([^/]+)/([^/]+)/([^/]+)$</from>
+    <to>/institutesMcqQuestion.action?categoryId=$1&amp;specialityId=$2&amp;numberOfQues=$3</to>
+    </rule>
+	
+	<rule match-type="regex">
+		<from>^/mcqCiplaSelection/([^/]+)/([^/]+)$</from>
+		<to>/ciplaQuesSelection.action?categoryId=$1&amp;specialityId=$2</to>
+	</rule>
+	<!-- Cipla MCQ's -->
+	<rule match-type="regex">
+		<from>^/mcqSelectionCipla/(.*)$</from>
+		<to>/ciplaQuesSelection.action?specialityId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaMcqExam/([^/]+)/([^/]+)/([^/]+)$</from>
+		<to>/ciplaMcqQuestion?categoryId=$1&amp;specialityId=$2&amp;numberOfQues=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/pairTokenLogin/(.*)$</from>
+		<to>/pairTokenLogin.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/instlogin/(.*)$</from>
+		<to>/instlogin.action?jCode=$1</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/doi/(\d+.+.*)$</from>
+		<to last="true">/renderArticle.action?doi=$1&amp;redirect=yes</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/sessionLogout/(.*)$</from>
+		<to>/sessionLogout.action</to>
+	</rule>
+
+	<rule match-type="regex">
+		<from>^/api/(.*)$</from>
+		<to last="true">/api/$1</to>
+	</rule>	
+	
+	<rule match-type="regex">
+		<from>^/citation/(.*)/(.*)$</from>
+		<to last="true">/articleCitation.action?format=$1&amp;articleId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/chapterCitation/(.*)/(.*)$</from>
+		<to last="true">/chapterCitation.action?format=$1&amp;chapterId=$2</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/subscribeJournal/(.*)$</from>
+		<to>/subscribeJournal.action?jCode=$1</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/partners/(.*)$</from>
+		<to>/partners.action?countryCode=$1</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/caseList/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/caseList.action?taxonomyId=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/oscesList/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/oscesList.action?taxonomyId=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/caseList/(.*)/(.*)/(.*)$</from>
+		<to last="true">/caseList.action?taxonomyId=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/oscesList/(.*)/(.*)/(.*)$</from>
+		<to last="true">/oscesList.action?taxonomyId=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/caseDetail/(.*)/(.*)/(.*)$</from>
+		<to last="true">/caseDetails.action?isbn=$1&amp;id=$2&amp;bookId=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+	<from>^/oscesDetail/(.*)/(.*)/(.*)$</from>
+		<to last="true">/oscesDetails.action?isbn=$1&amp;id=$2&amp;bookId=$3</to>
+	</rule>
+	
+	<!-- Cipla  -->
+	<rule match-type="regex">
+		<from>^/ciplaCaseList/(.*)/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaCaseList.action?taxonomyId=$1&amp;page=$2&amp;items=$3&amp;sortBy=$4</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/ciplaCaseList/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaCaseList.action?taxonomyId=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	
+	<rule match-type="regex">
+		<from>^/ciplaCaseDetail/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaCaseDetails.action?isbn=$1&amp;id=$2&amp;bookId=$3</to>
+	</rule>
+	<!-- Paypal successIntegration -->
+	<rule match-type="regex">
+		<from>^/paymentSuccess/(.*)/(.*)/(.*)/(.*)$</from>
+		<to>/paymentSuccess.action?jCode=$1&amp;orderId=$2&amp;paymentId=$3&amp;payerID=$4</to>
+	</rule>
+	<!-- Paypal cancel Integration -->
+	<rule match-type="regex">
+		<from>^/cancelOrder/(.*)$</from>
+		<to>/cancelOrder.action?jCode=$1</to>
+	</rule>
+	
+	<!-- Librarian -->
+	<rule match-type="regex">
+		<from>^/ContentList/ContentFilter</from>
+		<to last="true">/contentList.action</to>
+	</rule>
+   <!--  <rule match-type="regex">
+		<from>^/v2/api-docs(.*)$</from>
+		<to last="true">/v2/api-docs</to>
+	</rule>	
+    <rule match-type="regex">
+		<from>^/swagger(.*)$</from>
+		<to last="true">/swagger-ui.html</to>
+ 	</rule>	 -->
+    <!-- Cipla Configuration  -->
+    <rule match-type="regex">
+		<from>^/ciplaJournals/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaJournals.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaVideoes/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaVideoes.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaVideoListings/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaVideoListings.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaVideo/(.*)/(.*)$</from>
+		<to last="true">/ciplaVideoDetails.action?isbn=$1&amp;videoId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaVideoAtlasDetail/(.*)$</from>
+		<to last="true">/ciplaVideoAtlasDetails.action?isbn=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/ciplaVideoAtlas/(.*)/(.*)/(.*)$</from>
+		<to last="true">/ciplaVideoAtlas.action?category=$1&amp;page=$2&amp;items=$3</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/PDFs/(.*)$</from>
+		<to last="true">/downloadSubscription.action?category=$1</to>
+	</rule>
+<!-- Image Bank  -->
+<rule match-type="regex">
+		<from>^/ciplaImageBank</from>
+		<to>/ciplaImageBank.action</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/imagebankSelection/(.*)$</from>
+		<to>/imageBankBook.action?specialityId=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/imageBook/(.*)$</from>
+		<to last="true">/imageBookDetails.action?isbn=$1</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/abstractArticleContentBrowse/(.*)/(.*)/JPD/fullText$</from>
+		<to>/fullHtmlText.action?jCode=$1&amp;articleId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/abstractArticleContentBrowse/(.*)/(.*)/JPJ/fullText$</from>
+		<to>/fullHtmlText.action?jCode=$1&amp;articleId=$2</to>
+	</rule>
+	<rule match-type="regex">
+		<from>^/guidermNews/(.*)$</from>
+		<to>/guidermNews.action?newsId=$1</to>
+	</rule>
+
+	<!-- Struts -->
+	<rule match-type="regex">
+		<from>^([^?]*)/([^?/\.]+)(\?.*)?$</from>
+		<to last="true">$1/$2.action$3</to>
+	</rule>
+	<outbound-rule match-type="regex">
+		<from>^(.*)\.action(\?.*)?$</from>
+		<to>$1$2</to>
+	</outbound-rule>
+
+</urlrewrite>

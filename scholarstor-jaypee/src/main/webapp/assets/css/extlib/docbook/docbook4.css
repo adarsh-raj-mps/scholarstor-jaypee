@@ -1,0 +1,377 @@
+/*START a link Color */
+.XSLTViewArea .section a, .XSLTViewArea .chapter a {
+  text-decoration: none;
+  color: #0ca5bd;
+  word-wrap: break-word;
+}
+/*END a link Color */
+
+/*START main container */
+.XSLTViewArea{
+  background: #fff;
+  height: 100%;
+  position: relative;
+  -moz-box-shadow: 0 0 12px #999;
+  -webkit-box-shadow: 0 0 12px #999;
+  box-shadow: 0 0 12px #999;
+  width: 100%;
+  padding: 2rem 5rem;
+  display: block;
+}
+/*END main container */
+
+/*START top section block */
+.XSLTViewArea  .sectionBlock {
+  padding: 2rem 1rem;
+  border-top: 1px solid #7d3b7d;
+  border-bottom: 1px solid #7d3b7d;
+  margin-bottom: 4rem;
+  text-transform: uppercase;
+	text-align:center;
+  font-size: 2.5rem;
+	/* font-family: 'Varela Round', sans-serif; */
+}
+
+.XSLTViewArea .sectionBlock .pageNumbers {
+	display: none;
+}
+
+.XSLTViewArea .part .sectionpara ul {
+	list-style: none;
+	margin-bottom: 4rem;
+}
+
+.XSLTViewArea .part .sectionpara ul li {
+	line-height: 22px;
+}
+/*END top section block */
+	
+/* main chapter heading */
+.XSLTViewArea .chapterTitle, .XSLTViewArea .chapterNoLabelTitle {
+	color:#484747;
+  min-height: 80px;
+	font-weight:500; 
+	font-size:26px;
+	/* font-family: 'Varela Round', sans-serif; */
+	background:#f0daf1;
+  position: relative;
+  border-bottom: solid 1px #873e89;
+  width: 100%;
+  text-transform: capitalize;
+  padding-right: 184px;
+  padding-left: 5px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.XSLTViewArea .chapterNoLabelTitle {
+	padding-right: 5px;
+}
+
+.fulltextData .XSLTViewArea .chapter .chheadertable  .chapterlabel {
+  position: absolute;
+  right: 0;
+	color:#ffffff; 
+  height: 100%;
+	font-weight:500;
+	font-size:28px;
+	text-align:center;
+	padding:0px 2px;
+	background-color:#873e89;
+  line-height: 80px;
+  top: 0;
+  padding: 0 10px;
+  align-items: center;
+    display: flex;
+
+}
+/*END  main chapter heading */
+
+/* Sub heading */
+ 
+
+.XSLTViewArea .reftable .sectionTitle {
+	padding: 4px;
+color: #843a87;
+text-transform: uppercase;
+display: inline-block;
+font-size: 1.2rem;
+}
+
+.XSLTViewArea .sectionTitle .titleSpan {
+	padding:4px;
+	background-color:#843a87;
+	color:#ffffff;
+  text-transform: uppercase;
+  display: inline-block;
+  font-size: 1.2rem;
+	/* font-family: 'Varela Round', sans-serif; */
+ margin-top: 20px;
+margin-bottom: 10px;
+}
+.XSLTViewArea .sectionTitle span.titleSpan:empty{
+	display:none;
+}
+.XSLTViewArea .psubchapter {
+	color: #843a87;
+	font-size: 1.5rem;
+	margin-top: 3rem;
+	text-align: center;
+	font-weight: bold;
+}
+/* Sub heading */
+	
+/*START toc css for chapter */
+.XSLTViewArea .tocstyle{
+    width: 100%;
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 16px;
+    
+   /*  font-family: 'Varela Round', sans-serif; */
+    background-color: #f1f2f3;
+    margin-bottom: 24px;
+    text-align: left;
+    border: solid 1px #c0c0c0;
+    box-shadow: 0px 2px 6px #8e8f90;
+}
+.XSLTViewArea .tocHeader{
+    background-color: #d6d6d6;
+    text-align: center;
+    height: 24px;
+}
+.XSLTViewArea .tocBody{
+padding: 6px;
+}
+.XSLTViewArea .tocBody ul{
+	list-style:none;
+}
+
+/*START blockquotestyle css */
+.XSLTViewArea .blockquotestyle {
+  background: #f4f4f4;
+  border-left: 4px solid #843a87;
+  margin: 30px 0;
+  padding: 20px;
+	font-size: 16px;
+}
+	
+.XSLTViewArea .blockquotestyle em {
+	font-style:italic;
+  color: #7a7a7a;
+}
+	
+.XSLTViewArea .blockquotestyle .alignright {
+  text-align: right;
+  font-size: 12px;
+}
+/*END blockquotestyle css */
+	
+/* page number css START */
+.XSLTViewArea .pageNumbers {
+  display: block;
+	width:100%;
+  position: relative;
+}
+
+.XSLTViewArea .bottomPageLast, .XSLTViewArea .bottomPage, .XSLTViewArea .bottomPageEnd {
+  position: absolute;
+  right: 0;
+  margin-right: -40px;
+  bottom: 2px;
+  background: #0ca5bd;
+  box-shadow: 2px 2px 4px #888888;
+	font-size: 14px;
+  border: 1px solid #c0c0c0;
+  color: #ffffff !important;
+  font-weight: normal;
+  padding: 4px 5px 2px 5px;
+  line-height: 16px;
+  text-indent: initial;
+}
+/* page number css END */
+
+/* figure css START */
+.XSLTViewArea .figureDiv {
+    /* border: 1px solid #dee2e6; */
+  border-radius: .25rem;
+  padding: .25rem;
+  margin: 10px 0;
+    width:100%;
+	text-align:center;
+}
+
+.XSLTViewArea .figlabel {
+	color: #7D3B7D
+}
+
+.XSLTViewArea .zoomimage {
+	width: 18px;
+	vertical-align: top;
+}
+
+.XSLTViewArea .tablestyle .all tr td .figtable img.figure {
+	max-width: 110px;
+}
+
+.XSLTViewArea .figureData {
+	text-align: center;
+	font-size: 12px;
+}
+/* figure css END */
+	
+/* Table css START */
+.XSLTViewArea .tablestyle {
+  box-shadow: 0px 0px 4px #888888;
+  margin: 20px 0;
+	width:100%;
+}
+
+.XSLTViewArea .all {
+    width:100%;
+margin: 10px auto;
+}
+
+.XSLTViewArea .tablestyle .all {
+	margin: 0 auto;
+	width: 100%;
+}
+
+.XSLTViewArea .all tr td .informalfigtable .figureImage {
+	text-align: center;
+}
+
+.XSLTViewArea .all th, .XSLTViewArea .all td {
+  padding: 6px;
+  border: 1px solid #ccc;
+	text-align:left;
+	font-size: 12px;
+}
+	
+.XSLTViewArea .tableheading {
+	font-size: 16px;
+  color: #fff;
+    padding: 4px;
+  background: #78387a;
+  text-align:center;
+  margin: 0px 0 0 0;
+  display:block
+}
+
+.XSLTViewArea .all th {
+  background: #eee;
+	font-weight:bold;
+}
+
+.XSLTViewArea .tablestyle>tbody>tr>td {
+	padding: 0;
+}
+/* END of table Css */
+
+/* Bullets Css START */
+.XSLTViewArea .chapter ul {
+	margin-left: 18px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.XSLTViewArea .chapter ul li {
+	line-height: 22px;
+}
+
+.XSLTViewArea .chapter ul li ul {
+	margin-top: 0;
+	margin-bottom: 10px;
+}
+/* Bullets Css END */
+
+/*START chapter  info at top */
+.XSLTViewArea .chapterinfo {
+	text-align: right;
+	margin-top: 3rem;
+	font-size: 0.9rem;
+}
+
+.XSLTViewArea .authorNameInfo {
+	margin-top: 10px;
+	font-weight: bold;
+	font-size: 1rem;
+}
+
+.XSLTViewArea .chapterinfo .affiliationnormal {
+	font-weight: bold;
+	display: block;
+	font-size: 12px;
+	font-style: italic;
+	margin-top: 5px;
+}
+
+.XSLTViewArea .chparaindent {
+	text-indent: 50px;
+	margin-top: 10px;
+}
+
+/* footnote css START*/
+.XSLTViewArea .footNote {
+	background: #f9f9f9;
+	padding: 10px 20px;
+	color: #8c8a8a;
+}
+
+.XSLTViewArea .chapter .footNote {
+	margin-top: 10px;
+}
+
+.XSLTViewArea .chapter .footNote ~ .footNote {
+	margin-bottom: 10px;
+	margin-top: 0px;
+	padding-top: 0;
+}
+
+/* refrence css */
+.XSLTViewArea .referenceTitle {
+	font-size: 18px;
+	/* font-family: 'Varela Round', sans-serif; */
+font-weight: 500;
+padding-bottom: 20px;
+padding-top: 28px;
+	text-align: left;
+}
+
+.XSLTViewArea .reflist, .reflist li {
+padding:0;
+margin-left: 8px;
+    margin-bottom: 0.6rem;
+}
+
+.XSLTViewArea .reflist li {
+    text-align: left;
+    font-size: 13px;
+    line-height: 16px;
+    color: #2D2D2D;
+	/* font-family: 'Varela Round', sans-serif; */
+}
+
+
+ /*START side bar css */
+.XSLTViewArea .sidebar .sidebarTitle {
+    margin: 0 -10px;
+    background: #b182b1;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+@media only screen and (max-width: 575px) {
+	.XSLTViewArea .chapterTitle, .XSLTViewArea .chapterNoLabelTitle{font-size:15px;padding-right:105px;}
+	.fulltextData .XSLTViewArea .chapter .chheadertable .chapterlabel{font-size:16px;}
+.mw-50{max-width:90%;}
+}
+
+@media only screen and (max-width: 992px) {
+	.XSLTViewArea{padding:2rem}
+	.XSLTViewArea .bottomPageLast, .XSLTViewArea .bottomPage, .XSLTViewArea .bottomPageEnd{margin-right: -26px;}
+	.XSLTViewArea .chapter  ol{padding-left:20px;}
+	.ml-6{margin-left:0;}
+}

@@ -1,0 +1,528 @@
+/* --------------- Page setup ------------------------ */
+#article1-body p, .body p {
+	margin-bottom: 16px;
+}
+
+.main-title, .section-title {
+	 
+	font-size: 1.125em;
+	line-height: 1.6em;
+	letter-spacing: -.01em;
+	color: #8b438e;
+	margin-top: 4px;
+	margin-bottom: 10px
+}
+
+div.centered {
+	text-align: center
+}
+
+div.table {
+	display: table
+}
+
+div.metadata.table {
+	width: 100%
+}
+/*div.row { display: table-row }*/
+div.cell {
+	display: table-cell;
+	padding-left: 0.25em;
+	padding-right: 0.25em
+}
+
+div.metadata div.cell {
+	vertical-align: top
+}
+
+div.two-column div.cell {
+	width: 50%
+}
+
+div.one-column div.cell.spanning {
+	width: 100%
+}
+
+div.metadata-group {
+	margin-top: 0.5em;
+	font-size: 75%
+}
+
+div.metadata-group>p, div.metadata-group>div {
+	margin-top: 0.5em
+}
+
+div.metadata-area * {
+	margin: 0em
+}
+
+div.metadata-chunk {
+	margin-left: 1em
+}
+
+div.branding {
+	text-align: center
+}
+
+div.document-title-notes {
+	text-align: center;
+	width: 60%;
+	margin-left: auto;
+	margin-right: auto
+}
+
+div.footnote {
+	font-size: 90%;
+	border-bottom: 1px solid #919599;
+	width: 100%;
+	padding-bottom:5px;
+	margin-bottom: 16px;
+}
+div.footnote p{margin-bottom:0px !important;margin-top: 13px;letter-spacing: 0em;line-height:1.5em;}
+div.footnote p:first-child{font-family: 'Roboto';}
+
+/* rules */
+hr.part-rule {
+	border: thin solid #f2f3f3;
+	width: 100%;
+	margin-top: 1em;
+	margin-bottom: 1em;
+}
+
+hr.section-rule {
+	border: thin dotted black;
+	width: 50%;
+	margin-top: 1em;
+	margin-bottom: 1em;
+}
+
+/* superior numbers that are cross-references */
+.xref {
+	color: red;
+}
+
+/* generated text */
+.generated {
+	color: gray;
+}
+
+.warning, tex-math {
+	font-size: 80%;
+}
+
+.warning {
+	color: red
+}
+
+.tex-math {
+	color: green
+}
+
+.data {
+	color: black;
+}
+
+.formula {
+	font-size: 90%
+}
+
+/* --------------- Titling levels -------------------- */
+.document-title {
+	/* text-align: center; */
+	
+}
+
+/* callout titles appear in a left column (table cell)
+   opposite what they head */
+.callout-title {
+	text-align: right;
+	margin-top: 0.5em;
+	margin-right: 1em;
+	font-size: 140%
+}
+
+div.section, div.back-section {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em
+}
+
+div.panel {
+	border: 0px solid #f2f3f3;
+	margin: 10px 0;
+	padding: 10px;
+	box-shadow: 0 0;
+	/* background: rgba(239, 239, 239, 0.18); */
+	border-radius: 0;
+}
+
+.timeout-panel {
+	border-top: 3px solid #8b438e;
+	margin: 16px 30px;
+	background-color: #f4e5ec;
+	letter-spacing: 0em;
+	color: #121212;
+	padding: 13px;
+	clear:both;
+}
+
+.boxed-text-panel, .chem-struct-wrap-panel {
+	border-top: 3px solid #00a490;
+	margin: 16px 0;
+	background-color: #edf5f3;
+	letter-spacing: 0em;
+	color: #121212;
+	padding: 13px;
+	width: 100%;
+    float: left;
+    word-wrap: break-word;
+}
+
+.boxed-text-panel  .section {
+	margin-top: 0;
+}
+
+.boxed-text-panel  .table-wrap-panel, .boxed-text-panel  .fig-panel, .boxed-text-panel  .table-wrap-panel, .boxed-text-panel  .fig-panel, .boxed-text-panel  .img-no-label-panel {
+	border-top: 0;
+}
+
+.boxed-text-panel .section p{float:left;width:100%;}
+
+.img-panel {
+	clear: both;
+	position: relative;
+	padding: 16px 0px 0px 0px;
+	text-align: center;
+}
+
+.img-panel img {
+	max-width: 100%;
+	margin-bottom: 13px;
+}
+
+.img-no-label-panel, .img-no-label-panel {
+	padding: 16px 0px 0px 0px;
+	margin-bottom: 16px !important;
+}
+
+.img-no-label-panel>.img-panel {
+	padding: 0px;
+}
+
+.fig-panel, .table-wrap-panel, .fig-panel, .table-wrap-panel , .img-no-label-panel {
+	border-top: 3px solid #8b438e;
+	padding-top: 6px;
+	margin-top:20px;
+}
+
+.fig-panel>h5.label, .table-wrap-panel>h5.label, .fig-panel>h5.label, .table-wrap-panel>h5.label {
+	padding-top: 0px;
+}
+
+.fig-panel>.img-panel, .table-wrap-panel>.img-panel {
+	border-bottom: 0px;
+	padding: 0;
+	text-align: center;
+}
+
+.fig-panel>.img-panel > img {
+	cursor:pointer;
+}
+
+.table-wrap-panel p, .table-wrap-panel ul, .table-wrap-panel ol, .table-wrap-panel dl, .table-wrap-panel hr, .table-wrap-panel form, .table-wrap-panel .table-responsive, .table-wrap-panel blockquote, .table-wrap-panel pre {
+	margin-bottom: 1em;
+}
+
+.table-wrap-panel p, .table-wrap-panel ul, .table-wrap-panel ol, .table-wrap-panel dl, .table-wrap-panel hr, .table-wrap-panel form, .table-wrap-panel .table-responsive, .table-wrap-panel blockquote, .table-wrap-panel pre {
+	margin-bottom: 1em;
+}
+
+.table-wrap-panel>.caption{
+	text-align:left;
+}
+
+.table-wrap-panel thead th, .table-wrap-panel thead th{
+	font-size: 1em;
+	line-height: 1.5em;
+	letter-spacing: 0em;
+	color: #121212;		
+	padding: 5px;
+	background-color: #f4e4f5;
+}
+
+.table-wrap-panel tbody td, .table-wrap-panel tbody td{
+	font-size: 1em;
+	line-height: 1.5em;
+	letter-spacing: 0em;
+	color: #121212;		
+	padding: 5px !important;
+}
+
+/* 
+Commented to add margin at bottom of image in table-wrap-panel 
+.table-wrap-panel>.img-panel img {
+	margin-bottom: 0;
+} */
+
+.table-wrap-foot > .fn-group > .footnote >p{
+	font-family: 'Roboto';
+	 
+	font-size: 0.95em;
+	line-height: 1.5em;
+	letter-spacing: 0em;
+	color: #121212;		
+}
+
+.attrib {
+	margin-bottom: 0 !important;
+	padding: 0;
+	font-size: 15px;
+	line-height: 1.5em;
+	letter-spacing: 0em;
+	color: #121212;
+	text-align: center;
+	border-bottom: 1px solid #919599;
+}
+
+.maxImgwidth {
+	float: left;
+	padding-top: 6px !important;
+	margin: 0 15px 0px 0;
+}
+
+.maxImgwidth img {
+	margin-bottom: 0px !important;
+}
+
+#article1-footer {
+	clear: both;
+}
+
+div.fig, .disp-formula {
+	padding: 20px;
+	border: 1px solid #919599;
+}
+
+/* div.blockquote {
+	font-size: 90%;
+	margin-left: 1em;
+	margin-right: 1em;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+	border-left: 5px solid;
+	color:#ECEAE6;
+} */
+div.blockquote {
+	font-size: 90%;
+	margin:0;
+	border-left: 5px solid #ECEAE6;
+	color:#ECEAE6;
+	margin-top:4px;margin-bottom:20px;
+	padding-left:40px;padding-right:40px;
+	width:100%;float:left;
+}
+div.blockquote p{font-size: 1.25em;line-height:1.6em; letter-spacing:-.01em;color:#8b438e;}
+div.blockquote p i{display:block;color:#808080; font-family: 'Roboto';font-style:normal}
+div.blockquote p.first{font-size: 1.25em;line-height:1.6em; letter-spacing:-.01em;color:#8b438e;}
+div.blockquote p:last-child{margin-bottom:0px !important;}
+div.blockquote > .maxImgwidth{padding-top:0 !important;}
+
+div.caption {
+	margin-top: 0;
+	margin-bottom: 0.5em;
+	text-align:center;
+}
+div.caption p{text-align:center;}
+
+div.speech {
+	margin-left: 1em;
+	margin-right: 1em;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em
+}
+
+div.verse-group {
+	margin-left: 1em;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em
+}
+
+div.verse-group div.verse-group {
+	margin-left: 1em;
+	margin-top: 0em;
+	margin-bottom: 0em
+}
+
+div.note {
+	margin-top: 0em;
+	margin-left: 1em;
+	font-size: 85%
+}
+
+.ref-label {
+	margin-top: 0em;
+	vertical-align: top
+}
+
+.ref-content {
+	margin-top: 0em;
+	padding-left: 0.25em
+}
+
+h4.subsection-title, h3.title {
+	font-family: "Roboto", sans-serif;
+	font-size: 18px;
+	line-height: 1.6em;
+	letter-spacing: 0em;
+	color: #121212
+}
+
+h5.label {
+	font-family: 'Roboto', sans-serif;
+	margin-top: 0em;
+	margin-bottom: 0em;
+	padding-left: 0;
+	color: #121212;
+	line-height: 1.6em;
+	letter-spacing: 0em;
+	font-size: 18px;
+	font-weight: normal;
+}
+
+/*p { margin-top: 0.5em; margin-bottom: 0em }*/
+p.first {
+	margin-top: 0em
+}
+
+p.verse-line, p.citation {
+	margin-top: 0em;
+	margin-bottom: 0em;
+	margin-left: 2em;
+	text-indent: -2em
+}
+
+p.address-line {
+	margin-top: 0em;
+	margin-bottom: 0em;
+	margin-left: 2em
+}
+
+div.def-list {
+	border-spacing: 0.25em
+}
+
+div.def-list div.cell {
+	vertical-align: top;
+	border-bottom: thin solid #f2f3f3;
+	padding-bottom: 0.5em
+}
+
+div.def-list div.def-list-head {
+	text-align: left
+}
+
+.overline {
+	text-decoration: overline;
+}
+
+div.list ul {
+	list-style: none;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+div.list ul li {
+	margin-left: 25px;
+	margin-bottom: 10px;
+	position: relative;
+	word-wrap: break-word;
+}
+
+div.list ul li p{float:none;position:relative}
+
+div.list ul li span.label {
+	position: absolute;
+	left: -30px;
+	color: #000;
+	top: 5px;
+}
+
+.table-wrap.panel {
+	background: transparent
+}
+
+.bold-metadata-entry {
+	font-weight: bold;
+}
+.product-row{width:100%;float:left;}
+.product-row .img-panel{margin-bottom:15px;margin-right:20px;}
+.product-metadata-title{font-family: 'Roboto'; font-size: 20px; color:#121212; }
+.product-metadata{line-height: 1.2em;margin-bottom:5px;}
+.product-metadata label{margin-right:10px;margin-bottom:0;}
+.product-left-cell {float:left;margin-right:5px;vertical-align: top;width:30%}
+.product-right-cell {float:left;vertical-align: top;width:68%}
+
+.product-row .bold-metadata-entry{line-height: 1.2em;margin-bottom:10px;}
+
+
+/* For new style of figures and tables start */    
+.fig-panel .img-panel, .table-wrap-panel .img-panel, .img-no-label-panel .img-panel{
+	border-bottom: 0px;
+	padding: 0;
+	text-align: left;
+	position:relative;
+}
+
+.fig-panel .img-panel #zoom-icon-div, .table-wrap-panel .img-panel #zoom-icon-div, .img-no-label-panel .img-panel #zoom-icon-div {
+    background: url(../../../img/zoom-image.svg) no-repeat center center;
+    width: 46px;
+    height:46px;
+    position: absolute;
+    left: 25px;
+    bottom: 50%;
+    margin-bottom:-23px;
+    cursor: pointer;
+}
+
+.fig-panel .img-panel:after, .table-wrap-panel .img-panel:after, .img-no-label-panel .img-panel:after{
+  	content: "Click on image to enlarge";
+    position: absolute;
+    left: 110px;
+    bottom: 4%;
+}
+.fig-panel .img-panel > img, .table-wrap-panel .img-panel > img, .img-no-label-panel .img-panel > img {
+	cursor:pointer;
+	width:100px;
+} 
+
+.fig-panel .caption, .table-wrap-panel >.caption, .img-no-label-panel .caption{
+	text-align:left !important;
+}
+
+.fig-panel .attrib, .table-wrap-panel .attrib, .img-no-label-panel .attrib{
+	text-align: left;
+}
+/* For new style end */ 
+
+/* ---------------- End ------------------------------ */
+@media only screen and (max-width: 480px) {
+	.maxImgwidth {
+		width: 100%;
+		text-align: center;
+	}
+	.product-left-cell { width:100%}
+	.product-right-cell { width:100%;margin-bottom:20px;}
+}
+
+@media screen and (min-width: 481px) and (max-width: 639px) {
+	.maxImgwidth {
+		width: 100%;
+		text-align: center;
+	}
+	.product-left-cell { width:100%}
+	.product-right-cell { width:100%;margin-bottom:20px;}
+}
+
+.table-wrap-panel, .fig-panel{background:#fbfbfb;padding:10px;margin-bottom:10px;} 
+.table-wrap-panel table{width:100%;}
+.table-wrap-panel tr td, .table-wrap-panel tr th{border:1px solid #f5f5f5;}
+.table-wrap-panel p.first{font-size: 1.25em;line-height:1.6em; letter-spacing:-.01em;color:#8b438e;}

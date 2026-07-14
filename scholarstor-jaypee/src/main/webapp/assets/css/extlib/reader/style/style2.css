@@ -1,0 +1,25 @@
+/* @import url('https://fonts.googleapis.com/css?family=Muli:400,600,700|Oswald'); */
+@import url('https://fonts.googleapis.com/css?family=Alegreya:400,500,700|Oswald&subset=cyrillic,latin-ext,vietnamese');
+
+    /* 
+    font-family: 'Muli', sans-serif;
+    font-family: 'Oswald', sans-serif; 
+    
+    
+    font-family: 'Oswald', sans-serif;
+    font-family: 'Alegreya', serif;
+
+    */
+    
+     /* reader.css START */
+ body {font-family: 'Alegreya', serif;line-height: normal;}
+ h1, h2, h3, h4, h5 {font-family: 'Oswald', sans-serif;}
+.XSLTFrontViewArea  .titlepage h1.title, .fulltextData .chapter > .titlepage h2.title{ font-family: 'Alegreya', serif;}
+
+/* reader.css END */
+
+ /* docbook4.css START */
+ .sectionBlock, .chapterTitle, .chapterNoLabelTitle, .tocstyle, .referenceTitle, .reflist li, .chapterTitle, .chapterNoLabelTitle {font-family: 'Oswald', sans-serif;}
+ .sectionTitle .titleSpan, .sectionTitle {font-family: 'Oswald', sans-serif;}
+ /* docbook4.css END */
+

@@ -1,0 +1,7 @@
+package com.mps.common.enums;
+
+public enum SolrSearchType {
+
+	SIMPLE, ADVANCED, BOOLEAN, SUBJECT, KEYWORD, AUTHOR, PUBYEAR, SUBJECTCATEGORY, TYPE, DOCUMENTTYPE, OPENURL;
+
+}

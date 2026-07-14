@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+	http://www.springframework.org/schema/beans/spring-beans.xsd">
+	
+	<bean id="adminInterceptor" class="com.mps.common.webapp.interceptor.UserRoleAuthorizationInterceptor">
+		<property name="authorizedRoles" value="ROLE_READER" />
+	</bean>
+	<bean id="accessDeniedInterceptor" class="com.mps.common.webapp.interceptor.AccessDeniedInterceptor" />
+	<bean id="authenticationInterceptor" class="com.mps.common.webapp.interceptor.AuthenticationInterceptor"/>
+	<bean id="accessCheckInterceptor" class="com.mps.journal.webapp.interceptor.AccessCheckInterceptor" />
+	
+	<bean id="signupAction" class="com.mps.common.webapp.action.SignupAction" scope="prototype">
+		<property name="userManager" ref="userManager" />
+		<property name="roleManager" ref="roleManager" />
+		<property name="mailEngine" ref="mailEngine" />
+		<property name="mailMessage" ref="mailMessage" />
+		<property name="templateName" value="accountCreated.ftl" />
+	</bean>
+	<!-- add registration action by binod -->
+	<bean id="registrationAction" class="com.mps.common.webapp.action.RegistrationAction" scope="prototype">
+		<property name="userManager" ref="userManager" />
+		<property name="roleManager" ref="roleManager" />
+		<property name="mailEngine" ref="mailEngine" />
+		<property name="mailMessage" ref="mailMessage" />
+		<property name="templateName" value="accountCreated.ftl" />
+	</bean>
+	<bean id="userAction" class="com.mps.common.webapp.action.UserAction" scope="prototype">
+		<property name="userManager" ref="userManager" />
+		<property name="roleManager" ref="roleManager" />
+	</bean>
+	<bean id="passwordHintAction" class="com.mps.common.webapp.action.PasswordHintAction" scope="prototype">
+		<property name="userManager" ref="userManager" />
+		<property name="mailEngine" ref="mailEngine" />
+		<property name="mailMessage" ref="mailMessage" />
+		<property name="templateName" value="forgotPassword.ftl" />
+	</bean>
+	
+	<bean id="contactUsAction" class="com.mps.common.webapp.action.ContactUsAction" scope="prototype">
+		<property name="mailEngine" ref="mailEngine" />
+		<property name="mailMessage" ref="mailMessage" />
+		<property name="templateName" value="contactUs.ftl" />
+	</bean>
+	
+	<bean id="mailEngine" class="com.mps.common.util.MailEngine">
+		<property name="freeMarkerConfiguration" ref="freeMarkerConfiguration"/>
+	</bean>
+	
+	<bean id="freeMarkerConfiguration" class="org.springframework.ui.freemarker.FreeMarkerConfigurationFactoryBean"> 
+		<property name="templateLoaderPath" value="/WEB-INF/classes/"/> 
+	</bean>
+ 	
+ 	<!-- 
+	<bean id="freeMarkerConfiguration" class="freemarker.template.Configuration" factory-bean="freeMarkerConfigurationFactory" factory-method="createConfiguration" />
+	
+	<bean id="freeMarkerConfigurationFactory" class="org.springframework.ui.freemarker.FreeMarkerConfigurationFactoryBean">
+		<property name="templateLoaderPath" value="classpath:/" />
+		<property name="preferFileSystemAccess" value="false" />
+	</bean>
+	-->
+</beans>

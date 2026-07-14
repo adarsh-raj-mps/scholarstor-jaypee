@@ -1,0 +1,20 @@
+ 
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,500,700|Varela+Round');
+@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro');
+    /* 
+    font-family: 'Source Sans Pro', sans-serif;
+    font-family: 'Varela Round', sans-serif;
+     font-family: 'Roboto', sans-serif;
+     */
+ 
+ /* reader.css START */
+ body {font-family: 'Roboto', sans-serif;}
+ h1, h2, h3, h4, h5 {font-family: 'Source Sans Pro', sans-serif;}
+.XSLTFrontViewArea  .titlepage h1.title, .fulltextData .chapter > .titlepage h2.title{ font-family: 'Varela Round', sans-serif;}
+
+/* reader.css END */
+
+ /* docbook4.css START */
+ .sectionBlock, .chapterTitle, .chapterNoLabelTitle, .tocstyle, .referenceTitle, .reflist li, .chapterTitle, .chapterNoLabelTitle {font-family: 'Varela Round', sans-serif;}
+ .sectionTitle .titleSpan, .sectionTitle {font-family: 'Source Sans Pro', sans-serif; }
+ /* docbook4.css END */

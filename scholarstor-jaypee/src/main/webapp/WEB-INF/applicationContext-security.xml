@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/security" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xmlns:beans="http://www.springframework.org/schema/beans"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+	http://www.springframework.org/schema/beans/spring-beans.xsd 
+	http://www.springframework.org/schema/security 
+	http://www.springframework.org/schema/security/spring-security.xsd">
+	
+	
+    <http pattern="/**/img/**" security="none" />
+    <http pattern="/**/css/**" security="none" />
+    <http pattern="/**/js/**" security="none" />
+    <http pattern="/**/pdfviewer/**" security="none" />
+    <http pattern="/**/api/**" security="none" />
+     <!--  
+    <http pattern="/**/swagger-resources/**" security="none" />
+     <http pattern="/swagger-ui.html" security="none" />
+    <http pattern="/**/v2/**" security="none" />
+    -->
+    
+	<!--
+    <http auto-config="true" pattern="/social/signin*" use-expressions="false" disable-url-rewriting="false">
+	 	<intercept-url pattern="/social/signin* "/>
+	 	<custom-filter after="FIRST" ref="socialAuthFilter" />
+	</http> 
+	-->
+
+	<http auto-config="true" pattern="/userMasquerade*" use-expressions="false" disable-url-rewriting="true">
+		<intercept-url pattern="/userMasqueradeLogin*" access="ROLE_CS,ROLE_READER,ROLE_INSR" />
+		<intercept-url pattern="/userMasquerade*" access="ROLE_CS,ROLE_READER,ROLE_INSR" />
+		<custom-filter after="FILTER_SECURITY_INTERCEPTOR" ref="switchUserFilter" />
+	</http> 
+    <!--  <http auto-config="true" pattern="/ciplaHome*" use-expressions="false" disable-url-rewriting="false" authentication-manager-ref="appControlAuthenticationManager">
+     <headers disabled="true" />
+	<csrf disabled="true" />
+     <intercept-url pattern="/ciplaHome*" access="ROLE_ANONYMOUS,ROLE_READER" />
+	       <custom-filter position="PRE_AUTH_FILTER" ref="preAuthFilter" />
+     </http> -->
+ 
+<!-- <http auto-config="true" pattern="/ciplaGetAccessLogin*" use-expressions="false" disable-url-rewriting="false" authentication-manager-ref="appControlAuthenticationManager">
+     <headers disabled="true" />
+	<csrf disabled="true" />
+     <intercept-url pattern="/ciplaGetAccessLogin*" access="ROLE_ANONYMOUS,ROLE_READER" />
+	       <custom-filter position="PRE_AUTH_FILTER" ref="preAuthFilter" />
+     </http> -->
+    <http auto-config="true" use-expressions="false" disable-url-rewriting="false" authentication-manager-ref="UserAuthentication">
+    	<headers disabled="true"/>
+    	<csrf disabled="true"/>
+    	<intercept-url pattern="/authenticate" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+    	<intercept-url pattern="/login" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/signup*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/saveSignup*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/saveUser*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+         <!--  <intercept-url pattern="/myAccount*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/myAccount/*" access="ROLE_SA,ROLE_READER,ROLE_INSR" /> -->
+        <intercept-url pattern="/logout*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        
+        <intercept-url pattern="/showCart*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/addToCart*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/deleteFromCart*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/secureCheckOut*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/redirectToPaymentGateway*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/makePayment*" access="ROLE_SA,ROLE_READER,ROLE_INSR"  />
+        <intercept-url pattern="/showSubscriptions*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/showOrder*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        
+        <!-- <intercept-url pattern="/pdfReader*" access="ROLE_SA,ROLE_READER,ROLE_INSR" /> -->
+        <!-- <intercept-url pattern="/videoDetails*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/renderVideo*" access="ROLE_SA,ROLE_READER,ROLE_INSR" /> -->
+        
+        <intercept-url pattern="/saveNotes*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/deleteNotes*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/saveAnnotation*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/deleteAnnotation*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        
+        <intercept-url pattern="/addBookToFavourites*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/saveSearchResult*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/examInstructions*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <intercept-url pattern="/mcqQuestion*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+          <intercept-url pattern="/subscribedContent*" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+		<intercept-url pattern="/masqueradeSuccessLogin*" access="ROLE_CS,ROLE_SA,ROLE_READER,ROLE_INSR"  />
+		<intercept-url pattern="/masquerade*" access="ROLE_CS,ROLE_PREVIOUS_ADMINISTRATOR"/>
+		<intercept-url pattern="/userMasqueradeLogin*" access="ROLE_CS,ROLE_READER,ROLE_INSR,ROLE_PREVIOUS_ADMINISTRATOR" />
+		<intercept-url pattern="/userMasquerade*" access="ROLE_CS,ROLE_READER,ROLE_INSR,ROLE_PREVIOUS_ADMINISTRATOR" />
+      	<intercept-url pattern="/**/*.action*" access="ROLE_ANONYMOUS,ROLE_SA,ROLE_READER,ROLE_INSR" />
+        
+  
+        <form-login login-page="/authenticate"
+        	login-processing-url="/securityCheck.action"
+        	authentication-failure-url="/authenticate?error=true"
+        	username-parameter="username"
+            password-parameter="password"
+        	authentication-success-handler-ref="loginSuccessHandler"/>
+        <logout logout-url="/logout"/>
+        <remember-me user-service-ref="userDao" key="e37f4b31-0c45-11dd-bd0b-0800200c9a66" />
+    </http>
+	
+	
+	
+	
+	
+	
+	<beans:bean id="switchUserFilter" class="org.springframework.security.web.authentication.switchuser.SwitchUserFilter">
+		<beans:property name="userDetailsService" ref="switchUserServiceImpl" />
+		<beans:property name="switchUserUrl" value="/userMasqueradeLogin" />
+		<beans:property name="exitUserUrl" value="/userMasqueradeLogout" />
+		
+		<beans:property name="targetUrl" value="/masqueradeSuccessLogin" />
+		<beans:property name="switchFailureUrl" value="/masqueradefailure" />
+	</beans:bean>
+	
+	<beans:bean id="preAuthFilter" class="com.mps.common.webapp.filter.RestPreAuthenticationFilter">
+	    <beans:property name="checkForPrincipalChanges" value="true" />
+		<beans:property   name="authenticationManager" ref="appControlAuthenticationManager" />
+	</beans:bean>
+	     <authentication-manager alias="appControlAuthenticationManager" id="appControlAuthenticationManager">
+			<authentication-provider ref="preAuthenticationProvider" />
+		</authentication-manager>
+	
+	<beans:bean id="preAuthenticationProvider" class="org.springframework.security.web.authentication.preauth.PreAuthenticatedAuthenticationProvider">
+		<beans:property name="preAuthenticatedUserDetailsService" ref="userDetailServiceImpl" />
+	</beans:bean>
+	
+	<beans:bean id="switchUserServiceImpl" class="com.mps.common.authentication.SwitchUserServiceImpl" />
+
+
+		
+
+ 
+    <authentication-manager alias="UserAuthentication" id="UserAuthentication">
+        <authentication-provider user-service-ref="userDao">
+        	<password-encoder ref="passwordEncoder"/>
+        </authentication-provider>
+      
+    </authentication-manager>
+    
+	<beans:bean id="passwordEncoder" class="org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder"/>
+    <global-method-security>
+        <protect-pointcut expression="execution(* *..service.UserManager.getUsers(..))" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+        <protect-pointcut expression="execution(* *..service.UserManager.removeUser(..))" access="ROLE_SA,ROLE_READER,ROLE_INSR" />
+    </global-method-security>
+    <beans:bean id="loginSuccessHandler" class="com.mps.common.webapp.filter.LoginSuccessHandler"/>
+	<beans:bean id="AccessDeniedHandler" class="com.mps.common.webapp.filter.AccessDeniedHandler"/>
+	<beans:bean id="userDetailServiceImpl" class="com.mps.common.service.webservice.UserDetailServiceImpl" />
+    <!-- <beans:bean id="socialAuthFilter" class="com.mps.common.webapp.filter.SocialAuthenticationValidateFilter"/> -->
+</beans:beans>
+
+

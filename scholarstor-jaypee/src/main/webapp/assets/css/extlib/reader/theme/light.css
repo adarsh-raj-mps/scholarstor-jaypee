@@ -1,0 +1,446 @@
+/* START theme color css for docbook4 */
+.section a, .chapter a {
+	color: #0ca5bd;
+}
+
+.XSLTViewArea {
+	background: #fff;
+	-moz-box-shadow: 0 0 12px #999;
+	-webkit-box-shadow: 0 0 12px #999;
+	box-shadow: 0 0 12px #999;
+}
+
+.sectionBlock {
+	border-top: 1px solid #7d3b7d;
+	border-bottom: 1px solid #7d3b7d;
+}
+
+.chapterTitle, .chapterNoLabelTitle {
+	background: #f0daf1;
+	border-bottom: solid 1px #873e89;
+	color: #484747;
+}
+
+.fulltextData .chapter .chheadertable  .chapterlabel {
+	color: #ffffff;
+	background-color: #873e89;
+}
+
+.reftable .sectionTitle {
+	color: #843a87;
+}
+.sectionTitle{border-bottom:1px solid #ccc;}
+.sectionBlock .sectionTitle{border-bottom:0;}
+.sectionTitle .titleSpan {
+	 border-left: 31px solid #7d3b7d;
+	color: #000;
+}
+
+.psubchapter {
+	color: #843a87;
+}
+
+.tocstyle {
+	background-color: #f1f2f3;
+	border: solid 1px #c0c0c0;
+	box-shadow: 0px 2px 6px #8e8f90;
+}
+
+.tocHeader {
+	background-color: #d6d6d6;
+}
+
+.blockquotestyle {
+	background: #f4f4f4;
+	border-left: 4px solid #843a87;
+}
+
+.blockquotestyle em {
+	color: #7a7a7a;
+}
+
+.bottomPageLast, .bottomPage, .bottomPageEnd {
+	background: #0ca5bd;
+	box-shadow: 2px 2px 4px #888888;
+	border: 1px solid #c0c0c0;
+	color: #ffffff !important;
+}
+
+.figlabel {
+	color: #7D3B7D
+}
+
+.tablestyle {
+	box-shadow: 0px 0px 4px #888888;
+}
+
+.all th, .all td {
+	border: 1px solid #ccc;
+}
+
+.tableheading {
+	color: #fff;
+	background: #78387a;
+}
+
+.all th {
+	background: #eee;
+}
+
+.footNote {
+	background: #f9f9f9;
+	color: #8c8a8a;
+}
+.sidebar .footNote {
+	background: none;
+	color: #000;
+}
+
+.reflist li {
+	color: #2D2D2D;
+}
+
+.sidebar .sidebarTitle {
+	background: #843a87;
+	color: #fff;
+}
+
+.dropdown-item.active, .dropdown-item:active {
+	background-color: #984398;
+}
+/* END theme color css */
+
+/*START color theme css for reader*/
+.form-control:focus {
+	border-color: #c9c9c9;
+	box-shadow: 0 0 0 0 rgba(225, 193, 225, 0.6);
+}
+
+.stickyHeader {
+	background: #7d3b7d;
+}
+
+.topIcons a {
+	background-color: #874a87;
+	border: 1px solid #733773;
+}
+
+.iconColor {
+	background: rgb(238, 174, 202);
+	background: linear-gradient(100deg, rgba(238, 174, 202, 1) 0%,
+		rgba(148, 187, 233, 1) 100%);
+}
+
+.headerSearchBar, .headerSearchBar:focus {
+	background: #874a87;
+	color: #ac89ac;
+	border: 1px solid #733773;
+}
+
+.headerSearchIcon {
+	background: #874a87;
+	color: #ac89ac;
+	border: 1px solid #733773;
+}
+.XSLTFrontViewArea .bookTitle {
+     background:#F0F8FF;
+        }
+
+
+.iconPrev, .iconNext, .iconPrev:hover, .iconNext:hover, .iconPrev:focus,
+	.iconNext:focus {
+	color: #2D2D2D;
+}
+
+.iconClose, .iconClose:hover, .iconClose:focus {
+	color: #ff0000;
+}
+
+.iconSearch, .iconSearch:focus, .iconSearch:hover {
+	color: #2D2D2D;
+}
+
+#currentChapterBlock, #allChapter {
+	background: rgb(240, 218, 241) none repeat scroll 0% 0%;
+}
+
+.custom-toggler .navbar-toggler-icon {
+	background-image:
+		url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.custom-toggler.navbar-toggler {
+	border-color: rgb(125, 59, 125);
+}
+
+.themeDropdown a {
+	background: transparent;
+	color: #000;
+	border: 0;
+	border-bottom: 1px solid #e9ecef;
+}
+
+.coverImageDiv {
+	border-bottom: 2px solid #d6d6d6;
+}
+
+.sideborder {
+	background: #ccc;
+}
+
+.sidenav {
+	background-color: #fff;
+}
+
+a.go:link, a.go:visited, a.go:active {
+	background-color: #FFFFFF;
+	color: #333333;
+}
+
+a.go:hover {
+	color: #488400;
+}
+
+#tocMenu li a {
+	color: #000;
+}
+
+.tocLabelSpan {
+	color: #cc28cc;
+}
+
+#closeNav, #openNav {
+	color: #7d3b7d !important;
+}
+
+.indexTitle {
+	background: #ccc;
+}
+
+.indexTitleList {
+	background: #efefef;
+}
+
+.indexTitleList .indexTitleListItems a {
+	color: #000
+}
+
+.indexPara {
+	border-bottom: 1px solid #000;
+}
+
+.divLetter>a {
+	background: #efefef;
+}
+
+.primaryIndex {
+	color: #000;
+}
+
+.secondaryIndexDiv {
+	color: #cc28cc
+}
+
+.tertiaryIndexDiv {
+	color: #0daf13
+}
+
+.leftNavMain li>span {
+	color: #e214ea;
+}
+
+.leftNavMain li a {
+	color: #fff;
+}
+
+.rightNavHeading {
+	color: #7d3b7d;
+	border-bottom: 1px solid #ebd1d1;
+}
+
+.lefttabBottom {
+	background: #21292e;
+	color: #76838f;
+}
+
+.lefttabBottom .nav-tabs li a {
+	color: #76838f !important;
+}
+
+.index .titlepage h2.title, .index .titlepage h1.title {
+	color: #fff;
+}
+
+.indexdiv>dl  dt {
+	color: #7d3b7d;
+}
+
+.indexdiv>dl  dt a.ulink {
+	color: #000;
+}
+
+.index .titlepage h2.title {
+	text-shadow: 1px 1px 1px rgba(0, 0, 0, .2);
+	border-bottom: 1px solid #ccc;
+}
+
+.indexdiv>dl {
+	background: #d2c2d3;
+}
+
+.indexdiv h3.title {
+	background: #7d3b7d;
+	color: #fff;
+}
+
+.index>p {
+	color: #fff;
+}
+
+.inputCount {
+	background: #5E5E5E;
+	color: #fff;
+}
+
+mark.highlight {
+	background: #FFFF96;
+}
+
+mark.current {
+	background: rgb(248, 151, 128);
+}
+
+.rightsidenav {
+	background-color: #f9e5e5;
+	-moz-box-shadow: 0 0 12px #999;
+	-webkit-box-shadow: 0 0 12px #999;
+	box-shadow: 0 0 12px #999;
+	-moz-box-shadow: 0 0 12px #999;
+}
+
+.rightsidenav a:hover {
+	color: #5a5a5a;
+}
+
+#closeRightNav {
+	color: #fff;
+	background: #7d3b7d;
+	border: 1px solid #fff;
+}
+
+.sidebar {
+	border: 1px solid #b182b1;
+	background: #fef;
+	box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}
+
+.sidebar .titlepage {
+	background: #b182b1;
+	color: #fff;
+}
+
+/* .sidebar .sidebarTitle {
+	background: #b182b1;
+	color: #fff;
+} */
+
+.XSLTFrontViewArea  code a, .XSLTFrontViewArea  p a {
+	color: #7D3B7D
+}
+
+.fulltextData>.chapter, .fulltextData>.XSLTFrontViewArea {
+	background: #fff;
+	-moz-box-shadow: 0 0 12px #999;
+	-webkit-box-shadow: 0 0 12px #999;
+	box-shadow: 0 0 12px #999;
+}
+
+div.table, .XSLTFrontViewArea  div.informaltable {
+	box-shadow: 0px 0px 4px #888888;
+}
+
+.XSLTFrontViewArea  .titlepage h1.title {
+	color: #484747;
+	background: #f0daf1;
+	border-bottom: solid 1px #873e89;
+}
+
+.XSLTFrontViewArea  code a, .XSLTFrontViewArea  p a {
+	color: #7D3B7D
+}
+
+.XSLTFrontViewArea  .legalhead p:parent {
+	color: #ff0000
+}
+
+.XSLTFrontViewArea  .legalhead {
+	color: #7D3B7D;
+}
+
+.section a {
+	color: #0ca5bd;
+}
+
+.titlepage h3.title span {
+	background-color: #843a87;
+	color: #ffffff;
+}
+
+.fulltextData .subchapter {
+	color: #843a87;
+}
+
+.fulltextData .chapter>.titlepage h2.title {
+	color: #484747;
+	background: #f0daf1;
+	border-bottom: solid 1px #873e89;
+}
+
+.fulltextData .part .chapter .titlepage  h2.title span.chapterTitle,
+	.fulltextData .chapter>.titlepage  h2.title span.chapterTitle {
+	color: #ffffff;
+	background-color: #873e89;
+}
+
+.table>.title, .informaltable>.title {
+	color: #fff;
+	background: #78387a;
+}
+
+.table>p.title, .informaltable>p.title {
+	border: 2px solid #78387a;
+}
+
+.table th, .informaltable th {
+	background: #eee;
+}
+
+.table td, .table th, .informaltable th, .informaltable td {
+	border: 1px solid #ccc;
+}
+
+.bibliography h3.title {
+	color: #843a87;
+}
+
+blockquote.blockquote {
+	background: #f4f4f4;
+	border-left: 4px solid #843a87;
+}
+
+blockquote.blockquote p span {
+	color: #7a7a7a;
+}
+
+#openRightNav {
+	color: #fff;
+}
+
+.pageLink {
+	background: #0ca5bd;
+	box-shadow: 2px 2px 4px #888888;
+	border: 1px solid #c0c0c0;
+	color: #ffffff !important;
+}
+.btn-notes{background-color: #fff!important;color: #6c757d;border-color: #6c757d;background-image: none;}
+/*END color theme css */

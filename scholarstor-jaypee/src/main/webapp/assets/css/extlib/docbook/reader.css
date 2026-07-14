@@ -1,0 +1,1069 @@
+/* @import url('https://fonts.googleapis.com/css?family=Roboto:400,500,700|Varela+Round'); */
+
+/* START common css */
+
+*:fullscreen
+*:-ms-fullscreen,
+*:-webkit-full-screen,
+*:-moz-full-screen {
+  overflow: auto !important;
+}
+
+body {
+  /* font-family: 'Roboto', sans-serif; */
+  background: url('../../../img/body_bg.jpg') 0 0 repeat;
+  font-family: Georgia, sans-serif;
+}
+/* h1, h2, h3, h4 {
+  font-family: 'Varela Round', sans-serif;
+} */
+h3,h4,h5,h6, table, table tr td, table tr td p, table tr td span, table tr td p span{font-family: Source Sans Pro,Helvetica,Arial,sans-serif }
+
+h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+h5 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+p,h1,h2,h3,h4,h5,h6, ul, li {
+  margin: 0;
+  padding: 0;
+}
+a, a:hover, a:focus {
+  outline: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+.form-control:focus {
+  border-color: #c9c9c9;
+  box-shadow: 0 0 0 0 rgba(225, 193, 225, 0.6);
+}
+.smlFont {
+  font-size: 9px !important;
+}
+
+.vScroll {
+  max-height: 150px;
+  overflow: auto;
+}
+.ml-6{margin-left:5rem}
+
+/* css for action in dropdown */
+.dropdown-item.active, .dropdown-item:active{background-color: #984398;}
+.mw-50{max-width:50%}
+/* END common css */
+
+/* Header section START */
+.stickyHeader {
+  background: #7d3b7d;
+  transition: margin-left .5s, margin-right .5s;
+}
+.logoIcon {
+  width: 30px;
+  margin-right: 5px;
+}
+.icon-bar {
+  width: 22px;
+  -webkit-transition: all 0.2s;
+  transition: all 0.2s;
+}
+.topIcons {
+  display: inline-block;
+  text-align: right;
+}
+
+.topIcons a {
+  display: inline-block;
+  text-align: center;
+  background-color: #874a87;
+  padding: 5px;
+  font-size: 14px;
+  border: 1px solid #733773;
+}
+
+.topIcons a img {
+  max-width: 75%;
+}
+.iconColor{background: rgb(238,174,202);
+background: linear-gradient(100deg, rgba(238,174,202,1) 0%, rgba(148,187,233,1) 100%);border-radius:10px;
+width:18px;height:18px;display:inline-block;margin-bottom: -5px;
+}
+.headerSearchBar, .headerSearchBar:focus {
+  background: #874a87;
+  border-radius: 0;
+  color: #ac89ac;
+  border: 1px solid #733773;
+  padding: 3px;
+}
+
+.headerSearchIcon {
+  background: #874a87;
+  border-radius: 0;
+  color: #ac89ac;
+  border: 1px solid #733773;
+  padding: 3px 5px;
+}
+
+.iconPrev, .iconNext, .iconPrev:hover, .iconNext:hover, .iconPrev:focus, .iconNext:focus {
+  color: #2D2D2D;
+  font-size: 20px;
+  padding: 0 3px;
+}
+
+
+.iconClose, .iconClose:hover, .iconClose:focus {
+  color: #ff0000;
+}
+
+.iconSearch, .iconSearch:focus, .iconSearch:hover {
+  color: #2D2D2D;
+}
+#currentChapterBlock, #allChapter{
+	position: absolute;
+background: rgb(240, 218, 241) none repeat scroll 0% 0%;
+padding: 14px;
+top: 0px;
+ display:none;
+ left:310px;
+/* left: 50%;
+    transform: translateX(-50%); */
+}
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.custom-toggler.navbar-toggler {
+  border-color: rgb(125, 59, 125);
+  outline: none;
+}
+.themeDropdown a{background:transparent;color:#000;border:1px solid #ccc;}
+/* END OF Header section */
+
+/* Mid Section css START */
+#main {
+  transition: margin-left .1s, margin-right .1s;
+  padding: 10px;
+  margin-left: 300px;
+  margin-top: 4.7rem;
+  position: relative;
+}
+/* Mid Section css END */
+
+/* left  section START */
+/* The Left side navigation menu */
+#leftTabContent {
+  overflow: hidden;
+}
+.sideborder {
+  position: absolute;
+  background: #ccc;
+  bottom: 0;
+  top: 0;
+  width: 10px;
+  right: 0;
+  z-index: 10;
+}
+.sidenav {
+  height: 90%;
+  width: 300px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+     /* overflow-x: hidden; */
+  margin-top: 65px;
+  padding-top: 5px;
+  transition: 0.2s;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+/* toc css START */
+#closeNav, #openNav {
+  width: 10px;
+  font-size: 26px;
+  line-height: 26px;
+  display: inline-block;
+  padding: 0;
+  color: #7d3b7d !important;
+  position: absolute;
+  top: 40%;
+  text-align: center;
+}
+div.toc {
+  font-family: 'Varela Round', sans-serif;
+}
+
+div.toc p {
+  color: #fff;
+  font-size: 18px;
+  border-bottom: 1px solid #ebd1d1;
+  text-align: center;
+  padding: 5px 0;
+  margin-bottom: 20px;
+}
+
+dl.toc > dt, dl.toc > dt {
+  margin: 0 0 0px 0;
+  padding-left: 10px;
+  padding-right: 25px;
+  position: relative;
+}
+
+dl.toc > dt .preface a, dl.toc > dt .chapter a {
+  color: #ecbaec;
+  font-size: 15px;
+  margin: 0;
+  padding: 5px;
+  font-weight: normal;
+  text-transform: capitalize;
+}
+
+dl.toc > dd  dl dt {
+  position: relative;
+}
+
+dl.toc > dd dl dt  .section a {
+  color: #fff;
+  font-size: 13px;
+  margin: 0 0 8px 25px;
+  padding: 0;
+  line-height: 15px;
+  font-weight: normal;
+  padding-right: 20px;
+}
+
+dl.toc > dd dl dd dl dt .section a {
+  margin: 0 0 5px 35px;
+}
+
+.mpsMarkAs {
+  position: absolute;
+  left: 0;
+  top: 7px;
+  cursor: pointer;
+}
+
+dl.toc > dd dl dt .mpsMarkAs {
+  top: 0px;
+  left: 12px;
+}
+
+dl.toc > dd dl dd dl dt .mpsMarkAs {
+  top: -3px;
+  left: 12px;
+}
+
+dl.toc > dt .part a {
+  color: #b961b9;
+  font-size: 15px;
+  margin: 0;
+  padding: 5px;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+dl.toc > dd dl dt .chapter a {
+  color: #ecbaec;
+  font-size: 15px;
+  margin: 0;
+  padding: 0px 5px 5px 30px;
+  font-weight: normal;
+}
+
+dl.toc > dd dl dd dl dd dl dt .section a {
+  margin: 0 0 5px 40px;
+}
+.leftNavMain li {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.leftNavMain li > span {
+  padding: 5px;
+  min-width: 90px;
+  color: #e214ea;
+}
+
+.leftNavMain li a {
+  font-size: 12px;
+  padding: 5px;
+  color: #fff;
+}
+
+.rightNavHeading {
+  color: #7d3b7d;
+  font-size: 18px;
+  border-bottom: 1px solid #ebd1d1;
+}
+
+.lefttabBottom {
+  position: fixed;
+  bottom: 0;
+  z-index: 9999;
+  background: #21292e;
+  width: 290px;
+  color: #76838f;
+  transition: margin-left .5s;
+  overflow: hidden;
+}
+
+.lefttabBottom .nav-tabs li a {
+  color: #76838f !important;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+.lefttabBottom .nav-tabs li a.active, .lefttabBottom .nav-tabs li a:hover {
+  border-radius: 0;
+}
+
+/* index Tab Css START */
+/* left section css */
+.index {
+  overflow: auto;
+  margin-right: 10px;
+}
+.index .titlepage h2.title, .index .titlepage h1.title{
+	margin:0;
+	padding:0;
+	color: #fff;
+font-size: 1.5rem;
+}
+
+.indexdiv > .title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.indexdiv > dl  dt {
+  font-weight: normal;
+  color: #7d3b7d;
+}
+
+.indexdiv > dl  dt a.ulink {
+  display: inline-block;
+  font-size: 12px;
+  color: #000;
+  padding: 0;
+  font-weight: normal;
+}
+
+.index .titlepage h2.title a {
+  margin: 0;
+  padding: 0;
+  display: inline;
+}
+
+.index .titlepage h2.title {
+  width: 100%;
+  text-align: center;
+  float: right;
+  font-family: Arial, serif;
+  text-shadow: 1px 1px 1px rgba(0,0,0,.2);
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.indexdiv  dl, .indexdiv > ol, .indexdiv > ul {
+  margin-bottom: 10px;
+}
+
+.indexdiv > dl {
+  background: #d2c2d3;
+  padding: 5px;
+  margin: 5px 5px 15px 5px;
+}
+
+.indexdiv {
+  margin-top: 20px;
+}
+
+.indexdiv h3.title {
+  background: #7d3b7d;
+  padding: 5px 10px;
+  margin: 0 5px;
+  display: inline-block;
+  color: #fff;
+}
+
+.index >p {
+  color: #fff;
+}
+
+/* end of left TOC */
+
+/* search css START */
+.inputCount {
+  width: 76px;
+  max-width: 80px;
+  background: #5E5E5E;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  text-align: center;
+  padding: 0;
+  height: 20px;
+  line-height: normal;
+  margin: 0 3px;
+}
+mark.highlight {
+  background: #FFFF96;
+  padding: 0;
+}
+
+mark.current {
+  background: rgb(248, 151, 128);
+}
+/* search mark css END */
+
+/* Notes section css START */
+.rightsidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  background-color: #f9e5e5;
+  overflow-x: hidden;
+  margin-top: 4.7rem;
+  transition: 0.2s;
+  -moz-box-shadow: 0 0 12px #999;
+  -webkit-box-shadow: 0 0 12px #999;
+  box-shadow: 0 0 12px #999;
+  -moz-box-shadow: 0 0 12px #999;
+  padding-top: 5px;
+}
+
+.rightsidenav a:hover {
+  color: #5a5a5a;
+}
+
+.rightsidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+#closeRightNav {
+  position: absolute;
+  right: 6px;
+  color: #fff;
+  top: 5px;
+  margin: 0;
+  padding: 0;
+  background: #7d3b7d;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  border: 1px solid #fff;
+}
+.viewNoteTitleDisplay {
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  padding-right: 15px;
+  word-break: break-all;
+}
+
+.notesItem {
+  padding: 5px 10px 5px 0;
+  position: relative;
+}
+
+.iconBlock {
+  position: absolute;
+  right: 5px;
+  top: 6px;
+  z-index: 9;
+}
+
+.iconBlock a {
+  font-size: 18px;
+}
+
+.sidebar {
+  border: 1px solid #b182b1;
+  background: #fef;
+  padding: 0 10px 10px 10px;
+  margin: 10px 50px 30px 50px;
+  border-radius: 5px;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+.sidebar > p {
+  padding: 0 5px;
+}
+
+.sidebar .titlepage {
+  margin: 0 -10px;
+  background: #b182b1;
+  color: #fff;
+  padding: 5px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.sidebar .titlepage > div > p.title {
+  margin: 0;
+}
+
+
+ /*START side bar css */
+ .sidebar .sidebarTitle {
+    margin: 0 -10px;
+    background: #b182b1;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Notes section css END */
+
+/* preliminary page css */
+.prepage .titlepage .subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+.prepage .authorgroup h3.author {
+    text-align: left;
+    font-size: 14px;
+    padding: 30px 0 0px 0;
+    margin-bottom:20px;
+}
+.prepage code a, .prepage p a{color:#7D3B7D}
+.prepage ul.itemizedlist li{margin-bottom:10px;line-height:normal;}
+
+
+.fulltextData > .chapter, .fulltextData > .prepage {
+  background: #fff;
+  height: 100%;
+  position: relative;
+  -moz-box-shadow: 0 0 12px #999;
+  -webkit-box-shadow: 0 0 12px #999;
+  box-shadow: 0 0 12px #999;
+  width: 100%;
+  padding: 2rem 5rem;
+}
+
+div.table, .prepage div.informaltable{
+  box-shadow: 0px 0px 4px #888888;
+}
+.prepage .legalnotice .informalfigure{text-align:center; margin:20px 0;}
+.prepage p{font-size:12px; line-height:22px;margin-bottom:10px}
+.prepage .titlepage > div{display:table;width:100%;}
+.prepage .titlepage h1.title{
+	 color: #484747;
+  min-height: 80px;
+  font-weight: 500;
+  font-size: 26px;
+  font-family: 'Varela Round', sans-serif;
+  background: #f0daf1;
+  position: relative;
+  border-bottom: solid 1px #873e89;
+  width: 100%;
+  text-transform: capitalize;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-bottom:20px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.authorgroup h3.author {
+    text-align: right;
+    font-size: 14px;
+}
+.prepage .titlepage .subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+.prepage .authorgroup h3.author {
+    text-align: left;
+    font-size: 14px;
+    padding: 30px 0 0px 0;
+    margin-bottom:20px;
+}
+.prepage code a, .prepage p a{color:#7D3B7D}
+.prepage ul.itemizedlist{margin-left:15px;}
+.prepage ul.itemizedlist li p{margin:0;padding:0;}
+.prepage ul.itemizedlist li{margin-bottom:10px;line-height:normal;}
+.prepage .legalhead p:parent{margin-bottom:0;color:red}
+.prepage .legalhead {
+    font-weight: bold;
+    color: #7D3B7D;
+    font-size: 1rem;
+}
+.prepage .italic{font-style:italic}
+
+/* extra css START*/
+.section a {
+  text-decoration: none;
+  color: #0ca5bd;
+  word-wrap: break-word;
+}
+/* page heading css */
+.title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.titlepage h3.title span {
+  padding: 4px;
+  background-color: #843a87;
+  color: #ffffff;
+  text-transform: uppercase;
+  display: inline-block;
+  font-size: 1.2rem;
+}
+
+
+
+.authorgroup h3.author {
+    text-align: right;
+    font-size: 14px;
+}
+
+.fulltextData .subchapter {
+  color: #843a87;
+  font-size: 1.5rem;
+  margin-top: 3rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.fulltextData .chapter > .titlepage {
+  display: table;
+  width: 100%;
+}
+
+.fulltextData .chapter > .titlepage h2.title {
+  color: #484747;
+  min-height: 80px;
+  font-weight: 500;
+  font-size: 26px;
+  font-family: 'Varela Round', sans-serif;
+  background: #f0daf1;
+  position: relative;
+  border-bottom: solid 1px #873e89;
+  width: 100%;
+  text-transform: capitalize;
+  padding-right: 184px;
+  padding-left: 5px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.fulltextData .part .chapter .titlepage  h2.title span.chapterTitle, .fulltextData .chapter > .titlepage  h2.title span.chapterTitle {
+  position: absolute;
+  right: 0;
+  color: #ffffff;
+  height: 100%;
+  font-weight: 500;
+  font-size: 28px;
+  text-align: center;
+  padding: 0px 2px;
+  background-color: #873e89;
+  line-height: 80px;
+  top: 0;
+  padding: 0 10px;
+  align-items: center;
+    display: flex;
+
+}
+/*  .fulltextData .part .chapter .titlepage  h2.title span{background:none;display:inline-block} */
+ 
+.authorgroup h3.author {
+  text-align: right;
+  font-size: 14px;
+  padding: 30px 0 0px 0;
+}
+
+.itemizedlist li {
+  margin-left: 20px;
+}
+
+.itemizedlist li p {
+  margin: 0;
+  padding: 0;
+}
+
+.itemizedlist li .figure {
+  width: 100%;
+}
+
+.bold a.ulink {
+  font-size: 12px;
+  font-weight: normal;
+}
+
+ol.orderedlist {
+  margin: 0;
+  padding: 0;
+}
+
+ol.orderedlist li {
+  margin-left: 20px;
+}
+
+/* table css */
+ 
+.table th p, .informaltable th p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.table td p, .informaltable td p {
+  margin: 0;
+}
+
+.table > .title, .informaltable > .title {
+  font-size: 16px;
+  color: #fff;
+  padding: 10px;
+  background: #78387a;
+  text-align: center;
+  margin: 10px 0 0 0;
+}
+
+.table, .informaltable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+
+.table > p.title, .informaltable > p.title {
+  border: 2px solid #78387a;
+}
+ /* .table tr:nth-of-type(odd), .informaltable tr:nth-of-type(odd){
+     background: #eee;
+} */
+.table th, .informaltable th {
+  background: #eee;
+  font-weight: bold;
+}
+
+.table td, .table th, .informaltable th, .informaltable td {
+  padding: 6px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.bibliography h3.title {
+  padding: 4px;
+  color: #843a87;
+  text-transform: uppercase;
+  display: inline-block;
+  font-size: 1.2rem;
+}
+
+p.bibliomixed {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.bibliomixed .author {
+  font-weight: bold;
+}
+
+.bibliomixed .citetitle {
+  font-style: italic;
+  font-size: 12px;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.bibliomixed .copyright, .bibliomixed .edition {
+  font-size: 12px;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+blockquote.blockquote {
+  background: #f4f4f4;
+  border-left: 4px solid #843a87;
+  margin: 30px 0;
+  padding: 20px;
+  font-size: 16px;
+}
+
+blockquote.blockquote p span {
+  font-style: italic;
+  color: #7a7a7a;
+}
+
+blockquote.blockquote p:last-child {
+  text-align: right;
+  font-size: 12px;
+}
+
+.section >.figure {
+    /* border: 1px solid #dee2e6; */
+  border-radius: .25rem;
+  padding: .25rem;
+  margin: 10px 0;
+  width: 100%;
+  text-align: center;
+}
+
+.section >.figure >.title {
+  font-size: 12px;
+}
+
+.figure-contents .caption p {
+  font-size: 12px;
+  margin: 0;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.section >.figure >.title b {
+  font-weight: normal;
+}
+
+.inlinemediaobject {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+/*  .figure .figure-contents{
+    text-align:center;
+} */
+.figure .figure-contents img {
+  max-width: 100%;
+}
+
+.figure .figure-contents > span {
+  font-size: 12px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+#openRightNav {
+  color: #fff;
+  padding: 5px 2px;
+}
+
+
+.titlepage h4.title {
+  font-style: italic;
+}
+
+.pageLinkSpan {
+  display: block;
+  width: 100%;
+/*text-align: right; border-bottom: 1px dotted #ccc;  margin-bottom: 15px;margin-top: 10px;*/
+  position: relative;
+}
+
+.pageLink {
+  position: absolute;
+  right: 0;
+  margin-right: -40px;
+  bottom: 2px;
+  background: #0ca5bd;
+  box-shadow: 2px 2px 4px #888888;
+  font-size: 14px;
+  border: 1px solid #c0c0c0;
+  color: #ffffff !important;
+  font-weight: normal;
+  padding: 4px 5px 2px 5px;
+  line-height: 16px;
+}
+
+/*
+.chapter > .titlepage h2.title > .pageLink, .part > .titlepage  h1.title > .pageLink, .chapter > .titlepage > h2.title > .pageLinkSpan, .part > .titlepage  h1.title > .pageLinkSpan {
+  display: none;
+}
+*/
+
+.chapter > .titlepage > div {
+  width: 100%;
+  display: table;
+}
+
+.chapter > .titlepage > div {
+  width: 100%;
+  display: table;
+}
+
+.day{
+  background-color:#ffffff !important;
+}
+.night{
+  background-color:#ececd4 !important;
+}
+.moon{
+  background-color:#c7c79e !important;
+}
+
+/* extra css END*/
+
+
+/* responsive css start */
+@media screen and (max-height: 450px) {
+  .sidenav {
+    padding-top: 5px;
+  }
+
+  .sidenav a {
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 992px) {
+	.topIcons a{font-size: 18px;}
+	.iconColor{margin-bottom: -3px;}
+	
+	#currentChapterBlock, #allChapter{left:5px;right:5px;z-index: 9;}
+  #leftSidenav {
+    width: 10px;
+  }
+
+  #main {
+    margin-left: 10px;
+  }
+
+  .lefttabBottom {
+    width: 0;
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .authorgroup h3.author {
+    font-size: 12px;
+  }
+
+ /*  .fulltextData .chapter {
+    padding: 5rem 1rem;
+  } */
+
+  .fulltextData > .part {
+    padding: 1rem;
+  }
+
+  .fulltextData > .part > .chapter {
+    padding: 0rem;
+  }
+
+  .fulltextData .chapter > .titlepage h2.title {
+    font-size: 14px;
+    padding-right: 100px;
+  }
+
+  .fulltextData .chapter > .titlepage h2.title span.chapterTitle {
+    font-size: 12px !important;
+  }
+
+  .pageLink {
+    margin-right: -14px;
+    padding: 3px 2px 2px 0px;
+    line-height: 8px;
+    font-size: 12px;
+  }
+
+  .titlepage h3.title span {
+    font-size: 1rem;
+  }
+
+  .sidebar {
+    margin: 10px 10px 20px 10px;
+  }
+
+  #main {
+    padding: 0;
+  }
+
+  .fulltextData .chapter > .titlepage h2.title {
+    font-size: 14px;
+    padding-right: 100px;
+  }
+
+  .fulltextData .chapter > .titlepage h2.title span {
+    font-size: 12px;
+  }
+
+  .pageLink {
+    margin-right: -14px;
+    padding: 3px 2px 2px 0px;
+    line-height: 8px;
+    font-size: 12px;
+  }
+
+  .titlepage h3.title span {
+    font-size: 1rem;
+  }
+
+  #main {
+    padding: 0;
+  }
+
+  .table-contents {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .fulltextData .chapter .subchapter {
+    font-size: 0.88rem;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+ 
+  .fulltextData > .chapter {
+    padding: 3rem;
+  }
+
+  .sidebar {
+    margin: 10px 30px;
+  }
+}
+/* responsive css END */

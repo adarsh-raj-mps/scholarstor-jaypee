@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:tx="http://www.springframework.org/schema/tx" xmlns:aop="http://www.springframework.org/schema/aop" xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+	http://www.springframework.org/schema/beans/spring-beans.xsd 
+	http://www.springframework.org/schema/aop 
+	http://www.springframework.org/schema/aop/spring-aop.xsd 
+	http://www.springframework.org/schema/tx
+	http://www.springframework.org/schema/tx/spring-tx.xsd
+	http://www.springframework.org/schema/context 
+	http://www.springframework.org/schema/context/spring-context.xsd">
+
+	<import resource="applicationContext-security.xml"/>
+	<import resource="applicationContext-struts.xml"/>
+	<!-- <import resource="applicationContext-rest.xml"/> -->
+	
+	<!-- Activates scanning of @Autowired -->
+	<context:annotation-config />
+	
+	<!-- Enable @AspectJ support -->
+	<aop:aspectj-autoproxy />
+	
+	<!-- Activates scanning of @Repository and @Service -->
+	<context:component-scan base-package="com.mps" />
+	
+	<!-- Enable @Transactional support -->
+	<tx:annotation-driven />
+    
+    <!-- Mark bean transactions as annotation driven -->
+	<tx:annotation-driven transaction-manager="transactionManager" />
+	
+	<!-- For mail settings and future properties files -->
+	<bean id="propertyConfigurer" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+		<property name="ignoreUnresolvablePlaceholders" value="true" />
+		<property name="locations">
+			<list>
+				<value>
+					file:///D:/JAYPEE_Project/jaypee_ftl/scholarstor/conf/scholarstor.properties
+				</value>
+			</list>
+		</property>
+	</bean>
+	
+	<!-- Setup Data Source -->
+	<bean id="scholarStorDataSource" class="com.zaxxer.hikari.HikariDataSource" destroy-method="close">
+		<property name="driverClassName" value="${jdbc.driverClassName}" />
+		<property name="jdbcUrl" value="${jdbc.url}"/>
+        <property name="username" value="${jdbc.username}"/>
+        <property name="password" value="${jdbc.password}"/>
+        <property name="minimumIdle" value="${jdbc.conn.min.idle}" />
+        <property name="maximumPoolSize" value="${jdbc.conn.total}" />
+        <property name="connectionTestQuery" value="SELECT 1+1"/>
+        
+		<property name="dataSourceProperties">
+			<props>
+				<prop key="prepStmtCacheSize">250</prop>
+				<prop key="prepStmtCacheSqlLimit">2048</prop>
+				<prop key="cachePrepStmts">true</prop>
+				<prop key="useServerPrepStmts">true</prop>
+			</props>
+		</property>
+	</bean>
+	
+	<!-- Setup Transaction manager -->
+	<bean id="transactionManager" class="org.springframework.jdbc.datasource.DataSourceTransactionManager">
+		<property name="dataSource" ref="scholarStorDataSource" />
+	</bean>
+
+	<!-- Add new DAOs here -->
+	
+	<!-- =================================================================== -->
+	<!-- AOP: Configuration and Aspects                                      -->
+	<!-- =================================================================== -->
+	<aop:config>
+		<aop:advisor id="userManagerTx" advice-ref="userManagerTxAdvice" pointcut="execution(* *..service.UserManager.*(..))" order="0" />
+		<aop:advisor id="userManagerSecurity" advice-ref="userSecurityAdvice" pointcut="execution(* *..service.UserManager.saveUser(..))" order="1" />
+		<aop:advisor id="managerTx" advice-ref="txAdvice" pointcut="execution(* *..service.*Manager.*(..))" order="2" />
+	</aop:config>
+
+	<tx:advice id="txAdvice">
+		<tx:attributes>
+			<tx:method name="*" />
+		</tx:attributes>
+	</tx:advice>
+
+	<tx:advice id="userManagerTxAdvice">
+		<tx:attributes>
+			<tx:method name="save*" rollback-for="UserExistsException" />
+		</tx:attributes>
+	</tx:advice>
+
+	<bean id="userSecurityAdvice" class="com.mps.common.authentication.UserSecurityAdvice" />
+	
+	<!-- <bean id="customUrlRewriteFilter" class="com.mps.common.webapp.filter.CustomUrlRewriteFilter" /> -->
+	
+	<!-- =================================================================== -->
+	<!-- Mail: Sender configuration                             -->
+	<!-- =================================================================== -->
+	<bean id="mailEngine" class="com.mps.common.util.MailEngine">
+		<property name="mailSender" ref="mailSender" />
+		<property name="from" value="${default.from.email}" />
+	</bean>
+	
+	<bean id="mailSender" class="org.springframework.mail.javamail.JavaMailSenderImpl">
+		<property name="host" value="${mail.smtp.host}" />
+		<property name="defaultEncoding" value="UTF-8" />
+		<!-- Uncomment if you need to authenticate with your SMTP Server -->
+		<!--property name="username" value="${mail.username}"/>
+        <property name="password" value="${mail.password}"/>
+        <property name="javaMailProperties">
+            <value>
+                mail.smtp.auth=true
+            </value>
+        </property-->
+	</bean>
+    
+    <!-- Memcached configuration -->
+	<bean id="memcachedClient" class="net.spy.memcached.spring.MemcachedClientFactoryBean">
+		<property name="servers" value="${cache.server}" />
+		<property name="protocol" value="BINARY" />
+	</bean>
+	
+	<!-- Redis configuration -->
+	<bean id="jedis" class="redis.clients.jedis.Jedis">
+		<constructor-arg type="java.lang.String" value="${redis.server.host}"/>
+		<constructor-arg type="int" value="${redis.server.port}"/>
+	</bean>
+
+	<bean id="mailMessage" class="org.springframework.mail.SimpleMailMessage" scope="prototype">
+		<property name="from" value="${default.from.email}" />
+	</bean>
+     
+	<!-- 
+	<bean class="org.springframework.session.data.redis.config.annotation.web.http.RedisHttpSessionConfiguration" />
+	<bean class="org.springframework.data.redis.connection.jedis.JedisConnectionFactory" p:hostName="${redis.server.host}" p:port="${redis.server.port}" /> 
+   
+     <bean id="jedisConnectionFactory" class="org.springframework.data.redis.connection.jedis.JedisConnectionFactory">
+     	 <constructor-arg>
+		      <bean class="org.springframework.data.redis.connection.jredis.JredisPool">
+		        <constructor-arg value="${redis.server.host}" />
+		        <constructor-arg value="${redis.server.port}" />
+		      </bean>
+		  </constructor-arg>
+     </bean>
+      
+	 <bean id="facebookConnectionFactory" class="org.springframework.social.facebook.connect.FacebookConnectionFactory">
+	        <constructor-arg type="java.lang.String" value="${facebook.api.key}"/>
+	        <constructor-arg type="java.lang.String" value="${facebook.api.secret}"/>
+	 </bean>
+	 <bean id="googleConnectionFactory" class="org.springframework.social.google.connect.GoogleConnectionFactory">
+	        <constructor-arg type="java.lang.String" value="${google.api.key}"/>
+	        <constructor-arg type="java.lang.String" value="${google.api.secret}"/>
+	 </bean>
+	 <bean id="twitterConnectionFactory" class="org.springframework.social.twitter.connect.TwitterConnectionFactory">
+	        <constructor-arg type="java.lang.String" value="${twitter.api.key}"/>
+	        <constructor-arg type="java.lang.String" value="${twitter.api.secret}"/>
+	 </bean> 
+	 -->
+</beans>

@@ -1,0 +1,367 @@
+/* common */
+.aligncenter {text-align: center;}
+.aligncenter em{font-size:14px;}
+/* END of Common CSS */
+
+/*START a link Color */
+.section a, .chapter a {
+	text-decoration: none;
+	word-wrap: break-word;
+}
+/*END a link Color */
+
+/*START main container */
+.XSLTViewArea {
+	height: 100%;
+	position: relative;
+	width: 100%;
+	padding: 2rem 5rem;
+	display: block;
+}
+/*END main container */
+
+/*START top section block */
+.sectionBlock {
+	padding: 2rem 1rem;
+	margin-bottom: 4rem;
+	text-transform: uppercase;
+	text-align: center;
+	font-size: 2.5rem;
+}
+
+.sectionBlock .pageNumbers {
+	display: none;
+}
+
+.part .sectionpara ul {
+	list-style: none;
+	margin-bottom: 4rem;
+}
+
+.part .sectionpara ul li {
+	line-height: 22px;
+}
+/*END top section block */
+
+/* main chapter heading */
+.chapterTitle, .chapterNoLabelTitle {
+	min-height: 80px;
+	font-weight: normal;
+	font-size: 28px;
+	position: relative;
+	width: 100%;
+	text-transform: capitalize;
+	padding-right: 184px;
+	padding-left: 5px;
+	align-items: center;
+	display: flex;
+	justify-content: left;
+	margin-bottom: 60px;
+	margin-top: 50px;
+	border-radius: 20px 20px 0 0;
+	padding-left: 20px;padding-top: 20px;padding-bottom: 20px;
+}
+ 
+.chapterNoLabelTitle {
+	padding-right: 5px;
+}
+
+.fulltextData .chapter .chheadertable  .chapterlabel {
+	position: absolute;
+	right: 0;
+	height: 100%;
+	font-weight: 700;
+	font-size: 28px;
+	text-align: center;
+	padding: 0px 2px;
+	line-height: 80px;
+	top: 0;
+	padding: 0 10px;
+	align-items: center;
+	display: flex;
+	min-width: 75px;
+	justify-content: center;
+	border-radius: 0px 20px 0 0;
+	text-transform:uppercase
+}
+/*END  main chapter heading */
+
+/* Sub heading */
+.reftable{position:relative}
+.reftable .sectionTitle {
+	padding: 4px;
+	text-transform: uppercase;
+	display: inline-block;
+	font-size: 1.2rem;
+}
+
+.sectionTitle .titleSpan {
+	padding: 4px;
+	text-transform: uppercase;
+	display: inline-block;
+	font-size: 1.2rem;
+	margin-top: 20px;
+ 
+	
+	margin-bottom:0;background-color: transparent;font-weight: 700;
+}
+.sectionTitle{margin-bottom:20px;}
+.sectionTitle .titleSpan a{color: #fedcff;}
+.sectionTitle .titleSpan a:hover{
+	text-decoration:underline;
+}
+.sectionTitle span.titleSpan:empty {
+	display: none;
+}
+
+.sectionTitle {
+	position: relative;
+}
+
+.psubchapter {
+	font-size: 1.5rem;
+	margin-top: 3rem;
+	text-align: center;
+	font-weight: bold;
+}
+/* Sub heading */
+
+/*START toc css for chapter */
+.tocstyle {
+	width: 100%;
+	margin-top: 20px;
+	font-size: 13px;
+	line-height: 16px;
+	margin-bottom: 24px;
+	text-align: left;
+}
+
+.tocHeader {
+	text-align: center;
+	height: 24px;
+}
+
+.tocBody {
+	padding: 6px;
+	position: relative;
+}
+
+.tocBody ul {
+	list-style: none;
+}
+
+/*START blockquotestyle css */
+.blockquotestyle {
+	margin: 30px 0;
+	padding: 20px;
+	font-size: 16px;
+}
+
+.blockquotestyle em {
+	font-style: italic;
+}
+
+.blockquotestyle .alignright {
+	text-align: right;
+	font-size: 12px;
+}
+/*END blockquotestyle css */
+
+/* page number css START */
+.pageNumbers {
+	display: block;
+	width: 100%;
+	position: absolute;
+}
+.sectionpara{position:relative;}
+.bottomPageLast, .bottomPage, .bottomPageEnd {
+	position: absolute;
+	right: 0;
+	margin-right: -60px;
+	bottom: 2px;
+	font-size: 14px;
+	font-weight: normal;
+	padding: 4px 5px 2px 5px;
+	line-height: 16px;
+	text-indent: initial;
+}
+
+.sectionTitle>.titleSpan>.pageNumbers {
+	position: inherit;
+}
+/* page number css END */
+
+/* figure css START */
+.figureDiv {
+	/* border: 1px solid #dee2e6; */
+	border-radius: .25rem;
+	padding: .25rem;
+	margin: 10px 0;
+	width: 100%;
+	text-align: center;
+}
+
+.zoomimage {
+	width: 18px;
+	vertical-align: top;
+}
+
+.tablestyle .all tr td .figtable img.figure {
+	max-width: 110px;
+}
+
+.figureData {
+	text-align: center;
+	font-size: 12px;
+}
+.figurelabel{font-weight:bold}
+.figlabel{font-weight:bold}
+.inlineimg{margin-top:10px;}
+/* figure css END */
+
+/* Table css START */
+.tablestyle {
+	margin: 20px 0;
+	width: 100%;
+}
+
+.all {
+	width: 100%;
+	margin: 10px auto;
+}
+
+.tablestyle .all {
+	margin: 0 auto;
+	width: 100%;
+}
+
+.all tr td .informalfigtable .figureImage {
+	text-align: center;
+}
+.all th{text-transform:capitalize}
+.all th, .all td {
+	padding: 6px;
+	text-align: left;
+	font-size: 14px;
+}
+
+.tableheading {
+	font-size: 18px;
+	padding: 4px;
+	text-align: center;
+	margin: 0px 0 0 0;
+	display: block
+}
+
+.all th {
+	font-weight: bold;
+}
+
+.tablestyle>tbody>tr>td {
+	padding: 0;
+}
+/* END of table Css */
+
+/* Bullets Css START */
+.chapter ul, .chapter ol{
+	margin-left: 18px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	padding:0;
+}
+
+.chapter ul li, .chapter ol li {
+	line-height: 22px;
+	margin-bottom:5px
+}
+.ulink{text-transform:capitalize}
+.chapter ul li ul {
+	margin-top: 0;
+	margin-bottom: 10px;
+}
+/* Bullets Css END */
+
+/*START chapter  info at top */
+.chapterinfo {
+	text-align: right;
+	margin-top: 3rem;
+	font-size: 0.9rem;
+}
+
+.authorNameInfo {
+	margin-top: 10px;
+	font-weight: bold;
+	font-size: 1rem;
+}
+
+.chapterinfo .affiliationnormal {
+	font-weight: bold;
+	display: block;
+	font-size: 12px;
+	font-style: italic;
+	margin-top: 5px;
+}
+.chpara{margin-top:15px;position:relative;}
+.chparaindent {
+	text-indent: 30px;
+	margin-top: 15px;
+	position:relative;
+}
+
+/* footnote css START*/
+.footNote {
+	padding: 10px 20px;
+}
+
+.chapter .footNote {
+	margin-top: 10px;
+}
+
+.chapter .footNote ~ .footNote {
+	margin-bottom: 10px;
+	margin-top: 0px;
+	padding-top: 0;
+}
+
+/* refrence css */
+.referenceTitle {
+	font-size: 24px;
+	font-weight: 500;
+	padding-bottom: 10px;
+	padding-top: 28px;
+	text-align: left;
+}
+
+.reflist, .reflist li {
+	padding: 0;
+	margin-left: 8px;
+	margin-bottom: 0.6rem;
+}
+
+.reflist li {
+	text-align: left;
+	font-size: 12px;
+	line-height: 16px;
+}
+.bold{font-weight:600}
+/*START side bar css */
+.sidebar .sidebarTitle {
+	margin: 0 -10px;
+	padding: 5px;
+	text-align: center;
+	font-size: 18px;
+	text-transform: capitalize;
+}
+
+
+/* START responsive css */
+@media only screen and (max-width: 575px) {
+	.bottomPageLast, .bottomPage, .bottomPageEnd {
+		margin-right: -25px;
+		font-size: 10px;
+		padding: 2px ;
+		line-height: 12px;
+	}
+	.sectionBlock{font-size:1.6rem}
+}
+

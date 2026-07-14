@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC "-//Apache Software Foundation//DTD Struts Configuration 2.5//EN" "http://struts.apache.org/dtds/struts-2.5.dtd">
+
+<struts>
+	<!-- Constants -->
+	<constant name="struts.enable.DynamicMethodInvocation" value="false"/>
+	<constant name="struts.ognl.allowStaticMethodAccess" value="true" />
+	<constant name="struts.configuration.xml.reload" value="false" />
+	<constant name="struts.i18n.reload" value="false" />
+	<constant name="struts.i18n.encoding" value="UTF-8" />
+	<constant name="struts.custom.i18n.resources" value="ApplicationResources,errors" />
+	<constant name="struts.ui.theme" value="simple" />
+	<constant name="struts.codebehind.pathPrefix" value="/WEB-INF/pages/" />
+	<constant name="struts.enable.SlashesInActionNames" value="true" />
+	<constant name="struts.objectFactory" value="spring" />
+	<!--<constant name="struts.devMode" value="true" />-->
+	
+	<constant name="struts.mapper.action.prefix.enabled" value="true" />
+	<constant name="struts.mapper.alwaysSelectFullNamespace" value="false" />
+	
+	<constant name="struts.convention.action.disableScanning" value="false" />
+	<constant name="struts.convention.default.parent.package" value="default" />
+	<constant name="struts.convention.result.path" value="/" />
+	<constant name="struts.convention.action.suffix" value="Action" />	
+	<constant name="struts.convention.package.locators" value="struts,action" />
+	<constant name="struts.mapper.alwaysSelectFullNamespace" value="false" />
+	
+
+
+	<constant name="struts.action.extension" value="action,do" />
+	<constant name="struts.action.excludePattern" value="/assets/*" />
+	<constant name="struts.action.excludePattern" value="/ftl/*" />
+	<constant name="struts.action.excludePattern" value="/jaypee/static/*" />
+	<constant name="struts.action.excludePattern" value="/paymentServlet"/>
+	<constant name="struts.action.excludePattern" value="/simpleCaptcha" />
+	<constant name="struts.action.excludePattern" value="/captchaServlet" />
+	<constant name="struts.action.excludePattern" value="/oa/*"/>
+	<constant name="struts.action.excludePattern" value="/api/*"/>
+	
+	<!-- 
+	<constant name="struts.objectFactory.spring.autoWire" value="name" />
+	<constant name="struts.objectFactory.spring.autoWire.alwaysRespect" value="true" />
+	<constant name="struts.freemarker.templatesCache" value="true" />
+	<constant name="struts.freemarker.templatesCache.updateDelay" value="120" />
+	<constant name="struts.freemarker.mru.max.strong.size" value="120" />
+	 -->
+	 
+	<!-- Configuration for the default package. -->
+	<package name="default" extends="struts-default">
+		<interceptors>
+			<!-- Interceptor to handle cache -->
+			<interceptor name="fetchCommonData" class="com.mps.journal.webapp.interceptor.FetchCommonDataInterceptor" />
+			<interceptor name="authInterceptor" class="com.mps.common.webapp.interceptor.AuthenticationInterceptor" />
+			<interceptor name="sessionTimeout" class="com.mps.common.webapp.interceptor.SessionTimeoutInterceptor" />
+			<interceptor name="cacheControl" class="com.mps.common.webapp.interceptor.CacheClearInterceptor" />
+			<interceptor name="accessDenied" class="com.mps.common.webapp.interceptor.AccessDeniedInterceptor" />
+			<interceptor name="accessChckInterceptor" class="com.mps.journal.webapp.interceptor.AccessCheckInterceptor" />
+			
+			<interceptor name="journalDomainCheck" class="com.mps.journal.webapp.interceptor.JournalDomainCheckInterceptor"/>
+			<!-- <interceptor name="abuseMonitoringInterceptor" class="com.mps.common.webapp.interceptor.AbuseMonitoringInterceptor" /> -->
+			<interceptor name="freeCreditCheckInterceptor" class="com.mps.journal.webapp.interceptor.FreeCreditCheckInterceptor" />
+			<interceptor name="pdfAccessCheckInterceptor" class="com.mps.journal.webapp.interceptor.PdfAccessCheckInterceptor" />
+			<interceptor name="masqueradeUserInterceptor" class="com.mps.common.webapp.interceptor.MasqueradeUserInterceptor" />
+			<interceptor name="institutionLoginInterceptor" class="com.mps.common.webapp.interceptor.InstitutionLoginInterceptor" />
+			<interceptor name="bookAccessInterceptor" class="com.mps.book.webapp.interceptor.BookAccessCheckInterceptor" />
+			<interceptor name="chapterAccessCheckInterceptor" class="com.mps.book.webapp.interceptor.ChapterAccessCheckInterceptor" />
+			<interceptor name="readerAccessCheckInterceptor" class="com.mps.book.webapp.interceptor.ReaderAccessCheckInterceptor" />
+			<interceptor name="ciplaAuthenticationInterceptor" class="com.mps.ciplamed.webapp.interceptor.CiplaAuthenticationInterceptor" />
+			<interceptor name="searchAnalyticsInterceptor" class="com.mps.analytic.webapp.interceptor.SearchAnalyticsInterceptor" />
+			<interceptor name="ciplaSessionTrackingInterceptor" class="com.mps.ciplamed.webapp.interceptor.CiplaSessionTrackingInterceptor" />
+			
+			<interceptor name="articlePdfAccessCheckInterceptor" class="com.mps.journal.webapp.interceptor.ArticlePdfAccessCheckInterceptor" />
+			<!-- <interceptor name="caseAccessInterceptor" class="com.mps.cases.webapp.interceptor.CaseAccessCheckInterceptor" /> -->
+			
+			
+			<!-- Analytics Interceptor  -->
+			<interceptor name="bookAccessAnalyticsInterceptor" class="com.mps.book.webapp.interceptor.BookAccessAnalyticsInterceptor" />
+			<interceptor name="videosAccessAnalyticsInterceptor" class="com.mps.video.webapp.interceptor.VideosAccessAnalyticsInterceptor" />
+			<interceptor name="journalAccessAnalyticsInterceptor" class="com.mps.journal.webapp.interceptor.JournalAccessAnalyticsInterceptor" />
+			<interceptor name="userAccessAnalyticsInterceptor" class="com.mps.common.webapp.interceptor.UserAccessAnalyticsInterceptor" />
+			<interceptor name="ciplaUserAccessAnalyticsInterceptor" class="com.mps.common.webapp.interceptor.CiplaUserAccessAnalyticsInterceptor" />
+			<interceptor name="chapterAccessAnalyticsInterceptor" class="com.mps.book.webapp.interceptor.ChapterAccessAnalyticsInterceptor" />
+			<interceptor name="articleAccessAnalyticsInterceptor" class="com.mps.journal.webapp.interceptor.ArticleAccessAnalyticsInterceptor" />
+			<interceptor name="videoAtlasAccessAnalyticsInterceptor" class="com.mps.video.webapp.interceptor.VideoAtlasAccessAnalyticsInterceptor" />
+			<interceptor name="mCQAccessAnalyticsInterceptor" class="com.mps.mcq.webapp.interceptor.MCQAccessAnalyticsInterceptor" />
+			<interceptor name="caseAccessAnalyticsInterceptor" class="com.mps.cases.webapp.interceptor.CaseAccessAnalyticsInterceptor" />
+			
+			<!-- <interceptor name="homeRedirect" class="com.mps.common.webapp.interceptor.PageRedirectInterceptor" /> -->
+			<!-- <interceptor name="localeUpdate" class="com.mps.common.webapp.interceptor.LocaleInterceptor" /> -->
+			
+			<!-- Copied from struts-default.xml and changed validation exclude methods -->
+			<interceptor-stack name="defaultStack">
+				<interceptor-ref name="fetchCommonData" />
+				<interceptor-ref name="authInterceptor" />
+			<!-- 	<interceptor-ref name="sessionTimeout" /> -->
+				<interceptor-ref name="cacheControl" />
+				<!-- <interceptor-ref name="abuseMonitoringInterceptor" /> -->
+				<!-- <interceptor-ref name="accessDenied" /> -->
+				<interceptor-ref name="exception" />
+				<interceptor-ref name="alias" />
+				<interceptor-ref name="servletConfig" />
+				<interceptor-ref name="prepare" />
+				<!-- <interceptor-ref name="i18n" />
+				<interceptor-ref name="localeUpdate" /> -->
+				<interceptor-ref name="chain" />
+				<interceptor-ref name="debugging" />
+				<interceptor-ref name="profiling" />
+				<interceptor-ref name="scopedModelDriven" />
+				<interceptor-ref name="modelDriven" />
+				<!-- <interceptor-ref name="fileUpload" /> -->
+				<interceptor-ref name="checkbox" />
+				<interceptor-ref name="staticParams" />
+				<!-- <interceptor-ref name="homeRedirect" /> -->
+				<interceptor-ref name="params">
+					<param name="excludeParams">dojo\..*,^assets\*</param>
+				</interceptor-ref>
+				<interceptor-ref name="conversionError" />
+				<interceptor-ref name="validation">
+					<param name="excludeMethods">cancel,execute,delete,edit,list</param>
+				</interceptor-ref>
+				<interceptor-ref name="workflow">
+					<param name="excludeMethods">input,back,cancel,browse</param>
+				</interceptor-ref>
+			</interceptor-stack>
+
+			<interceptor-stack name="struts-minimal">
+				<interceptor-ref name="exception" />
+				<interceptor-ref name="alias" />
+				<interceptor-ref name="servletConfig" />
+				<interceptor-ref name="prepare" />
+				<interceptor-ref name="chain" />
+				<interceptor-ref name="debugging" />
+				<interceptor-ref name="profiling" />
+				<interceptor-ref name="scopedModelDriven" />
+				<interceptor-ref name="modelDriven" />
+				<interceptor-ref name="checkbox" />
+				<interceptor-ref name="staticParams" />
+				<interceptor-ref name="params">
+					<param name="excludeParams">dojo\..*,^assets\*</param>
+				</interceptor-ref>
+				<interceptor-ref name="conversionError" />
+				<interceptor-ref name="validation">
+					<param name="excludeMethods">cancel,execute,delete,edit,list</param>
+				</interceptor-ref>
+				<interceptor-ref name="workflow">
+					<param name="excludeMethods">input,back,cancel,browse</param>
+				</interceptor-ref>
+			</interceptor-stack>
+			
+			<interceptor-stack name="fileUploadStack">
+				<interceptor-ref name="fileUpload" />
+				<interceptor-ref name="defaultStack" />
+			</interceptor-stack>
+			<interceptor-stack name="accessCheck">
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="accessChckInterceptor" />
+				<interceptor-ref name="freeCreditCheckInterceptor" />
+			</interceptor-stack>
+			<interceptor-stack name="instloginCheck">
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="institutionLoginInterceptor" />
+			</interceptor-stack>
+			<interceptor-stack name="bookAccessCheck">
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="bookAccessInterceptor" />
+			</interceptor-stack>
+			<interceptor-stack name="chapterAccessCheck">
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="chapterAccessCheckInterceptor" />
+			</interceptor-stack>
+			<interceptor-stack name="readerAccessCheck">
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="chapterAccessCheckInterceptor" />
+				<interceptor-ref name="readerAccessCheckInterceptor" />
+			</interceptor-stack>
+			<interceptor-stack name="pdfAccessCheck">
+				
+				<interceptor-ref name="defaultStack" />
+				<interceptor-ref name="accessCheck"/>
+				<interceptor-ref name="pdfAccessCheckInterceptor" />				
+			</interceptor-stack>
+			<interceptor-stack name="searchAnalytics">
+			<interceptor-ref name="defaultStack" />
+			<interceptor-ref name="searchAnalyticsInterceptor" />			
+			</interceptor-stack>
+		</interceptors>
+
+		<default-interceptor-ref name="defaultStack" />
+
+		<global-results>
+			<result name="home" type="redirectAction">home</result>
+			<result name="dataAccessFailure">/WEB-INF/pages/error.jsp</result>
+		</global-results>
+
+		<global-exception-mappings>
+			<exception-mapping exception="org.springframework.dao.DataAccessException" result="dataAccessFailure" />
+		</global-exception-mappings>
+
+		<!-- Add additional actions here -->
+		<action name="*">
+			<result></result>
+		</action>
+	</package>
+
+	<package name="accesscheck" extends="default">
+		<action name="renderArticle" class="com.mps.journal.webapp.action.ContentRenderAction" method="renderArticle">
+			<interceptor-ref name="accessCheck" />
+			<result name="success" type="freemarker">ftl/journal/article.ftl</result>
+			<result name="articleRedirect" type="redirect">${redirectURL}</result>
+		</action>
+
+		<action name="renderArticlePdf" class="com.mps.journal.webapp.action.ContentRenderAction" method="renderArticlePdf">
+			<interceptor-ref name="accessCheck" />
+			<interceptor-ref name="pdfAccessCheckInterceptor" />
+			<interceptor-ref name="articleAccessAnalyticsInterceptor" />
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="renderJArticlePdf" class="com.mps.journal.webapp.action.ContentRenderAction" method="renderJArticlePdf">
+			<interceptor-ref name="accessCheck" />
+			<interceptor-ref name="pdfAccessCheckInterceptor" />
+			<interceptor-ref name="articleAccessAnalyticsInterceptor" />
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="renderSearchArticlePdf" class="com.mps.journal.webapp.action.ContentRenderAction" method="renderArticlePdf">
+			<interceptor-ref name="accessCheck" />
+			<interceptor-ref name="articlePdfAccessCheckInterceptor" />
+			<interceptor-ref name="articleAccessAnalyticsInterceptor" />
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+		<action name="renderBookPdf" class="com.mps.book.webapp.action.BookBrowseAction" method="renderBookPdf">
+			
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+		<!-- Catalouge Pdf Download -->
+		
+		<action name="downloadCataloguePDF" class="com.mps.journal.webapp.action.PublicationAction" method="downloadCataloguePDF">
+
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+     <!-- 	<action name="renderReviewBookHtml" class="com.mps.book.webapp.action.BookBrowseAction" method="renderReviewHTMLFile">
+			
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+     -->
+		<action name="renderSupplementaryFile" class="com.mps.journal.webapp.action.ContentRenderAction" method="renderSupplementaryFile">
+			<interceptor-ref name="accessCheck" />
+			<interceptor-ref name="pdfAccessCheckInterceptor" />
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+ 		<action name="exportSearchResults" class="com.mps.common.webapp.action.SearchAction" method="exportSearchResults">
+		
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+            <!--  <action name="ciplaSearchExportSearchResults" class="com.mps.ciplamed.webapp.action.CiplaSearchAction" method="ciplaSearchExportResults">
+
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action> -->
+		<action name="csvDownload" class="com.mps.journal.webapp.action.PublicationAction" method="csvDownload">
+
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="exportSubscriptionResults" class="com.mps.journal.webapp.action.SubscriptionAction" method="exportSubscriptionResults">
+	
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+	</package>
+	<package name="jsonStack" extends="json-default">
+		<action name="saveNewsRating" class="com.mps.common.webapp.action.NewsAction" method="saveRating">
+			<result type="json">
+				<param name="includeProperties">loggedIn,avgRate,review</param>
+				<param name="excludeNullProperties">true</param>
+				<param name="noCache">true</param>
+			</result>
+		</action>
+		<action name="ajaxSearch" class="com.mps.common.webapp.action.SearchAction" method="ajaxSearch">
+			<result type="json" />
+		</action>
+		<action name="institutelist" class="com.mps.common.webapp.action.ShibbolethLoginAction" method="shibbolethInstituteList">
+			<result type="json" />
+		</action>
+		<action name="institutelistByKeyword" class="com.mps.common.webapp.action.ShibbolethLoginAction" method="shibbolethInstituteListByKeyword">
+			<result type="json" />
+		</action>
+		<action name="generateProforma" class="com.mps.journal.webapp.action.BrowseAction" method="generateProforma">
+			<result type="json" />
+		</action>
+		<action name="orderReprints" class="com.mps.journal.webapp.action.BrowseAction" method="orderReprints">
+			<result type="json" />
+		</action>
+		<action name="rightsPer" class="com.mps.journal.webapp.action.BrowseAction" method="rightsPer">
+			<result type="json" />
+		</action>
+		<action name="fetchBookList" class="com.mps.book.webapp.action.BookCartAction" method="fetchBookList">
+			<result type="json" />
+		</action>
+		<action name="manuscriptTrackDetail" class="com.mps.journal.webapp.action.PublicationAction" method="manuscriptTrackDetail">
+			<result type="json" />
+		</action>
+		<action name="checkArtifactAvailabilityToCart" class="com.mps.journal.webapp.action.CartAction" method="checkArtifactAvailabilityToCart">
+			<result type="json" />
+		</action>
+		
+		<!-- Reader Related Actions -->
+		<action name="saveNotes" class="com.mps.book.webapp.action.ChapterReaderAction" method="saveNotes">
+			<result type="json" />
+		</action>
+		<action name="deleteNotes" class="com.mps.book.webapp.action.ChapterReaderAction" method="deleteNotes">
+			<result type="json" />
+		</action>
+		<action name="saveAnnotation" class="com.mps.book.webapp.action.ChapterReaderAction" method="saveAnnotation">
+			<result type="json" />
+		</action>
+		<action name="removeAnnotation" class="com.mps.book.webapp.action.ChapterReaderAction" method="removeAnnotation">
+			<result type="json" />
+		</action>
+		<action name="deleteAnnotation" class="com.mps.book.webapp.action.ChapterReaderAction" method="deleteAnnotation">
+			<result type="json" />
+		</action>
+		
+		<action name="fetchVolumeList" class="com.mps.journal.webapp.action.BrowseAction" method="fetchVolumeList">
+			<result type="json" />
+		</action>
+		<action name="passwordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action> 
+		<action name="entPasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="entPharmaUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="entPharmaForgotPasswordAction">
+			<result type="json" />
+		</action>
+		<action name="organsPasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="organsPharmaUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="organsPharmaForgotPasswordAction">
+			<result type="json" />
+		</action>
+		<action name="orthoPasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="orthoPharmaUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="orthoPharmaForgotPasswordAction">
+			<result type="json" />
+		</action>
+		<action name="iMedicinePasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="iMedicineUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="iMedicineForgotPasswordAction">
+			<result type="json" />
+		</action>
+		<action name="obgynPasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="obgynPharmaUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="obgynPharmaForgotPasswordAction">
+			<result type="json" />
+		</action>
+		
+		<action name="guidermPasswordHint" class="com.mps.common.webapp.action.PasswordHintAction" method="passwordReset">
+			<result type="json" />
+		</action>
+		<action name="guidermUpdatePassword" class="com.mps.common.webapp.action.PasswordHintAction" method="guidermForgotPasswordAction">
+			<result type="json" />
+		</action>
+		<!--SCHOLARSTOR-1164(Starts) -->
+		<action name="placeOrderMail" class="com.mps.journal.webapp.action.CartAction" method="placeOrderMail">
+			<result type="json" />
+		</action>
+		<!-- PayPal -->
+		<action name="prePlaceOrderMail" class="com.mps.journal.webapp.action.CartAction" method="prePlaceOrderMail">
+			<result type="json" />
+		</action>
+	<action name="savePlaceOrderRegistration" class="com.mps.journal.webapp.action.CartAction" method="savePlaceOrderRegistration">
+			<result type="json" />
+		</action>
+		
+		<!-- Common notification actions -->
+		<action name="needHelp" class="com.mps.common.webapp.action.MailAction" method="needHelp">
+            <interceptor-ref name="fileUploadStack">
+                <param name="maximumSize">1048576</param>
+                <param name="allowedTypes">image/png,image/gif,image/jpeg,image/pjpeg</param>
+            </interceptor-ref>
+            <result type="json" />
+        </action>
+        <action name="feedback" class="com.mps.common.webapp.action.MailAction" method="feedback">
+        	<result type="json" />
+        </action>
+        <action name="trialAccess" class="com.mps.common.webapp.action.MailAction" method="trialAccess">
+        	<result type="json" />
+        </action>
+        <action name="sendQuery" class="com.mps.common.webapp.action.MailAction" method="sendQuery">
+        	<result type="json" />
+        </action>
+        
+         <action name="saveJEalert" class="com.mps.journal.webapp.action.JournalEAlertAction" method="saveJournalEAlert">
+        	<result type="json" />
+        </action>
+         <action name="sendFreeTrial" class="com.mps.common.webapp.action.FreeTrialAction" method="sendFreeTrial">
+        	<result type="json" />
+        </action>
+        <action name="saveHomeEAlert" class="com.mps.common.webapp.action.EAlertAction" method="saveHomeEAlert">
+        	<result type="json" />
+        </action>
+        <action name="addVideoToFavourite" class="com.mps.video.webapp.action.VideoAction" method="addVideoToFavourite">
+        	<result type="json" />
+        </action>
+        <action name="addVideoAtlasToFavourite" class="com.mps.video.webapp.action.VideoAction" method="addVideoAtlasToFavourite">
+        	<result type="json" />
+        </action>
+        <action name="referToFriend" class="com.mps.book.webapp.action.BookAction" method="referToFriend">
+        	<result type="json" />
+        </action>
+        <action name="recommendToLibrarian" class="com.mps.book.webapp.action.BookAction" method="recommendToLibrarian">
+        	<result type="json" />
+        </action>
+	<!-- SCHOLARSTOR-1362*/ -->
+		<action name="addJournalToFavourite" class="com.mps.journal.webapp.action.PublicationAction" method="addJournalToFavourite">
+			<result type="json" />
+		</action>
+		<action name="saveMCQResult" class="com.mps.mcq.webapp.action.MCQAction" method="saveMCQResult">
+			<result type="json" />
+		</action>
+		<action name="fetchUserFavouriteBooks" class="com.mps.common.webapp.action.MyAccountAction" method="fetchUserFavouriteBooks">
+			<result type="json" />
+		</action>
+		<action name="fetchUserFavouriteJournals" class="com.mps.common.webapp.action.MyAccountAction" method="fetchUserFavouriteJournals">
+			<result type="json" />
+		</action>
+		<action name="fetchUserFavouriteVideoAtlas" class="com.mps.common.webapp.action.MyAccountAction" method="fetchUserFavouriteVideoAtlas">
+			<result type="json" />
+		</action>
+		<action name="fetchUserFavouriteVideo" class="com.mps.common.webapp.action.MyAccountAction" method="fetchUserFavouriteVideo">
+			<result type="json" />
+		</action>
+		<action name="deleteFavouriteBook" class="com.mps.common.webapp.action.MyAccountAction" method="deleteFavouriteBook">
+			<result type="json" />
+		</action>
+		<action name="deleteFavouriteJournal" class="com.mps.common.webapp.action.MyAccountAction" method="deleteFavouriteJournal">
+			<result type="json" />
+		</action>
+		<action name="deleteFavouriteVideoAtlas" class="com.mps.common.webapp.action.MyAccountAction" method="deleteFavouriteVideoAtlas">
+			<result type="json" />
+		</action>
+		<action name="deleteFavouriteVideo" class="com.mps.common.webapp.action.MyAccountAction" method="deleteFavouriteVideo">
+			<result type="json" />
+		</action>
+		<action name="deleteFavouriteCase" class="com.mps.common.webapp.action.MyAccountAction" method="deleteFavouriteCase">
+			<result type="json" />
+		</action>
+		<action name="fetchChapterFileName" class="com.mps.book.webapp.action.ChapterReaderAction" method="fetchChapterFileName">
+			<result type="json" />
+		</action>
+		<action name="deleteSavedSearch" class="com.mps.common.webapp.action.MyAccountAction" method="deleteSavedSearch">
+			<result type="json" />
+		</action>
+		<action name="contactUsMisc" class="com.mps.common.webapp.action.ContactUsAction" method="contactUsMisc">
+			<result type="json" />
+		</action>
+		<action name="reviewerDetails" class="com.mps.book.webapp.action.BookAction" method="reviewerDetails">
+			<result type="json" />
+		</action>
+		<action name="deleteBookMarks" class="com.mps.common.webapp.action.MyAccountAction" method="deleteBookMarks">
+			<result type="json" />
+		</action>
+		<action name="bookmarkChapter" class="com.mps.book.webapp.action.ChapterReaderAction" method="saveBookmark">
+			<result type="json" />
+		</action>
+		<action name="addBookToFavourite" class="com.mps.book.webapp.action.BookAction" method="addBookToFavourite">
+			<result type="json" />
+		</action>
+		<action name="addBookCaseToFavourite" class="com.mps.cases.webapp.action.CaseAction" method="addBookCaseToFavourite">
+			<result type="json" />
+		</action>
+		<action name="fetchUserFavouriteCase" class="com.mps.common.webapp.action.MyAccountAction" method="fetchUserFavouriteCase">
+			<result type="json" />
+		</action>
+
+		<action name="saveSubmitUserReview" class="com.mps.common.webapp.action.RatingReviewAction" method="saveSubmitUserReview">
+			<result type="json" />
+		</action>
+
+		<action name="saveSubmitVideoAtlasUserReview" class="com.mps.common.webapp.action.RatingReviewAction" method="saveSubmitVideoAtlasUserReview">
+			<result type="json" />
+		</action>
+
+		<action name="newReleaseAtHome" class="com.mps.common.webapp.action.HomeAction" method="newReleaseAtHome">
+			<result type="json" />
+		</action>
+
+		<action name="savePurchaseForm" class="com.mps.journal.webapp.action.PublicationAction" method="savePurchaseForm">
+			<result type="json" />
+		</action>
+		<action name="videoReport" class="com.mps.video.webapp.action.VideoAction" method="videoReport">
+			<result type="json" />
+		</action>
+		<action name="checkChapterPdfAvalibility" class="com.mps.book.webapp.action.ChapterAction" method="checkChapterPdfAvalibility">
+			<result type="json" />
+		</action>
+		<action name="validateCaptcha" class="com.mps.book.webapp.action.ChapterAction" method="validateCaptcha">
+			<result type="json" />
+		</action>
+		<action name="downloadAccessCount" class="com.mps.video.webapp.action.VideoAction" method="downloadAccessCount">
+			<result type="json" />
+		</action>
+		<!-- <action name="ciplaCheckAccessLogin" class="com.mps.ciplamed.webapp.action.CiplaHomeAction" method="ciplaCheckAccessLogin">
+			<result type="json"/>
+		</action>
+		<action name="ciplaGetAccessLoginforArticle" class="com.mps.ciplamed.webapp.action.CiplaHomeAction" method="ciplaGetAccessLoginforArticle">
+			<result type="json"/>
+		</action> -->
+<!-- SCHOLARSTOR-1115 -->
+		<!-- <action name="ciplaGetAccessLoginforJournal" class="com.mps.ciplamed.webapp.action.CiplaHomeAction" method="ciplaGetAccessLoginforJournal">
+			<result type="json"/>
+		</action> -->
+		<action name="mostViewed" class="com.mps.common.webapp.action.HomeAction" method="mostViewed">
+			<result type="json" />
+		</action>
+		<action name="subscribeContentArticlePdf" class="com.mps.journal.webapp.action.PublicationAction" method="subscribeContentArticlePdf">
+			<result type="json" />
+		</action>
+		<!-- SCHOLATSTOR-1115 start -->
+		<action name="checkArticleAvailability" class="com.mps.journal.webapp.action.PublicationAction" method="checkArticleAvailability">
+			<result type="json" />
+		</action>
+		
+		
+		
+	<action name="deleteOrderButton" class="com.mps.journal.webapp.action.CartAction" method="deleteOrderButton">
+			<result type="json" />
+		</action> 
+	<action name="getUserRoleByEmail" class="com.mps.common.webapp.action.HomeAction" method="getUserRoleByEmail">
+			<result type="json" />
+		</action>	
+	<action name="getUserByUname" class="com.mps.common.webapp.action.HomeAction" method="getUserByUname">
+			<result type="json" />
+		</action>
+	</package>
+	
+	
+	<package name="bookaccesscheck" extends="default">
+	<action name="downloadChapterPdfWithName" class="com.mps.book.webapp.action.ChapterAction" method="downloadChapterPdfWithName">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+			
+		</action>
+ 
+	 <action name="downloadsuplementryFIle" class="com.mps.journal.webapp.action.SubscriptionAction" method="downloadsuplementryFIle">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action> 
+		<action name="downloadBookEpub" class="com.mps.book.webapp.action.BookAction" method="downloadBookEpub">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">inline;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		
+		<action name="renderVideo" class="com.mps.video.webapp.action.VideoAction" method="renderVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+
+		<action name="renderSelectedJournalVideo" class="com.mps.video.webapp.action.VideoAction" method="renderSelectedJournalVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="downloadVideo" class="com.mps.video.webapp.action.VideoAction" method="downloadVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<!--  Scholarstor-1264 -->
+		<action name="journalDownloadVideo" class="com.mps.video.webapp.action.VideoAction" method="journalDownloadVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="renderJournalVideo" class="com.mps.journal.webapp.action.PublicationAction" method="renderJournalVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+		<action name="csvFilterSel" class="com.mps.common.webapp.action.LibrarianAction" method="csvFilterSel">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">attachment;filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+	</package>
+	<!-- <package name="ciplamed" extends="default">
+	<action name="renderCiplaVideo" class="com.mps.ciplamed.webapp.action.CiplaBrowseAction" method="renderCiplaVideo">
+			<result name="success" type="stream">
+				<param name="contentType">${contentType}</param>
+				<param name="inputName">inputStream</param>
+				<param name="contentDisposition">${downloadFile};filename="${fileName}"</param>
+				<param name="bufferSize">1024</param>
+			</result>
+		</action>
+	</package> -->
+	
+</struts>

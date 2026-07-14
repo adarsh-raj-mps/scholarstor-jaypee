@@ -1,0 +1,215 @@
+/* START theme color css for docbook4 */
+.XSLTViewArea, .XSLTFrontViewArea {
+	background: #24344d;
+	-moz-box-shadow: 0 1px 2px rgba(0, 0, 0, .15), 0 -1px 0
+		rgba(0, 0, 0, .02);
+	-webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, .15), 0 -1px 0
+		rgba(0, 0, 0, .02);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .15), 0 -1px 0 rgba(0, 0, 0, .02);
+}
+
+.section a, .chapter a {
+	color: #4d8cf0;
+}
+
+.psubchapter {
+	color: #6e8ec0;
+}
+
+.blockquotestyle {
+	background: #192231;
+	border-left: 4px solid #6e8ec0;
+}
+
+.chapterTitle, .chapterNoLabelTitle {
+	background: #5a7092;
+	border-bottom: solid 1px #7c98c3;
+	color: rgba(225, 235, 245, .9);
+}
+
+.fulltextData .chapter .chheadertable .chapterlabel {
+	background-color: #192231;
+}
+
+.sectionTitle{border-bottom:1px solid #ccc;}
+.sectionTitle .titleSpan {
+	 border-left: 31px solid #bababa; 
+	color: #ffffff;
+}
+.XSLTFrontViewArea .prefaceTitle {    
+    border-left: 31px solid #bababa; 
+	color: #ffffff;
+}
+.XSLTFrontViewArea .bookTitle {
+        background: #3c495f;
+        }
+.tableheading {
+	background-color: #192231;
+	color: #fff;
+}
+
+.all th {
+	background: #5a7092;
+}
+
+.all th, .all td {
+	border: 1px solid #2e3f5b;
+}
+
+.figlabel {
+	color: #4d8cf0;
+}
+
+.st1 {
+	stroke: #fff !important;
+}
+
+.st0 {
+	fill: #fff !important;
+}
+
+.blockquotestyle em {
+	color: rgba(225, 235, 245, .9)
+}
+
+.tablestyle {
+	box-shadow: 0px 0px 4px #1b1f27;
+}
+
+.reflist li {
+	color: rgba(225, 235, 245, .9);
+}
+
+.iconColor {
+	background: rgb(238, 174, 202);
+	background: linear-gradient(100deg, rgba(238, 174, 202, 1) 0%,
+		rgba(148, 187, 233, 1) 100%);
+}
+
+.sideborder {
+	background: #ccc;
+}
+
+.dropdown-item.active, .dropdown-item:active {
+	background-color: #5a7092;
+}
+
+.bottomPageLast, .bottomPage, .bottomPageEnd {
+    background: #0ca5bd;
+    box-shadow: 2px 2px 4px #888888;
+    border: 1px solid #c0c0c0;
+    color: #ffffff !important;
+}
+.sectionBlock {
+    border-top: 1px solid #3c4a60;
+    border-bottom: 1px solid #3c4a60;
+}
+.tocstyle {
+    background-color: #4a5a6c;
+    border: solid 1px #657180;
+    box-shadow: 0px 2px 6px #010102;
+}
+.tocHeader {
+    background-color: #5a7092;
+}
+.sidebar {
+
+    border: 1px solid #657180;
+    background: #4a5a6c;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+
+}
+.sidebar .sidebarTitle {
+
+    background: #5a7092;
+    color: #fff;
+}
+
+.rightsidenav {
+    background-color: #263347;
+    -moz-box-shadow: 0 0 12px #050505;
+    -webkit-box-shadow: 0 0 12px #050505;
+    box-shadow: 0 0 12px #050505;
+    -moz-box-shadow: 0 0 12px #050505;
+}
+.rightNavHeading {
+    border-bottom: 1px solid  #777;
+
+}
+.viewNoteTitleDisplay, .viewNoteDescDisplay{color:#000}
+/* END theme color css */
+
+/*START color theme css for reader*/
+body {
+	background: #192231;
+	color: rgba(225, 235, 245, .9);
+}
+
+.stickyHeader {
+	background: #192231;
+	border-bottom: 1px solid #3c4a60;
+}
+
+.topIcons a {
+	background-color: #24344d;
+	border: 1px solid #3c4a60;
+}
+
+#jumpToPage {
+	border: 1px solid #3c4a60;
+	background: #24344D;
+}
+
+.coverImageDiv {
+	background: #24344d;
+	border-bottom: 1px solid #3c4a60;
+}
+
+.sidenav {
+	background: #131c29;
+}
+
+#tocMenu li a, .toc .symbol-close:before, .toc .symbol-open:before {
+	color: rgba(225, 235, 245, .7)
+}
+
+.lefttabBottom {
+	background: #192231;
+	border-top: 1px solid #3c4a60;
+}
+
+.lefttabBottom .nav-tabs li a {
+	color: rgba(225, 235, 245, .7);
+	transition: 0.5s all;
+}
+
+.lefttabBottom .nav-tabs li a:hover {
+	border-color: transparent;
+	background: #3c4a60;
+	color: #fff;
+}
+
+.tocLabelSpan {
+	color: #4d8cf0;
+}
+
+#closeNav, #openNav {
+	color: #192231 !important;
+}
+
+.indexdiv>dl {
+	background: #24344d;
+}
+
+.indexdiv h3.title {
+	background: #24344d;
+	color: #fff;
+}
+.themeDropdown a {
+    background: transparent;
+    color: #000;
+    border: 0;
+    border-bottom: 1px solid #e9ecef;
+}
+.btn-notes{background-color: #fff!important;color: #000;border-color: #6c757d;background-image: none;}
+/*END color theme css */

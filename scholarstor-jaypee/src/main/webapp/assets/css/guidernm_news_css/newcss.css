@@ -1,0 +1,1012 @@
+.bannerImage{
+    width: 100vw;
+}
+.actionBox{
+    background-color: #F4F4F4;
+    width: 80vw;
+    margin-left: 10vw;
+    margin-right: 10vh;
+    padding: 5.0rem;
+    margin-top: 5.0rem;
+    margin-bottom: 5.0rem;
+    box-shadow: .0rem .4rem .4rem rgba(0, 0, 0, 0.25);
+    border-radius: 25rem;
+}
+
+.activeActionBox{
+    background-color: #F4F4F4;
+    padding: 5.0rem;
+}
+
+.sectionTitle{
+    color: #000000;
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.landingInputField{
+    width: 88%;
+    height: 5.0rem;
+    margin-bottom: 1.0rem;
+    padding: .05rem .15rem;
+    background: #FFFFFF;
+    border: 0.05rem solid #135A8C;
+    box-sizing: border-box;
+    border-radius: 10.0rem;
+    box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+    /* transform: matrix(1, 0, 0, -1, 0, 0); */
+}
+
+.landingInputField:focus-visible{
+    outline: none;
+}
+
+.searchInputField{
+    /* width: 80%; */
+    color: #757575;
+    width: auto;
+    height: 50px;
+    padding: .5rem 1.5rem;
+    background: #FFFFFF;
+    border: 0.05rem solid #135A8C;
+    box-sizing: border-box;
+    border-radius: 10.0rem;
+    box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+    /* transform: matrix(1, 0, 0, -1, 0, 0); */
+}
+
+.searchInputField:focus-visible{
+    outline: none;
+}
+
+.actionBtn{
+    background-color: #ec1822;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border-radius: .5rem;
+    display: block;
+    border: none;
+    height: 4.0rem;
+    width: 15.0rem;
+    margin-top: 1.0rem;
+    margin-bottom: 1.0rem;
+}
+
+.landingLink, .landingLink:hover, .landingLink:active{
+    text-decoration: none;
+    color: #135A8C;
+    font-size: 1.4rem;
+    font-weight: 50.0;
+    cursor: pointer;
+}
+
+.customDescription{
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.4rem;
+    font-weight: 50.0;
+    cursor: pointer;
+    margin-bottom: .5rem;
+}
+
+/* Register Page CSS */
+
+.fullRegisterBackground{
+    background-image: url('../assets/gi_new/register.jpg');
+    padding: 5.0rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.registerDiv{
+    padding: 1.5rem;
+    margin-left: 10.0rem;
+    border-radius: 1.5rem;
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0rem 5rem 15rem;
+    margin-top: 10.0rem;
+    margin-bottom: 10.0rem;
+}
+
+.successDiv{
+    padding: 1.5rem;
+    margin-left: 10.0rem;
+    border-radius: 1.5rem;
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0.rem .5rem 1.5rem;
+    margin-top: 10.0rem;
+    margin-bottom: 10.0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.successMsg{
+    height: 12.0rem;
+    width: 12.0rem;
+    margin-top: 2.0rem;
+    margin-bottom: 2.0rem;
+}
+
+.customRegisterInput{
+    height: 4.5rem!important;
+    border-radius: 2.5rem!important;
+    padding-left: 1.5rem!important;
+    padding-right: 1.5rem!important;
+    margin-top: .5rem!important;
+    margin-bottom: .5rem!important;
+    box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+    border: 0.05rem solid #135A8C;
+}
+
+.registerHeading{
+    color: #135A8C;
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: .0rem;
+}
+
+.registerHeadingHome{
+    color: #135A8C;
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 0rem;
+    font-style: italic;
+}
+
+.registerHeadingDiv{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.gCircleLogo{
+    height: 4.2rem;
+    width: 4.2rem;
+}
+
+.gCircleLogoHome{
+    height: 5.8rem;
+    width: 5.8rem;
+}
+
+.conditionText{
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.6rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: .0rem;
+}
+
+.HomeBanner{
+    width: 10.0vw;
+    max-height: 60.0rem;
+    object-fit: cover;
+}
+
+.NewsBanner{
+    width: 100%;
+    /* max-height: 60.0rem;
+    object-fit: cover; */
+}
+
+.homeContainer{
+    padding: 5.0rem 10.0rem;
+}
+
+.sectionHeadingDiv{
+    display: flex;
+    align-items: center;
+    height: 6.0rem;
+}
+
+.plainLine{
+    border: .1rem solid #ccc;
+    width: 100%;
+}
+
+.registerHeadingContentDiv{
+    position: absolute;
+    display: flex;  
+    background-color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    padding-right: 4.0rem;
+}
+
+.homeContentBox{
+    padding: 10px 50px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+
+}
+
+
+.newsItemBox{
+    background-color: #ffffff;
+    padding: 1.0rem 2.0rem;
+    box-shadow: rgba(0, 0, 0, 0.15) .0rem .5rem .5rem;
+    margin-top: 1.0rem;
+    margin-bottom: 10rem;
+}
+
+.newsItemImageDiv{
+   /* width: 140rem;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsItemImage{
+   /* height: 100rem;
+    width: 140rem;*/
+    border-radius: .5rem;
+}
+
+.newsItemDiv{
+      width: 100%;
+    margin-left: 0px;
+    padding-left: 30px;
+    margin-bottom: 24px;
+    padding: 10px 10px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 10px rgb(0 0 0 / 25%);
+    border-radius: 10px;
+}
+
+.pagesItemDiv{
+    height: 40.0rem;
+    margin: 1.5rem 3.0rem;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    margin-bottom: 5.0rem;
+    position: relative;
+
+    background: #F4F4F4;
+    border-radius: 1.0rem;
+    /* transform: matrix(-1, 0, 0, 1, 0, 0); */
+}
+.newsItemHeading{
+  
+     color: #21263D;
+    font-family: 'Markazi Text', serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 3.0rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* number of lines to show */
+    -webkit-box-orient: vertical;
+    margin-bottom: .5rem;
+}
+
+.itemIconDiv{
+    align-items: center;
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+    /* justify-content: center; */
+}
+
+.newsItemHeadingPage{
+  font-family: Markazi Text, serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    margin-bottom: 0;
+    margin-top: 24px;
+}
+
+.newsItemAuthorPage{
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: .0rem;
+    color: #21263D;
+}
+
+.newsItemAuthor{
+    font-size: 1.6rem;
+    color: #21263D;
+    margin-bottom: .0rem  ;
+}
+
+.pageBoxHeading{
+    font-family: 'Roboto', serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 2.4rem;
+    line-height: 2.6rem;
+    display: flex;
+    align-items: center;
+    color: #000000;
+    margin-top: 2.0rem;
+}
+
+
+.pagesItemImage{
+    height: 25.0rem;
+    width: 100%;
+    border-radius: .5rem;
+}
+
+.checkBox:focus{
+    box-shadow: none!important;
+}
+
+.customContactInput{
+    height: 4.5rem!important;
+    border-radius: 1.0rem!important;
+    padding-left: 1.5rem!important;
+    padding-right: 1.5rem!important;
+    margin-top: .5rem!important;
+    margin-bottom: .5rem!important;
+    box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+}
+
+.customContactTextArea{
+    border-radius: 1.0rem!important;
+    padding-left: 1.5rem!important;
+    padding-right: 1.5rem!important;
+    margin-top: .5rem!important;
+    margin-bottom: .5rem!important;
+    box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+}
+
+.btnLink, .btnLink:hover, .btnLink:active{
+    background-color: #145a8d;
+    color: #ffffff!important;
+    padding: .5rem 1.0rem;
+    border-radius: 10.0rem;
+    position: absolute;
+    bottom: 2.0rem;
+    left: 1.5rem;
+    text-align: center;
+}
+
+.newsHeadingContentDiv{
+    display: flex;  
+    background-color: #ffffff;
+    margin-top: 2.0rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.highlightBox{
+    background-color: #F4F4F4;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    margin-bottom: 2.0rem;   
+}
+
+.searchStringBox{
+    margin-top: 1.5rem;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.goBtn, .goBtn:hover, .goBtn:active{
+    background-color: #ec1822;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 2.5rem;
+    border: none;
+    color: #ffffff;
+    margin-left: 1.0rem;
+}
+
+.carousel-with-custom-dots {
+    margin-top: 10.0rem;
+    padding-bottom: 10.0rem;
+  }
+  .custom-dot {
+    border: none;
+    margin: 1.0rem;
+    outline: none;
+  }
+  .custom-dot--active {
+    transform: scale(1.3);
+    outline: auto;
+  }
+
+  .sortDiv{
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      margin-top: 1.5rem;
+  }
+
+  .searchResultDiv{
+      margin-top: 5.0rem;
+      margin-bottom: 5.0rem;
+      min-height: 50.0rem;
+  }
+
+  .noresultfound{
+    font-size: 2.4rem;
+    color: #21263D;
+    font-weight: 600;
+    margin-bottom: .0rem;
+  }
+
+  .newsSearchTitle{
+    color: #135A8C;
+    font-size: 2.0rem;
+    font-weight: 60.0;
+    margin-bottom: .0rem;
+    font-family: 'Markazi Text', serif;
+  }
+
+  .newsSearchSubTitle{
+    color: #ccc;
+    font-size: 1.6rem;
+    /* font-weight: 600; */
+    margin-bottom: .0rem;
+  }
+
+  .newsSearchResult{
+      margin-bottom: 4.0rem;
+  }
+
+  .relatedNewsItemHeading{
+    color: #135A8C;
+    font-size: 2.0rem;
+    font-weight: 600;
+    margin-bottom: .0rem;
+  }
+
+  .inlineNumberText{
+    margin-left: .5rem;
+    margin-right: 2.0rem;
+    font-size: 1.5rem;
+    color:"#21263D"  
+  }
+
+  .likeButton{
+    all: unset;
+    padding: .5rem 1.5rem;
+    border: 1rem solid #ec1822;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    float: right;
+    border-radius: .5rem;
+    color: #ec1822;
+    cursor: pointer;
+  }
+  
+
+  @media screen and (min-width: 600rem) {
+    .sectionDivider{
+        display: none;
+    }
+    .desktopView{
+        display: flex;
+    }
+    .mobileView{
+        display: none!important;
+    }
+
+    .desktopContainer{
+        max-width: 114.0rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+  }
+
+  .newsItemHeading1{
+    color: #21263D;
+    font-family: 'Markazi Text', serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 30px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* number of lines to show */
+    -webkit-box-orient: vertical;
+    margin-bottom: .5rem;
+}
+  @media screen and (max-width: 600px) {
+    .desktopView{
+        display: none!important;
+    }
+    .mobileView{
+        display: flex;
+        margin: .0rem!important;
+    }
+    .homeContainer{
+        padding: 1.0rem 1.0rem;
+    }
+
+    .sliderImage{
+        width: 100%;
+    }
+
+    .actionBox{
+        background-color: #F4F4F4;
+        width: 94vw;
+        margin-left: 3vw;
+        margin-right: 3vh;
+        padding: 1.0rem;
+        margin-top: 1.0rem;
+        margin-bottom: 1.0rem;
+        box-shadow: .0rem .4rem .4rem rgba(0, 0, 0, 0.25);
+        border-radius: 1.5rem;
+    }
+    
+    .activeActionBox{
+        background-color: #F4F4F4;
+        padding: 1.0rem;
+    }
+    
+    .sectionTitle{
+        color: #000000;
+        font-size: 1.6rem;
+        font-weight: 600;
+    }
+    
+    .landingInputField{
+        width: 100%;
+        height: 5.0rem;
+        margin-bottom: 1.0rem;
+        padding: .5rem 1.5rem;
+        background: #FFFFFF;
+        border: 0.05rem solid #135A8C;
+        box-sizing: border-box;
+        border-radius: 10.0rem;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+        /* transform: matrix(1, 0, 0, -1, 0, 0); */
+    }
+    
+    .landingInputField:focus-visible{
+        outline: none;
+    }
+    .mob_view{
+            width: 25% !important;
+        left: 70% !important;
+        padding: 3px 20px !important;
+        text-align: center;
+        height: 4.4rem !important;
+        font-size: 12px;
+    }
+    .searchInputField{
+         width: 50%;
+        /* width: 33%; */
+         /* height: 5.0rem; */
+        height: 4.0rem;
+        padding: .5rem 1.5rem;
+        background: #FFFFFF;
+        border: 0.05rem solid #135A8C;
+        box-sizing: border-box;
+        border-radius: 10.0rem;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+        /* transform: matrix(1, 0, 0, -1, 0, 0); */
+    }
+    
+    .searchInputField:focus-visible{
+        outline: none;
+    }
+    
+    .sectionDivider{
+        border: .1rem solid #135A8C ;
+        border-style: dashed;
+        margin-top: 2.0rem;
+        margin-bottom: 2.0rem;
+    }
+
+    .actionBtn{
+        background-color: #ec1822;
+        color: #ffffff;
+        font-size: 1.4rem;
+        font-weight: bold;
+        border-radius: .5rem;
+        display: block;
+        border: none;
+        height: 4.0rem;
+        width: 15.0rem;
+        margin-top: 1.0rem;
+        margin-bottom: 1.0rem;
+    }
+    
+    .landingLink, .landingLink:hover, .landingLink:active{
+        text-decoration: none;
+        color: #135A8C;
+        font-size: 1.4rem;
+        font-weight: 500;
+        cursor: pointer;
+    }
+    
+    .customDescription{
+        text-decoration: none;
+        color: #000000;
+        font-size: 1.4rem;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: .5rem;
+    }
+
+    .registerHeading{
+        color: #135A8C;
+        font-size: 1.8rem;
+        font-weight: 600;
+        margin-bottom: .0rem;
+    }
+    
+    .registerHeadingHome{
+        color: #135A8C;
+        font-size: 2.0rem;
+        font-weight: 600;
+        margin-bottom: .0rem;
+        font-style: italic;
+    }
+    
+    .registerHeadingDiv{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        margin-bottom: 1.5rem;
+    }
+    
+    .gCircleLogo{
+        height: 3.6rem;
+        width: 3.6rem;
+    }
+    
+    .gCircleLogoHome{
+        height: 4.8rem;
+        width: 4.8rem;
+    }
+    
+    .conditionText{
+        text-decoration: none;
+        color: #000000;
+        font-size: 1.6rem;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: .0rem;
+    }
+
+    .pagesItemDiv{
+        height: 40.0rem;
+        margin: 1.0rem 1.0rem;
+        border-radius: 1.5rem;
+        overflow: hidden;
+        margin-bottom: 5.0rem;
+        position: relative;
+    
+        background: #F4F4F4;
+        border-radius: 1.0rem;
+        /* transform: matrix(-1, 0, 0, 1, 0, 0); */
+    }
+    .newsItemHeading1{
+        font-weight: 500;
+        font-size: 30px;
+        line-height: 30px;
+    }
+    
+    .newsItemHeadingPage{
+        font-family: Markazi Text, serif;
+        font-style: normal;
+        font-weight: 700;
+        font-size: 3.0rem;
+        line-height: 3.0rem;
+        margin-top: 24px;
+    }
+    
+    .newsItemAuthorPage{
+        font-size: 14px;
+        color: #000000;
+        margin-bottom: .0rem;
+        color: #21263D;
+    }
+    
+    .newsItemAuthor{
+        font-size: 14px;
+        color: #21263D;
+        margin-bottom: .0rem  ;
+    }
+    
+    .pageBoxHeading{
+        font-family: 'Roboto', serif;
+        font-style: normal;
+        font-weight: 700;
+        font-size: 2.4rem;
+        line-height: 2.6rem;
+        display: flex;
+        align-items: center;
+        color: #000000;
+        margin-top: 2.0rem;
+    }
+    
+    
+    .pagesItemImage{
+        height: 25.0rem;
+        width: 100%;
+        border-radius: .5rem;
+    }
+    
+    .checkBox:focus{
+        box-shadow: none!important;
+    }
+    
+    .customContactInput{
+        height: 4.5rem!important;
+        border-radius: 1.0rem!important;
+        padding-left: 1.5rem!important;
+        padding-right: 1.5rem!important;
+        margin-top: .5rem!important;
+        margin-bottom: .5rem!important;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+    }
+    
+    .customContactTextArea{
+        border-radius: 1.0rem!important;
+        padding-left: 1.5rem!important;
+        padding-right: 1.5rem!important;
+        margin-top: .5rem!important;
+        margin-bottom: .5rem!important;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+    }
+    
+    .btnLink, .btnLink:hover, .btnLink:active{
+        background-color: #145a8d;
+        color: #ffffff!important;
+        padding: .5rem 1.0rem;
+        border-radius: 10.0rem;
+        position: absolute;
+        bottom: 2.0rem;
+        left: 1.5rem;
+    }
+    
+    .newsHeadingContentDiv{
+        display: flex;  
+        background-color: #ffffff;
+        margin-top: 2.0rem;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    
+    .highlightBox{
+        background-color: #F4F4F4;
+        padding: 2.5rem;
+        border-radius: 1.5rem;
+        margin-bottom: 2.0rem;   
+    }
+    
+    .searchStringBox{
+        margin-top: 1.5rem;
+        margin-top: 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        /* flex-direction: row-reverse; */
+    }
+    
+    .goBtn, .goBtn:hover, .goBtn:active{
+        background-color: #ec1822;
+        /* height: 5.0rem; */
+        height: 4.0rem;
+        width: 5.0rem;
+        border-radius: 2.5rem;
+        border: none;
+        color: #ffffff;
+        margin-left: 1.0rem;
+    }
+    
+    .carousel-with-custom-dots {
+        margin-top: 10.0rem;
+        padding-bottom: 10.0rem;
+      }
+      .custom-dot {
+        border: none;
+        margin: 1.0rem;
+        outline: none;
+      }
+      .custom-dot--active {
+        transform: scale(1.3);
+        outline: auto;
+      }
+    
+      .sortDiv{
+          display: flex;
+          align-items: center;
+          justify-content: flex-end;
+          margin-top: 1.5rem;
+          font-size:19px;
+      }
+    
+      .searchResultDiv{
+          margin-top: 5.0rem;
+          margin-bottom: 5.0rem;
+          min-height: 50.0rem;
+      }
+    
+      .noresultfound{
+        font-size: 2.4rem;
+        color: #21263D;
+        font-weight: 600;
+        margin-bottom: .0rem;
+      }
+    
+      .newsSearchTitle{
+        color: #135A8C;
+        font-size: 2.0rem;
+        font-weight: 600;
+        margin-bottom: .0rem;
+      }
+    
+      .newsSearchSubTitle{
+        color: #ccc;
+        font-size: 1.6rem;
+        /* font-weight: 600; */
+        margin-bottom: .0rem;
+      }
+    
+      .newsSearchResult{
+          margin-bottom: 4.0rem;
+      }
+    
+      .relatedNewsItemHeading{
+        color: #135A8C;
+        font-size: 2.0rem;
+        font-weight: 600;
+        margin-bottom: .0rem;
+      }
+
+      .newsItemDivSmall{
+        /* display: flex; */
+        /* margin-top: 12rem; */
+        margin-bottom: .5rem;
+        padding: .5rem 1.5rem;
+        background: #FFFFFF;
+        box-shadow: .0rem .4rem .4rem rgba(0, 0, 0, 0.25);
+        border-radius: 1.0rem;    
+        /* height: 130rem; */
+    }
+
+    .homeContentBox{
+        /* background-color: #f4f4f4; */
+        padding: 1.0rem 1.0rem;
+        border-radius: 1.0rem;
+        /* margin-top: 50rem; */
+        margin-bottom: 2.0rem;
+        /* height: 500rem; */
+    }
+    
+    
+    .newsItemBox{
+        background-color: #ffffff;
+        padding: 1.0rem 1.0rem;
+        box-shadow: rgba(0, 0, 0, 0.15) .0rem .5rem .5rem;
+        margin-top: 1.0rem;
+        margin-bottom: 10rem;
+    }
+    
+    .newsItemImageDiv{
+        /*width: 140rem;*/
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .newsItemImage{
+        /* height: 100rem; */
+        width: 100%;
+        border-radius: .5rem;
+    }
+    
+    .newsItemDiv{
+        display: flex;
+        /* margin-top: 12rem; */
+        margin-bottom: .5rem;
+        padding: .5rem 1.5rem;
+        background: #FFFFFF;
+        box-shadow: .0rem .4rem .4rem rgba(0, 0, 0, 0.25);
+        /* border-radius: 10rem;     */
+        /* height: 130rem; */
+    }
+    
+    .fullRegisterBackground{
+        background-image: url('../assets/gi_new/register.jpg');
+        padding: 1.0rem;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    
+    .registerDiv{
+        padding: 1.5rem;
+        margin-left: 1.0rem;
+        border-radius: 1.5rem;
+        background-color: #ffffff;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem 1.5rem;
+        margin-top: .2rem;
+        margin-bottom: 2.0rem;
+    }
+    
+    .successDiv{
+        padding: 1.5rem;
+        margin-left: 10.0rem;
+        border-radius: 1.5rem;
+        background-color: #ffffff;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem 1.5rem;
+        margin-top: .1rem;
+        margin-bottom: 10.0rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .successMsg{
+        height: 12.0rem;
+        width: 12.0rem;
+        margin-top: 2.0rem;
+        margin-bottom: 2.0rem;
+    }
+    
+    .customRegisterInput{
+        height: 4.5rem!important;
+        border-radius: 2.5rem!important;
+        padding-left: 1.5rem!important;
+        padding-right: 1.5rem!important;
+        margin-top: .5rem!important;
+        margin-bottom: .5rem!important;
+        box-shadow: rgba(0, 0, 0, 0.35) .0rem .5rem .5rem;
+        border: 0.05rem solid #135A8C;
+    }
+    
+    .registerHeading{
+        color: #135A8C;
+        font-size: 2.4rem;
+        font-weight: 600;
+        margin-bottom: .00rem;
+    }
+    
+    .registerHeadingHome{
+        color: #135A8C;
+        font-size: 2.8rem;
+        font-weight: 600;
+        margin-bottom: .00rem;
+        font-style: italic;
+    }
+    
+    .registerHeadingDiv{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        margin-bottom: 1.5rem;
+    }
+    
+    .gCircleLogo{
+        height: 4.2rem;
+        width: 4.2rem;
+    }
+    
+    .gCircleLogoHome{
+        height: 5.8rem;
+        width: 5.8rem;
+    }
+    
+    .conditionText{
+        text-decoration: none;
+        color: #000000;
+        font-size: 1.6rem;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: .0rem;
+    }
+  }
+
+  

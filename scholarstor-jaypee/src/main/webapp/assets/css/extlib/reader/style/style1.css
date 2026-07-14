@@ -1,0 +1,23 @@
+/* @import url('https://fonts.googleapis.com/css?family=Montserrat:400,500,700|Open+Sans:400,700'); */
+@import url('https://fonts.googleapis.com/css?family=Jura:400,600,700|Righteous&subset=latin-ext');
+    /* 
+    font-family: 'Open Sans', sans-serif;
+    font-family: 'Montserrat', sans-serif;
+    
+    font-family: 'Righteous', cursive;
+    font-family: 'Jura', sans-serif;
+
+    
+	 */
+
+ /* reader.css START */
+ body {font-family: 'Jura', sans-serif;}
+ h1, h2, h3, h4, h5 {font-family: 'Righteous', cursive;}
+.XSLTFrontViewArea  .titlepage h1.title, .fulltextData .chapter > .titlepage h2.title{ font-family: 'Righteous', cursive;}
+
+/* reader.css END */
+
+ /* docbook4.css START */
+ .sectionBlock, .chapterTitle, .chapterNoLabelTitle, .tocstyle, .referenceTitle, .reflist li, .chapterTitle, .chapterNoLabelTitle {font-family: 'Jura', sans-serif;}
+ .sectionTitle .titleSpan, .sectionTitle {font-family: 'Righteous', cursive; }
+ /* docbook4.css END */

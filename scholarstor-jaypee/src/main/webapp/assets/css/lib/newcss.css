@@ -1,0 +1,1011 @@
+.bannerImage{
+    width: 100vw;
+}
+.actionBox{
+    background-color: #F4F4F4;
+    width: 80vw;
+    margin-left: 10vw;
+    margin-right: 10vh;
+    padding: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+}
+
+.activeActionBox{
+    background-color: #F4F4F4;
+    padding: 50px;
+}
+
+.sectionTitle{
+    color: #000000;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.landingInputField{
+    width: 88%;
+    height: 50px;
+    margin-bottom: 10px;
+    padding: 5px 15px;
+    background: #FFFFFF;
+    border: 0.5px solid #135A8C;
+    box-sizing: border-box;
+    border-radius: 100px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    /* transform: matrix(1, 0, 0, -1, 0, 0); */
+}
+
+.landingInputField:focus-visible{
+    outline: none;
+}
+
+.searchInputField{
+    width: 80%;
+    height: 50px;
+    padding: 5px 15px;
+    background: #FFFFFF;
+    border: 0.5px solid #135A8C;
+    box-sizing: border-box;
+    border-radius: 100px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    /* transform: matrix(1, 0, 0, -1, 0, 0); */
+}
+
+.searchInputField:focus-visible{
+    outline: none;
+}
+
+.actionBtn{
+    background-color: #ec1822;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    display: block;
+    border: none;
+    height: 40px;
+    width: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.landingLink, .landingLink:hover, .landingLink:active{
+    text-decoration: none;
+    color: #135A8C;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.customDescription{
+    text-decoration: none;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+/* Register Page CSS */
+
+.fullRegisterBackground{
+    background-image: url('../assets/gi_new/register.jpg');
+    /* padding: 50px; */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.registerDiv{
+    padding: 15px;
+    /* margin-left: 100px; */
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-top: 5%;
+    margin-bottom: 6%;
+}
+
+.successDiv{
+    padding: 15px;
+    margin-left: 100px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.successMsg{
+    height: 120px;
+    width: 120px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.customRegisterInput{
+    height: 45px!important;
+    border-radius: 25px!important;
+    padding-left: 15px!important;
+    padding-right: 15px!important;
+    margin-top: 5px!important;
+    margin-bottom: 5px!important;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    border: 0.5px solid #135A8C;
+}
+
+.registerHeading{
+    color: #135A8C;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 0px;
+}
+
+.registerHeadingHome{
+    color: #135A8C;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 0px;
+    font-style: italic;
+}
+
+.registerHeadingDiv{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.gCircleLogo{
+    height: 42px;
+    width: 42px;
+}
+
+.gCircleLogoHome{
+    height: 58px;
+    width: 58px;
+}
+
+.conditionText{
+    text-decoration: none;
+    color: #000000;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 0px;
+}
+
+.HomeBanner{
+    width: 100vw;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+.NewsBanner{
+    width: 100%;
+    /* max-height: 600px;
+    object-fit: cover; */
+}
+
+.homeContainer{
+    padding: 50px 100px;
+}
+
+.sectionHeadingDiv{
+    display: flex;
+    align-items: center;
+    /* height: 60px; */
+     height: 153px;
+}
+
+.plainLine{
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.registerHeadingContentDiv{
+    position: absolute;
+    display: flex;  
+    background-color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    padding-right: 40px;
+	padding-left: 42px;
+}
+
+.homeContentBox{
+    /*  background-color: #f4f4f4; */
+    padding: 10px 50px;
+    border-radius: 10px;
+    /* margin-top: 50px; */
+    /* margin-bottom: 50px; */
+    /* height: 500px; */
+   /*  width:85%; */
+}
+
+
+.newsItemBox{
+    background-color: #ffffff;
+    padding: 10px 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.newsItemImageDiv{
+   /* width: 140px;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsItemImage{
+   /* height: 100px;
+    width: 140px;*/
+    border-radius: 5px;
+   /*  max-width: 200px; */
+ /*    width: 100%; */
+}
+
+.newsItemDiv{
+  
+    width: 100%;
+    margin-left: 0px;
+    padding-left: 30px;
+/*  margin-bottom: 45px; */
+    margin-bottom: 24px;
+    padding: 10px 10px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 10px rgb(0 0 0 / 25%);
+    border-radius: 10px;
+   
+}
+
+.pagesItemDiv{
+    height: 400px;
+    margin: 15px 9px;
+/*     margin: 15px 30px; */
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 50px;
+    position: relative;
+
+    background: #F4F4F4;
+    border-radius: 10px;
+    /* transform: matrix(-1, 0, 0, 1, 0, 0); */
+}
+.newsItemHeading{
+    //* color: #21263D;
+   /*  font-family: 'Markazi Text', serif; */
+    font-family: 'Markazi Text', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 23px; */
+    color: #21263D;
+    font-family: 'Markazi Text', serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 30px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* number of lines to show */
+    -webkit-box-orient: vertical;
+    margin-bottom: 5px;
+}
+
+.itemIconDiv{
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    /* justify-content: center; */
+}
+
+.newsItemHeadingPage{
+    font-family: 'Markazi Text', serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 39px;
+    margin-bottom: 0;
+}
+
+.newsItemAuthorPage{
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 0px;
+    color: #21263D;
+}
+
+.newsItemAuthor{
+    font-size: 16px;
+    color: #21263D;
+    margin-bottom: 0px  ;
+}
+
+.pageBoxHeading{
+    font-family:'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+/*     font-size: 24px; */
+    line-height: 24px;
+/*     line-height: 26px; */
+    display: flex;
+    align-items: center;
+    color: #000000;
+    margin-top: 20px;
+}
+
+
+.pagesItemImage{
+    height: 250px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.checkBox:focus{
+    box-shadow: none!important;
+}
+
+.customContactInput{
+    height: 45px!important;
+    border-radius: 10px!important;
+    padding-left: 15px!important;
+    padding-right: 15px!important;
+    margin-top: 5px!important;
+    margin-bottom: 5px!important;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+}
+
+.customContactTextArea{
+    border-radius: 10px!important;
+    padding-left: 15px!important;
+    padding-right: 15px!important;
+    margin-top: 5px!important;
+    margin-bottom: 5px!important;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+}
+
+.btnLink, .btnLink:hover, .btnLink:active{
+    background-color: #145a8d;
+    color: #ffffff!important;
+    padding: 10px 38px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: 20px;
+    left: 30%;
+    /* left: 92px; */
+}
+
+.newsHeadingContentDiv{
+    display: flex;  
+    background-color: #ffffff;
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.highlightBox{
+    background-color: #F4F4F4;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;   
+}
+
+.searchStringBox{
+    margin-top: 15px;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.goBtn, .goBtn:hover, .goBtn:active{
+    background-color: #ec1822;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    border: none;
+    color: #ffffff;
+    margin-left: 10px;
+}
+
+.carousel-with-custom-dots {
+    margin-top: 100px;
+    padding-bottom: 100px;
+  }
+  .custom-dot {
+    border: none;
+    margin: 10px;
+    outline: none;
+  }
+  .custom-dot--active {
+    transform: scale(1.3);
+    outline: auto;
+  }
+
+  .sortDiv{
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      margin-top: 15px;
+  }
+
+  .searchResultDiv{
+      margin-top: 50px;
+      margin-bottom: 50px;
+      min-height: 500px;
+  }
+
+  .noresultfound{
+    font-size: 24px;
+    color: #21263D;
+    font-weight: 600;
+    margin-bottom: 0px;
+  }
+
+  .newsSearchTitle{
+    color: #135A8C;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 0px;
+  }
+
+  .newsSearchSubTitle{
+    color: #ccc;
+    font-size: 16px;
+    /* font-weight: 600; */
+    margin-bottom: 0px;
+  }
+
+  .newsSearchResult{
+      margin-bottom: 40px;
+  }
+
+  .relatedNewsItemHeading{
+    color: #135A8C;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 0px;
+  }
+
+  .inlineNumberText{
+    margin-left: 5px;
+    margin-right: 20px;
+    font-size: 15px;
+    color:"#21263D"  
+  }
+
+  .likeButton{
+    all: unset;
+    padding: 5px 15px;
+    border: 1px solid #ec1822;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    float: right;
+    border-radius: 5px;
+    color: #ec1822;
+    cursor: pointer;
+  }
+  
+
+  @media screen and (min-width: 600px) {
+    .sectionDivider{
+        display: none;
+    }
+    .desktopView{
+        display: flex;
+    }
+    .mobileView{
+        display: none!important;
+    }
+
+    .flexslider{
+        max-width: 1140px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+  }
+
+
+  /* @media screen and (max-width: 600px) { */
+  @media screen and (min-device-width: 500px) and (max-device-width: 500px) { 
+    .desktopView{
+        display: none!important;
+    }
+    .mobileView{
+        display: flex;
+        margin: 0px!important;
+    }
+    .homeContainer{
+        padding: 10px 10px;
+    }
+
+    .sliderImage{
+        width: 100%;
+    }
+
+    .actionBox{
+        background-color: #F4F4F4;
+        width: 94vw;
+        margin-left: 3vw;
+        margin-right: 3vh;
+        padding: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 15px;
+    }
+    
+    .activeActionBox{
+        background-color: #F4F4F4;
+        padding: 10px;
+    }
+    
+    .sectionTitle{
+        color: #000000;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    
+    .landingInputField{
+        width: 100%;
+        height: 50px;
+        margin-bottom: 10px;
+        padding: 5px 15px;
+        background: #FFFFFF;
+        border: 0.5px solid #135A8C;
+        box-sizing: border-box;
+        border-radius: 100px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+        /* transform: matrix(1, 0, 0, -1, 0, 0); */
+    }
+    
+    .landingInputField:focus-visible{
+        outline: none;
+    }
+    
+    .searchInputField{
+        width: 100%;
+        height: 50px;
+        padding: 5px 15px;
+        background: #FFFFFF;
+        border: 0.5px solid #135A8C;
+        box-sizing: border-box;
+        border-radius: 100px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+        /* transform: matrix(1, 0, 0, -1, 0, 0); */
+    }
+    
+    .searchInputField:focus-visible{
+        outline: none;
+    }
+    
+    .sectionDivider{
+        border: 1px solid #135A8C ;
+        border-style: dashed;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .actionBtn{
+        background-color: #ec1822;
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: bold;
+        border-radius: 5px;
+        display: block;
+        border: none;
+        height: 40px;
+        width: 150px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .landingLink, .landingLink:hover, .landingLink:active{
+        text-decoration: none;
+        color: #135A8C;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+    }
+    
+    .customDescription{
+        text-decoration: none;
+        color: #000000;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: 5px;
+    }
+
+    .registerHeading{
+        color: #135A8C;
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 0px;
+    }
+    
+    .registerHeadingHome{
+        color: #135A8C;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 0px;
+        font-style: italic;
+    }
+    
+    .registerHeadingDiv{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        margin-bottom: 15px;
+    }
+    
+    .gCircleLogo{
+        height: 36px;
+        width: 36px;
+    }
+    
+    .gCircleLogoHome{
+        height: 48px;
+        width: 48px;
+    }
+    
+    .conditionText{
+        text-decoration: none;
+        color: #000000;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: 0px;
+    }
+
+    .pagesItemDiv{
+        height: 400px;
+        margin: 10px 10px;
+        border-radius: 15px;
+        overflow: hidden;
+        margin-bottom: 50px;
+        position: relative;
+    
+        background: #F4F4F4;
+        border-radius: 10px;
+        /* transform: matrix(-1, 0, 0, 1, 0, 0); */
+    }
+    .newsItemHeading{
+        color: #21263D;
+        font-family: 'Markazi Text', serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 18px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2; /* number of lines to show */
+        -webkit-box-orient: vertical;
+        margin-bottom: 5px;
+    }
+    
+    .newsItemHeadingPage{
+        font-family: Markazi Text, serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    
+    .newsItemAuthorPage{
+        font-size: 18px;
+        color: #000000;
+        margin-bottom: 0px;
+        color: #21263D;
+    }
+    
+    .newsItemAuthor{
+        font-size: 14px;
+        color: #21263D;
+        margin-bottom: 0px  ;
+    }
+    
+    .pageBoxHeading{
+        font-family: 'Roboto', serif;
+        font-style: normal;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 26px;
+        display: flex;
+        align-items: center;
+        color: #000000;
+        margin-top: 20px;
+    }
+    
+    
+    .pagesItemImage{
+        height: 250px;
+        width: 100%;
+        border-radius: 5px;
+    }
+    
+    .checkBox:focus{
+        box-shadow: none!important;
+    }
+    
+    .customContactInput{
+        height: 45px!important;
+        border-radius: 10px!important;
+        padding-left: 15px!important;
+        padding-right: 15px!important;
+        margin-top: 5px!important;
+        margin-bottom: 5px!important;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    }
+    
+    .customContactTextArea{
+        border-radius: 10px!important;
+        padding-left: 15px!important;
+        padding-right: 15px!important;
+        margin-top: 5px!important;
+        margin-bottom: 5px!important;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    }
+    
+    .btnLink, .btnLink:hover, .btnLink:active{
+        background-color: #145a8d;
+        color: #ffffff!important;
+        padding: 5px 10px;
+        border-radius: 100px;
+        position: absolute;
+        bottom: 20px;
+        left: 15px;
+    }
+    
+    .newsHeadingContentDiv{
+        display: flex;  
+        background-color: #ffffff;
+        margin-top: 20px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    
+    .highlightBox{
+        background-color: #F4F4F4;
+        padding: 25px;
+        border-radius: 15px;
+        margin-bottom: 20px;   
+    }
+    
+    .searchStringBox{
+        margin-top: 15px;
+        margin-top: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    
+    .goBtn, .goBtn:hover, .goBtn:active{
+        background-color: #ec1822;
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        border: none;
+        color: #ffffff;
+        margin-left: 10px;
+    }
+    
+    .carousel-with-custom-dots {
+        margin-top: 100px;
+        padding-bottom: 100px;
+      }
+      .custom-dot {
+        border: none;
+        margin: 10px;
+        outline: none;
+      }
+      .custom-dot--active {
+        transform: scale(1.3);
+        outline: auto;
+      }
+    
+      .sortDiv{
+          display: flex;
+          align-items: center;
+          justify-content: flex-end;
+          margin-top: 15px;
+      }
+    
+      .searchResultDiv{
+          margin-top: 50px;
+          margin-bottom: 50px;
+          min-height: 500px;
+      }
+    
+      .noresultfound{
+        font-size: 24px;
+        color: #21263D;
+        font-weight: 600;
+        margin-bottom: 0px;
+      }
+    
+      .newsSearchTitle{
+        color: #135A8C;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 0px;
+      }
+    
+      .newsSearchSubTitle{
+        color: #ccc;
+        font-size: 16px;
+        /* font-weight: 600; */
+        margin-bottom: 0px;
+      }
+    
+      .newsSearchResult{
+          margin-bottom: 40px;
+      }
+    
+      .relatedNewsItemHeading{
+        color: #135A8C;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 0px;
+      }
+
+      .newsItemDivSmall{
+        /* display: flex; */
+        /* margin-top: 12px; */
+        margin-bottom: 5px;
+        padding: 5px 15px;
+        background: #FFFFFF;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 10px;    
+        /* height: 130px; */
+    }
+
+    .homeContentBox{
+        background-color: #f4f4f4;
+        padding: 10px 10px;
+        border-radius: 10px;
+        /* margin-top: 50px; */
+        margin-bottom: 20px;
+        /* height: 500px; */
+    }
+    
+    
+    .newsItemBox{
+        background-color: #ffffff;
+        padding: 10px 10px;
+        box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 5px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .newsItemImageDiv{
+        /*width: 140px;*/
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .newsItemImage{
+        /* height: 100px; */
+        width: 100%;
+        border-radius: 5px;
+    }
+    
+    .newsItemDiv{
+        display: flex;
+        /* margin-top: 12px; */
+        margin-bottom: 5px;
+        padding: 5px 15px;
+        background: #FFFFFF;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 10px;    
+        /* height: 130px; */
+    }
+    
+    .fullRegisterBackground{
+        background-image: url('../assets/gi_new/register.jpg');
+        padding: 10px;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    
+    .registerDiv{
+        padding: 15px;
+        margin-left: 10px;
+        border-radius: 15px;
+        background-color: #ffffff;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .successDiv{
+        padding: 15px;
+        margin-left: 100px;
+        border-radius: 15px;
+        background-color: #ffffff;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        margin-top: 100px;
+        margin-bottom: 100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .successMsg{
+        height: 120px;
+        width: 120px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .customRegisterInput{
+        height: 45px!important;
+        border-radius: 25px!important;
+        padding-left: 15px!important;
+        padding-right: 15px!important;
+        margin-top: 5px!important;
+        margin-bottom: 5px!important;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+        border: 0.5px solid #135A8C;
+    }
+    
+    .registerHeading{
+        color: #135A8C;
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 0px;
+    }
+    
+    .registerHeadingHome{
+        color: #135A8C;
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 0px;
+        font-style: italic;
+    }
+    
+    .registerHeadingDiv{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        margin-bottom: 15px;
+    }
+    
+    .gCircleLogo{
+        height: 42px;
+        width: 42px;
+    }
+    
+    .gCircleLogoHome{
+        height: 58px;
+        width: 58px;
+    }
+    
+    .conditionText{
+        text-decoration: none;
+        color: #000000;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: 0px;
+    }
+  }
+
+  

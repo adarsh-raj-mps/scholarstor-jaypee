@@ -1,0 +1,7 @@
+package com.mps.common.enums;
+
+public enum CustomerType {
+
+	CIPLA, JAYPEE, SUNPHARMA, ENTPHARMA, ORGANSPHARMA,ORTHOPHARMA,IMEDICINE,OBGYNPHARMA,EBOOKS;
+
+}

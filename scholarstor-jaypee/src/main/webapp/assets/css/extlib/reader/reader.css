@@ -1,0 +1,1221 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,600,700,800');
+/* START common css */
+*:fullscreen
+*:-ms-fullscreen, *:-webkit-full-screen, *:-moz-full-screen {
+	overflow: auto !important;
+}
+
+body {
+	background: url('../../../img/body_bg.jpg') 0 0 repeat;
+  line-height:normal;
+}
+/* h1, h2, h3, h4 {
+  font-family: 'Varela Round', sans-serif;
+  font-family: Georgia, sans-serif;
+  font-family: 'Source Sans Pro', sans-serif; 
+} */
+h4 {
+	font-size: 1.2rem;
+	font-weight: 600;
+}
+
+h5 {
+	/*  font-family: 'Source Sans Pro', sans-serif;	 */
+	font-size: 1rem;
+	font-weight: bold;
+	margin-top: 20px;
+	margin-bottom: 10px;
+}
+
+p, h1, h2, h3, h4, h5, h6, ul, li {
+	margin: 0;
+	padding: 0;
+}
+
+a, a:hover, a:focus {
+	outline: none;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+.smlFont {
+	font-size: 9px !important;
+}
+
+.vScroll {
+	max-height: 150px;
+	overflow: auto;
+}
+
+.ml-6 {
+	margin-left: 5rem
+}
+
+/* css for action in dropdown */
+.mw-50 {
+	max-width: 50%
+}
+/* END common css */
+
+/* Header section START */
+.stickyHeader {
+	transition: margin-left .5s, margin-right .5s;
+}
+
+.logoIcon {
+	width: 30px;
+	margin-right: 5px;
+}
+
+.icon-bar {
+	width: 22px;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;
+}
+
+.topIcons {
+	display: inline-block;
+	text-align: right;
+}
+
+.topIcons a {
+	display: inline-block;
+	text-align: center;
+	padding: 5px;
+	font-size: 14px;
+	min-width: 35px;
+}
+
+.topIcons a img {
+	max-width: 75%;
+}
+
+.iconColor {
+	border-radius: 10px;
+	width: 18px;
+	height: 18px;
+	display: inline-block;
+	margin-bottom: -5px;
+}
+
+.headerSearchBar, .headerSearchBar:focus {
+	border-radius: 0;
+	padding: 3px;
+}
+
+.headerSearchIcon {
+	border-radius: 0;
+	padding: 3px 5px;
+}
+
+.iconPrev, .iconNext, .iconPrev:hover, .iconNext:hover, .iconPrev:focus,
+	.iconNext:focus {
+	font-size: 20px;
+	padding: 0 3px;
+}
+#jumpToPageNo{padding:4px;font-size:12px;}
+
+#currentChapterBlock, #allChapter {
+	position: absolute;
+	padding: 14px;
+	top: 0px;
+	display: none;
+	left: 310px;
+	z-index:10;
+}
+
+.custom-toggler.navbar-toggler {
+	outline: none;
+}
+
+/* END OF Header section */
+
+/* Mid Section css START */
+#main {
+	transition: margin-left .1s, margin-right .1s;
+	padding: 10px;
+	margin-left: 300px;
+	margin-top: 4.7rem;
+	position: relative;
+}
+/* Mid Section css END */
+
+/* left  section START */
+/* The Left side navigation menu */
+.coverImageDiv {
+	padding-bottom: 10px;
+	overflow: hidden;
+}
+
+#leftTabContent {
+	overflow: hidden;
+}
+
+.sideborder {
+	position: absolute;
+	bottom: 0;
+	top: 0;
+	width: 10px;
+	right: 0;
+	z-index: 10;
+}
+
+.sidenav {
+	height: 90%;
+	width: 300px;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 0;
+	/* overflow-x: hidden; */
+	margin-top: 65px;
+	padding-top: 0px;
+	transition: 0.2s;
+}
+
+/* .sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #000;
+  display: block;
+  transition: 0.3s;
+} */
+
+/* .sidenav a:hover {
+  color: #f1f1f1;
+} */
+.sidenav .closebtn {
+	position: absolute;
+	top: 0;
+	right: 25px;
+	font-size: 36px;
+	margin-left: 50px;
+}
+
+/* TOC tree CSS Start  */
+
+/* Menu container */
+.toc {
+	padding: 0;
+	margin: 0;
+	font-family: 'Open Sans', sans-serif;
+}
+.coverImageDiv{font-family: 'Open Sans', sans-serif;}
+.stickyHeader  	.navbar-brand-text{font-family: 'Open Sans', sans-serif;}
+.bottomTab{font-family: 'Open Sans', sans-serif;}
+#bottomTab{font-family: 'Open Sans', sans-serif;}
+/* Menu styles */
+.toc ul {
+	margin: 0px;
+	padding: 0px;
+	text-decoration: none;
+}
+
+.toc li {
+	margin: 0px 0px 0px 5px;
+	padding: 0px 0 0 13px;
+	list-style-type: none;
+	text-align: left;
+	font-size: 13px;
+	font-weight: normal;
+	position: relative
+}
+
+/* Submenu styles */
+.toc ul ul {
+	background-color: transparent;
+}
+
+.toc li li {
+	margin: 0px;
+}
+
+/* Symbol styles */
+.toc .symbol-item, .toc .symbol-open, .toc .symbol-close {
+	width: 16px;
+	height: 1em;
+	position: absolute;
+	left: 2px;
+}
+
+.toc .symbol-item {
+	background: url(../../../img/page.png) center no-repeat;
+	top: 3px;
+	left: 0;
+}
+
+.toc .symbol-close:before {
+	content: "\f196";
+	font-family: FontAwesome;
+	color: #000
+}
+
+.toc .symbol-open:before {
+	content: "\f147";
+	font-family: FontAwesome;
+	color: #000
+}
+
+.toc .symbol-item.tocLast {
+	
+}
+
+.toc .symbol-close.tocLast {
+	
+}
+
+.toc .symbol-open.tocLast {
+	
+}
+
+/* Menu line styles */
+.toc li.tocItem {
+	font-weight: normal;
+}
+
+.toc li.tocClose {
+	font-weight: normal;
+}
+
+.toc li.tocOpen {
+	font-weight: 600;
+}
+
+.toc li.tocItem.tocLast {
+	
+}
+
+.toc li.tocClose.tocLast {
+	
+}
+
+.toc li.tocOpen.tocLast {
+	
+}
+
+a.go:link, a.go:visited, a.go:active {
+	display: block;
+	height: 26px;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: right;
+	text-decoration: none;
+	line-height: 26px;
+	padding-right: 30px;
+	background-image: url(go.gif);
+	background-position: right;
+	background-repeat: no-repeat;
+}
+
+a.go:hover {
+	text-decoration: none;
+	color: #488400;
+}
+
+#tocMenu {
+	width: 96%;
+	padding: 0px;
+	margin-left: 0;
+}
+
+#tocMenu li {
+	list-style: none;
+	margin-top: 1px;
+	margin-bottom: 5px;
+}
+
+#tocMenu li a {
+	display: block; /*  height:16px; */
+	padding: 0px 4px;
+	font-size: 12px;
+}
+#tocMenu li > .tocTitleSpan > a{text-transform: capitalize;margin-left:22px;text-indent:-22px;}
+ 
+
+#tocMenu li ul {
+	margin: 0px;
+	padding: 0px;
+}
+
+#tocMenu li ul li a {
+	padding-left: 7px;
+}
+
+.tocLabelSpan {
+	margin-right: 5px;
+}
+
+#closeNav, #openNav {
+	width: 10px;
+	font-size: 26px;
+	line-height: 26px;
+	display: inline-block;
+	padding: 0;
+	position: absolute;
+	top: 40%;
+	text-align: center;
+}
+/* TOC css END */
+
+/* START Index CSS */
+.indexTitle {
+	text-align: center;
+	padding: 5px 0;
+}
+
+.indexTitleList {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	padding-right: 12px;
+}
+
+.indexTitleList .indexTitleListItems a {
+	display: inline-block;
+	font-size: 15px;
+	padding: 0px 6px;
+}
+
+.indexPara {
+	padding: 10px 4px;
+	margin-bottom: 10px;
+	font-size: 12px;
+}
+
+.indexDiv {
+	padding: 4px 10px 4px 4px;
+}
+
+.divLetter {
+	padding-bottom: 10px;
+	display: block
+}
+
+.divLetter>a {
+	font-size: 20px;
+	font-weight: bold;
+	display: block;
+	padding-left: 5px;
+}
+
+.primaryIndex {
+	font-size: 12px;
+	padding: 2px 0;
+}
+
+.secondaryIndexDiv {
+	margin-left: 20px;
+}
+
+.tertiaryIndexDiv {
+	margin-left: 40px;
+}
+/* END Index CSS */
+.leftNavMain li {
+	display: flex;
+	margin-bottom: 10px;
+}
+
+.leftNavMain li>span {
+	padding: 5px;
+	min-width: 90px;
+}
+
+.leftNavMain li a {
+	font-size: 12px;
+	padding: 5px;
+}
+
+.rightNavHeading {
+	font-size: 18px;
+}
+
+.lefttabBottom {
+	position: fixed;
+	bottom: 0;
+	z-index: 9999;
+	width: 290px;
+	transition: margin-left .5s;
+	overflow: hidden;
+}
+
+.lefttabBottom .nav-tabs li a {
+	padding: 5px 10px;
+	font-size: 16px;
+}
+
+.lefttabBottom .nav-tabs li a.active, .lefttabBottom .nav-tabs li a:hover
+	{
+	border-radius: 0;
+}
+
+/* index Tab Css START */
+/* left section css */
+.index {
+	overflow: auto;
+	margin-right: 10px;
+}
+
+.index .titlepage h2.title, .index .titlepage h1.title {
+	margin: 0;
+	padding: 0;
+	font-size: 1.5rem;
+}
+
+.indexdiv>.title {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.indexdiv>dl  dt {
+	font-weight: normal;
+}
+
+.indexdiv>dl  dt a.ulink {
+	display: inline-block;
+	font-size: 12px;
+	padding: 0;
+	font-weight: normal;
+}
+
+.index .titlepage h2.title a {
+	margin: 0;
+	padding: 0;
+	display: inline;
+}
+
+.index .titlepage h2.title {
+	width: 100%;
+	text-align: center;
+	float: right;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 0;
+	padding: 0;
+	margin-bottom: 10px;
+}
+
+.indexdiv  dl, .indexdiv>ol, .indexdiv>ul {
+	margin-bottom: 10px;
+}
+
+.indexdiv>dl {
+	padding: 5px;
+	margin: 5px 5px 15px 5px;
+}
+
+.indexdiv {
+	margin-top: 20px;
+}
+
+.indexdiv h3.title {
+	padding: 5px 10px;
+	margin: 0 5px;
+	display: inline-block;
+}
+
+/* end of left TOC */
+
+/* search css START */
+.inputCount {
+	width: 76px;
+	max-width: 80px;
+	border: none;
+	border-radius: 3px;
+	text-align: center;
+	padding: 0;
+	height: 20px;
+	line-height: normal;
+	margin: 0 3px;
+}
+
+mark.highlight {
+	padding: 0;
+}
+
+/* search mark css END */
+
+/* Notes section css START */
+.rightsidenav {
+	height: 100%;
+	width: 0;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	right: 0;
+	overflow-x: hidden;
+	margin-top: 4.7rem;
+	transition: 0.2s;
+	padding-top: 5px;
+}
+
+.rightsidenav .closebtn {
+	position: absolute;
+	top: 0;
+	right: 25px;
+	font-size: 36px;
+	margin-left: 50px;
+}
+
+#closeRightNav {
+	position: absolute;
+	right: 6px;
+	top: 5px;
+	margin: 0;
+	padding: 0;
+	border-radius: 50%;
+	width: 22px;
+	height: 22px;
+	text-align: center;
+	vertical-align: middle;
+	line-height: 18px;
+}
+
+.viewNoteTitleDisplay {
+	font-weight: bold;
+	font-size: 18px;
+	cursor: pointer;
+	padding-right: 15px;
+	word-break: break-all;
+}
+
+.notesItem {
+	padding: 5px 10px 5px 0;
+	position: relative;
+}
+
+.iconBlock {
+	position: absolute;
+	right: 5px;
+	top: 6px;
+	z-index: 9;
+}
+
+.iconBlock a {
+	font-size: 18px;
+}
+
+.sidebar {
+	padding: 0px 10px 10px 10px;
+	margin: 30px 50px 30px 50px;
+	border-radius: 5px;
+}
+.sidebar .chpara, .sidebar ul, .sidebar ol{font-size: 14px; text-align: justify;}
+.sidebar
+.sidebar>p {
+	padding: 0 5px;
+}
+
+.sidebar .titlepage {
+	margin: 0 -10px;
+	padding: 5px;
+	text-align: center;
+	font-size: 16px;
+}
+
+.sidebar .titlepage>div>p.title {
+	margin: 0;
+}
+
+/*START side bar css */
+.sidebar .sidebarTitle {
+	margin: 0 -10px;
+	padding: 5px;
+	text-align: center;
+	font-size: 16px;
+}
+
+/* Notes section css END */
+
+/* preliminary page css */
+.XSLTFrontViewArea  .titlepage .subtitle {
+	font-size: 1.5rem;
+	font-style: italic;
+}
+
+.XSLTFrontViewArea .authorgroup h3.author {
+	text-align: left;
+	font-size: 14px;
+	padding: 30px 0 0px 0;
+	margin-bottom: 20px;
+}
+
+.XSLTFrontViewArea  ul li {
+	margin-bottom: 10px;
+	line-height: normal;
+}
+
+.fulltextData>.chapter, .fulltextData>.XSLTFrontViewArea {
+	height: 100%;
+	position: relative;
+	width: 100%;
+	padding: 2rem 5rem;
+}
+
+.XSLTFrontViewArea  .legalnotice .informalfigure {
+	text-align: center;
+	margin: 20px 0;
+}
+
+.XSLTFrontViewArea  p {
+	font-size: 12px;
+	line-height: 22px;
+	margin-bottom: 10px
+}
+
+.XSLTFrontViewArea  .titlepage>div {
+	display: table;
+	width: 100%;
+}
+
+.XSLTFrontViewArea  .titlepage h1.title {
+	min-height: 80px;
+	font-weight: 500;
+	font-size: 26px;
+	position: relative;
+	width: 100%;
+	text-transform: capitalize;
+	padding-right: 10px;
+	padding-left: 10px;
+	margin-bottom: 20px;
+	align-items: center;
+	display: flex;
+	justify-content: center;
+}
+
+.authorgroup h3.author {
+	text-align: right;
+	font-size: 14px;
+}
+
+.XSLTFrontViewArea  .titlepage .subtitle {
+	font-size: 1.5rem;
+	font-style: italic;
+}
+
+.XSLTFrontViewArea  .authorgroup h3.author {
+	text-align: left;
+	font-size: 14px;
+	padding: 30px 0 0px 0;
+	margin-bottom: 20px;
+}
+
+.XSLTFrontViewArea  ul {
+	margin: 5px 0 5px 15px;
+}
+.XSLTFrontViewArea .bookEdition {
+    font-weight: bold;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.XSLTFrontViewArea  ul li p {
+	margin: 0;
+	padding: 0;
+}
+
+.XSLTFrontViewArea  ul li {
+	margin-bottom: 10px;
+	line-height: normal;
+}
+
+.XSLTFrontViewArea  .legalhead p:parent {
+	margin-bottom: 0;
+}
+
+.XSLTFrontViewArea  .legalhead {
+	font-weight: bold;
+	font-size: 1rem;
+}
+
+.XSLTFrontViewArea  .italic {
+	font-style: italic
+}
+
+.XSLTFrontViewArea .blockquotestyle .sidebar{padding:0;background:none;margin:0;border:none;box-shadow: 0 .0rem 1rem rgba(0, 0, 0, .0) !important;font-style: italic;}
+.XSLTFrontViewArea .bookTitleFull{position:relative;text-transform: capitalize;margin-top: 8rem;margin-bottom: 10px; font-size: 38px;text-align: center;font-weight:bold}
+.XSLTFrontViewArea .aligncenter {text-align: center;position:relative;}
+.XSLTFrontViewArea .bookTitle{text-transform: capitalize;text-align:center;border-top:1px solid #ccc;border-bottom:1px solid #ccc;padding:6rem 0;font-size:28px;margin:10rem 0;}
+.XSLTFrontViewArea .bookTitle .pageNumbers{display:none;}
+.XSLTFrontViewArea{font-size:0.9rem; }
+.XSLTFrontViewArea .chpara {margin-top:10px;}
+.XSLTFrontViewArea .prefaceTitle{margin-bottom: 7px;font-size: 22px; padding: 3px 5px;display: block;border-left: 31px solid #7d3b7d;border-bottom: 1px solid #ccc;position:relative;margin-top:9rem;}
+.XSLTFrontViewArea .alignright{text-align: right;margin:10px 0;}
+.XSLTFrontViewArea .chparaindent .pageNumbers{height:10px;}
+.XSLTFrontViewArea .sectionpara > table{margin:10px 0;
+width: 100%;}
+.XSLTFrontViewArea .sectionpara > table tr td{padding:3px;border: 1px solid #e6e6e6;}
+.XSLTFrontViewArea .chpara .legalheading{font-size: 18px;font-weight: bold;margin-top:20px;}
+.XSLTFrontViewArea .chpara .bolditalic{font-weight:bold;font-style:italic;font-size:16px;}
+.XSLTFrontViewArea .chpara .legalheading ~ .chpara{margin:0;padding:0;}
+.XSLTFrontViewArea .authorgroup{text-align:center;}
+.XSLTFrontViewArea .authorgroup{margin-bottom:4rem}
+.XSLTFrontViewArea .authorgroup p{margin:0;padding:0;}
+.XSLTFrontViewArea .authorgroup p.authorName{font-size: 16px;text-transform: uppercase;font-weight: 600;color: #777;}
+.XSLTFrontViewArea .legalnotice{ margin:11rem 0 2rem 0}
+.XSLTFrontViewArea .legalnotice .informalfigtable{margin:4rem 0;}
+.XSLTFrontViewArea .DedicationBlock{ padding:11rem 6rem;border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:5rem 0;font-size: 18px;background:#f5f5f5;}
+.XSLTFrontViewArea .DedicationBlock .chpara{line-height:25px;}
+.XSLTFrontViewArea .isbn{font-weight:600;}
+.XSLTFrontViewArea .authorgroup span.italic{display:block;text-align:center;color: #000;font-weight: 600;}
+.XSLTFrontViewArea .glossary{margin-top:6rem}
+.XSLTFrontViewArea .glossaryTitle{    margin-bottom: 15px;font-size: 22px;background-color: #843a87; padding: 3px 5px;display: inline-block; color: #ffffff;}
+.XSLTFrontViewArea .glossary .glossentry{display:flex;margin-bottom:10px;}
+.XSLTFrontViewArea .ContributingAuthors{margin-bottom:10px;}
+ 
+/* extra css START*/
+.section a {
+	text-decoration: none;
+	word-wrap: break-word;
+}
+/* page heading css */
+.title {
+	margin-top: 30px;
+	margin-bottom: 10px;
+}
+
+.titlepage h3.title span {
+	padding: 4px;
+	text-transform: uppercase;
+	display: inline-block;
+	font-size: 1.2rem;
+}
+
+.authorgroup h3.author {
+	text-align: right;
+	font-size: 14px;
+}
+
+.fulltextData .subchapter {
+	font-size: 1.5rem;
+	margin-top: 3rem;
+	text-align: center;
+	font-weight: bold;
+}
+
+.fulltextData .chapter>.titlepage {
+	display: table;
+	width: 100%;
+}
+
+.fulltextData .chapter>.titlepage h2.title {
+	min-height: 80px;
+	font-weight: 500;
+	font-size: 26px;
+	position: relative;
+	width: 100%;
+	text-transform: capitalize;
+	padding-right: 184px;
+	padding-left: 5px;
+	align-items: center;
+	display: flex;
+	justify-content: center;
+}
+
+.fulltextData .part .chapter .titlepage  h2.title span.chapterTitle,
+	.fulltextData .chapter>.titlepage  h2.title span.chapterTitle {
+	position: absolute;
+	right: 0;
+	height: 100%;
+	font-weight: 500;
+	font-size: 28px;
+	text-align: center;
+	padding: 0px 2px;
+	line-height: 80px;
+	top: 0;
+	padding: 0 10px;
+	align-items: center;
+	display: flex;
+}
+/*  .fulltextData .part .chapter .titlepage  h2.title span{background:none;display:inline-block} */
+.authorgroup h3.author {
+	text-align: right;
+	font-size: 14px;
+	padding: 30px 0 0px 0;
+}
+
+.itemizedlist li {
+	margin-left: 20px;
+}
+
+.itemizedlist li p {
+	margin: 0;
+	padding: 0;
+}
+
+.itemizedlist li .figure {
+	width: 100%;
+}
+
+.bold a.ulink {
+	font-size: 1rem;
+	font-weight: normal;
+}
+.figtitle .bold a.ulink {
+	font-size: 12px;
+	font-weight: normal;
+}
+
+ol.orderedlist {
+	margin: 0;
+	padding: 0;
+}
+
+ol.orderedlist li {
+	margin-left: 20px;
+}
+
+/* table css */
+.table th p, .informaltable th p {
+	margin: 0;
+	font-size: 14px;
+}
+
+.table td p, .informaltable td p {
+	margin: 0;
+}
+
+.table>.title, .informaltable>.title {
+	font-size: 16px;
+	padding: 10px;
+	text-align: center;
+	margin: 10px 0 0 0;
+}
+
+.table, .informaltable {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+/* .table tr:nth-of-type(odd), .informaltable tr:nth-of-type(odd){
+     background: #eee;
+} */
+.table th, .informaltable th {
+	font-weight: bold;
+}
+
+.table td, .table th, .informaltable th, .informaltable td {
+	padding: 6px;
+	text-align: left;
+}
+
+.bibliography h3.title {
+	padding: 4px;
+	text-transform: uppercase;
+	display: inline-block;
+	font-size: 1.2rem;
+}
+
+p.bibliomixed {
+	margin-top: 0;
+	margin-bottom: 5px;
+}
+
+.bibliomixed .author {
+	font-weight: bold;
+}
+
+.bibliomixed .citetitle {
+	font-style: italic;
+	font-size: 12px;
+	margin-left: 5px;
+	margin-right: 5px;
+}
+
+.bibliomixed .copyright, .bibliomixed .edition {
+	font-size: 12px;
+	margin-left: 5px;
+	margin-right: 5px;
+}
+
+blockquote.blockquote {
+	margin: 30px 0;
+	padding: 20px;
+	font-size: 16px;
+}
+
+blockquote.blockquote p span {
+	font-style: italic;
+}
+
+blockquote.blockquote p:last-child {
+	text-align: right;
+	font-size: 12px;
+}
+
+.section>.figure {
+	/* border: 1px solid #dee2e6; */
+	border-radius: .25rem;
+	padding: .25rem;
+	margin: 10px 0;
+	width: 100%;
+	text-align: center;
+}
+
+.section>.figure>.title {
+	font-size: 12px;
+}
+
+.figure-contents .caption p {
+	font-size: 12px;
+	margin: 0;
+	font-style: italic;
+	font-weight: bold;
+}
+
+.figureImage{text-align:center}
+ .figureImage .figure{
+	/* border: 1px solid #dee2e6; */
+	border-radius: .25rem;
+	padding: .25rem;
+	margin: 10px 0;
+	 
+	text-align: center;
+}
+.section>.figure>.title b {
+	font-weight: normal;
+}
+
+.inlinemediaobject {
+	display: block;
+	width: 100%;
+	text-align: center;
+}
+/*  .figure .figure-contents{
+    text-align:center;
+} */
+.figure .figure-contents img {
+	max-width: 100%;
+}
+
+.figure .figure-contents>span {
+	font-size: 12px;
+	text-align: center;
+	margin: 0 auto;
+}
+
+#openRightNav {
+	padding: 5px 2px;
+}
+
+.titlepage h4.title {
+	font-style: italic;
+}
+
+.pageLinkSpan {
+	display: block;
+	width: 100%;
+	/*text-align: right; border-bottom: 1px dotted #ccc;  margin-bottom: 15px;margin-top: 10px;*/
+	position: relative;
+}
+
+.pageLink {
+	position: absolute;
+	right: 0;
+	margin-right: -40px;
+	bottom: 2px;
+	font-size: 14px;
+	font-weight: normal;
+	padding: 4px 5px 2px 5px;
+	line-height: 16px;
+}
+
+/*
+.chapter > .titlepage h2.title > .pageLink, .part > .titlepage  h1.title > .pageLink, .chapter > .titlepage > h2.title > .pageLinkSpan, .part > .titlepage  h1.title > .pageLinkSpan {
+  display: none;
+}
+*/
+.chapter>.titlepage>div {
+	width: 100%;
+	display: table;
+}
+
+.chapter>.titlepage>div {
+	width: 100%;
+	display: table;
+}
+.highlight {
+    color:#000;
+    background: #ffed6c;
+    padding:2px 0;
+}
+.hightlight {
+    color: #ffffff;
+    background: #7d3b7d;
+    padding:2px 0;
+}
+.annotationHighlight {
+    color:#000;
+    background: #ffed6c;
+    padding:2px 0;
+}
+.removeScroll{overflow:hidden}
+/* extra css END*/
+@media only screen and (max-width: 992px) {
+	#currentChapterBlock, #allChapter {
+		left: 5px;
+		right: 5px;
+	}
+	#leftSidenav {
+		width: 10px;
+	}
+	#main {
+		margin-left: 10px;
+	}
+	.lefttabBottom {
+		width: 0;
+	}
+	.rightInMob.show {
+    right: 0;
+    left: auto;
+	}
+	.topIcons {
+    display: block;}
+    
+    .hamburger .line{
+	 width: 25px;
+	height: 2px;
+	background-color: #fff;
+	display: block;
+	margin: 7px auto;
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+	.hamburger{
+		padding: 2px 0px 0 8px;
+	}
+	.hamburger:hover{
+	  cursor: pointer;
+	}
+	
+	/* ONE */
+	
+	#hamburger-1.is-active .line:nth-child(2){
+	  opacity: 0;
+	}
+	
+	#hamburger-1.is-active .line:nth-child(1){
+	  -webkit-transform: translateY(10px) rotate(45deg);
+	  -ms-transform: translateY(10px) rotate(45deg);
+	  -o-transform: translateY(10px) rotate(45deg);
+	  transform: translateY(10px) rotate(45deg);
+	}
+	
+	#hamburger-1.is-active .line:nth-child(3){
+	  -webkit-transform: translateY(-8px) rotate(-45deg);
+	  -ms-transform: translateY(-8px) rotate(-45deg);
+	  -o-transform: translateY(-8px) rotate(-45deg);
+	  transform: translateY(-8px) rotate(-45deg);
+	}
+	#hamburger-2.is-active .line:nth-child(2){
+	  opacity: 0;
+	}
+	
+	#hamburger-2.is-active .line:nth-child(1){
+	  -webkit-transform: translateY(10px) rotate(45deg);
+	  -ms-transform: translateY(10px) rotate(45deg);
+	  -o-transform: translateY(10px) rotate(45deg);
+	  transform: translateY(10px) rotate(45deg);
+	}
+	
+	#hamburger-2.is-active .line:nth-child(3){
+	  -webkit-transform: translateY(-8px) rotate(-45deg);
+	  -ms-transform: translateY(-8px) rotate(-45deg);
+	  -o-transform: translateY(-8px) rotate(-45deg);
+	  transform: translateY(-8px) rotate(-45deg);
+	}
+}
+
+@media only screen and (max-width: 575px) {
+	body {
+		font-size: 0.9rem;
+	}
+	.authorgroup h3.author {
+		font-size: 12px;
+	}
+	.fulltextData .XSLTViewArea {
+		padding: 2rem;
+	}
+	.fulltextData>.part {
+		padding: 1rem;
+	}
+	.fulltextData>.part>.chapter {
+		padding: 0rem;
+	}
+	.psubchapter {
+		font-size: 1.1rem;
+	}
+	.fulltextData .chapter  .chapterTitle {
+		font-size: 14px;
+		padding-right: 100px;
+	}
+	.fulltextData .chapter  .chapterTitle span.chapterlabel {
+		font-size: 12px !important;
+	}
+	.pageLink {
+		margin-right: -14px;
+		padding: 3px 2px 2px 0px;
+		line-height: 8px;
+		font-size: 12px;
+	}
+	.sectionTitle .titleSpan {
+		font-size: 1rem !important;
+	}
+	.sidebar {
+		margin: 10px 10px 20px 10px;
+	}
+	#main {
+		padding: 0;
+	}
+	.fulltextData .chapter>.titlepage h2.title {
+		font-size: 14px;
+		padding-right: 100px;
+	}
+	.fulltextData .chapter>.titlepage h2.title span {
+		font-size: 12px;
+	}
+	.pageLink {
+		margin-right: -14px;
+		padding: 3px 2px 2px 0px;
+		line-height: 8px;
+		font-size: 12px;
+	}
+	.titlepage h3.title span {
+		font-size: 1rem;
+	}
+	#main {
+		padding: 0;
+	}
+	.table-contents {
+		width: 100%;
+		overflow-x: auto;
+	}
+	.title {
+		font-size: 1rem;
+	}
+	.fulltextData .chapter .subchapter {
+		font-size: 0.88rem;
+	}
+	.figure {
+		max-width: 100%;
+	}
+	.tablestyle {
+		overflow-x: scroll;
+		display: block;
+	}
+	.fulltextData > .chapter, .fulltextData > .XSLTFrontViewArea{padding:2rem}
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+	.fulltextData>.chapter {
+		padding: 3rem;
+	}
+	.sidebar {
+		margin: 10px 30px;
+	}
+}
+/* responsive css END */

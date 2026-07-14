@@ -1,0 +1,15 @@
+.blockquotestyle, .chpara, .chparaindent {
+	line-height: 28px;
+}
+
+.tablestyle .all {
+	line-height: 22px;
+}
+
+.chapter ul li, .chapter ol li {
+	line-height: 24px;
+}
+
+.reflist, .reflist li {
+	margin-bottom: 0.6rem;
+}

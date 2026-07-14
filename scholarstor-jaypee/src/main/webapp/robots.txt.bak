@@ -1,0 +1,355 @@
+User-agent: BLEXBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Exabot
+Disallow: /
+User-agent: Scanbot
+Disallow: /
+User-agent: Semrush
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: YoudaoBot
+Disallow: /
+User-agent: Baiduspider
+Disallow: /
+User-agent: YandexBot
+Disallow: /
+User-agent: openai
+Disallow: /
+User-agent: Petalbot
+Disallow: /
+User-agent: Bolt
+Disallow: /
+User-agent: BunnySlippers
+Disallow: /
+User-agent: ChatGPT-User
+Disallow: /
+User-agent: GPTBot
+Disallow: /
+User-agent: Gigabot
+Disallow: /
+User-agent: HybridBot
+Disallow: /
+User-agent: JikeSpider
+Disallow: /
+User-agent: SMTBot
+Disallow: /
+User-agent: ScreenerBot
+Disallow: /
+User-agent: SiteLockSpider
+Disallow: /
+User-agent: SuperBot
+Disallow: /
+User-agent: SuperHTTP
+Disallow: /
+User-agent: Amazonbot
+Disallow: /
+User-agent: AhrefsBot
+Disallow: /
+User-agent: Applebot
+Disallow: /
+User-agent: SEMrush
+Disallow: /
+User-agent: DataForSeoBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+User-agent: phxbot
+Disallow: /
+User-agent: AwarioBot
+Disallow: /
+User-agent: SeekportBot
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: Majestic12
+Disallow: /
+User-agent: facebookexternalhit/1.1
+Disallow: /
+User-agent: PerplexityBot
+Disallow: /
+User-agent: Qwantbot
+Disallow: /
+User-agent: CCBot
+Disallow: /
+User-agent: python-requests/2.32.3
+Disallow: /
+User-agent: wget
+Disallow: /
+User-agent: curl
+Disallow: /
+
+User-agent: *
+Disallow: /journal
+User-agent: Googlebot
+Disallow: /js/
+
+Disallow: /searchAction
+Disallow: /advSearchAction
+Disallow: /advanceSearchResultAction
+Disallow: /filterAction
+Disallow: /showCart
+Disallow: /proceedToCheckout
+Disallow: /redirectToPaymentGateway
+
+crawl-delay: 5
+
+Sitemap:  https://www.jaypeejournals.com/sitemap/JPJSitemap/sitemap.xml
+
+Sitemap:  https://www.jaypeedigital.com/sitemap/JPDSitemap/sitemap.xml
+
+Sitemap:  https://www.jsaapd.com/sitemap/JPJSitemap/JSAAPD.xml
+
+Sitemap:  https://www.dsjuog.com/sitemap/JPJSitemap/DSJUOG.xml
+
+Sitemap:  https://www.jocgp.com/sitemap/JPJSitemap/JOCGP.xml
+
+Sitemap:  https://www.wjols.com/sitemap/JPJSitemap/WJOLS.xml
+
+Sitemap:  https://www.ijcpd.com/sitemap/JPJSitemap/IJCPD.xml
+
+Sitemap:  https://www.jsafog.com/sitemap/JPJSitemap/JSAFOG.xml
+
+Sitemap:  https://www.aijoc.com/sitemap/JPJSitemap/AIJOC.xml
+
+Sitemap:  https://www.ijhns.com/sitemap/JPJSitemap/IJHNS.xml
+
+Sitemap:  https://www.wjoes.com/sitemap/JPJSitemap/WJOES.xml
+
+Sitemap:  https://www.aijcr.com/sitemap/JPJSitemap/AIJCR.xml
+
+Sitemap:  https://www.ijoicr.com/sitemap/JPJSitemap/IJOICR.xml
+
+Sitemap:  https://www.wjoud.com/sitemap/JPJSitemap/WJOUD.xml
+
+Sitemap:  https://www.ijifm.com/sitemap/JPJSitemap/IJIFM.xml
+
+Sitemap:  https://www.ijopl.com/sitemap/JPJSitemap/IJOPL.xml
+
+Sitemap:  https://www.ijoprd.com/sitemap/JPJSitemap/IJOPRD.xml
+
+Sitemap:  https://www.dukeorthopaedicjournal.com/sitemap/JPJSitemap/DUKE.xml
+
+Sitemap:  https://www.ejohg.com/sitemap/JPJSitemap/EJOHG.xml
+
+Sitemap:  https://www.ijold.com/sitemap/JPJSitemap/IJOLD.xml
+
+Sitemap:  https://www.thejcdp.com/sitemap/JPJSitemap/JCDP.xml
+
+Sitemap:  https://www.ijeds.com/sitemap/JPJSitemap/IJEDS.xml
+
+Sitemap:  https://www.ijkecd.com/sitemap/JPJSitemap/IJKECD.xml
+
+Sitemap:  https://www.jpmer.com/sitemap/JPJSitemap/JPMER.xml
+
+Sitemap:  https://www.pajtcces.com/sitemap/JPJSitemap/PAJT.xml
+
+Sitemap:  https://www.jcontempdent.com/sitemap/JPJSitemap/JCD.xml
+
+Sitemap:  https://www.jsafoms.com/sitemap/JPJSitemap/JSAFOMS.xml
+
+Sitemap:  https://www.jpecardio.com/sitemap/JPJSitemap/JOPE.xml
+
+Sitemap:  https://www.jrfhha.com/sitemap/JPJSitemap/JRFHHA.xml
+
+Sitemap:  https://www.mgmjms.com/sitemap/JPJSitemap/MGMJMS.xml
+
+Sitemap:  https://www.jfasap.com/sitemap/JPJSitemap/JFASAP.xml
+
+Sitemap:  https://www.jossworld.com/sitemap/JPJSitemap/JOSS.xml
+
+Sitemap:  https://www.ijcid.com/sitemap/JPJSitemap/IJCID.xml
+
+Sitemap:  https://www.johsr.com/sitemap/JPJSitemap/JOHSR.xml
+
+Sitemap:  https://www.jaypeejournals.com/sitemap/JPJSitemap/HTNJ.xml
+
+Sitemap:  https://www.jmedsciences.com/sitemap/JPJSitemap/JMEDS.xml
+
+Sitemap:  https://www.jorapain.com/sitemap/JPJSitemap/JORAPAIN.xml
+
+Sitemap:  https://www.jodend.com/sitemap/JPJSitemap/JODE.xml
+
+Sitemap:  https://www.cdejournal.com/sitemap/JPJSitemap/CDEJ.xml
+
+Sitemap:  https://www.riajournal.com/sitemap/JPJSitemap/JRIA.xml
+
+Sitemap:  https://www.ijaims.com/sitemap/JPJSitemap/IJAIMS.xml
+
+Sitemap:  https://www.ijmb.in/sitemap/JPJSitemap/IJMB.xml
+
+Sitemap:  https://www.jmgumst.com/sitemap/JPJSitemap/JMGUMST.xml
+
+Sitemap:  https://www.ctdt.co.in/sitemap/JPJSitemap/CTDT.xml
+
+Sitemap:  https://www.jaypeejournals.com/sitemap/JPJSitemap/IJCDR.xml
+
+Sitemap:  https://www.ijdermoscopy.com/sitemap/JPJSitemap/IJDY.xml
+
+Sitemap:  https://www.jdrasccras.com/sitemap/JPJSitemap/JDRAS.xml
+
+Sitemap:  https://www.johcd.org/sitemap/JPJSitemap/JOHCD.xml
+
+Sitemap:  https://www.ijoge.com/sitemap/JPJSitemap/IJGE.xml
+
+Sitemap:  https://www.codsjod.com/sitemap/JPJSitemap/CODS.xml
+
+Sitemap:  https://www.jrasccras.com/sitemap/JPJSitemap/JRAS.xml
+
+Sitemap:  https://www.wjoanemia.com/sitemap/JPJSitemap/WJOA.xml
+
+Sitemap:  https://www.ijopmr.com/sitemap/JPJSitemap/IJOPMR.xml
+
+Sitemap:  https://www.ijiapp.com/sitemap/JPJSitemap/IJPP.xml
+
+Sitemap:  https://www.jgi-gisi.com/sitemap/JPJSitemap/JOGI.xml
+
+Sitemap:  https://www.ijsm.in/sitemap/JPJSitemap/IJSM.xml
+
+Sitemap:  https://www.apibpj.com/sitemap/JPJSitemap/BPJ.xml
+
+Sitemap:  https://www.ijccm.org/sitemap/JPJSitemap/IJCCM.xml
+
+Sitemap:  https://www.jmaacms.com/sitemap/JPJSitemap/JOMA.xml
+
+Sitemap:  https://www.stlrjournal.com/sitemap/JPJSitemap/STLR.xml
+
+Sitemap:  https://www.pidjournal.com/sitemap/JPJSitemap/PID.xml
+
+Sitemap:  https://jsd.sbvjournals.com/sitemap/JPJSitemap/JSD.xml
+
+Sitemap:  https://www.jojs.in/sitemap/JPJSitemap/JOJS.xml
+
+Sitemap:  https://aos.sbvjournals.com/sitemap/JPJSitemap/AOS.xml
+
+Sitemap:  https://pjn.sbvjournals.com/sitemap/JPJSitemap/PJN.xml
+
+Sitemap:  https://jbcahs.sbvjournals.com/sitemap/JPJSitemap/JBCAHS.xml
+
+Sitemap:  https://hoo.jphmedical.com/sitemap/JPJSitemap/HIGHLIGHTS.xml
+
+Sitemap:https://www.nursingtrendz.com/sitemap/JPJSitemap/JNT.xml
+
+Sitemap:https://www.julsurgery.com/sitemap/JPJSitemap/JULS.xml
+
+Sitemap:https://hov.jphmedical.com/sitemap/JPJSitemap/HOV.xml
+
+Sitemap:https://www.endosurgeries.com/sitemap/JPJSitemap/IJESR.xml
+
+Sitemap:https://www.jacutecare.com/sitemap/JPJSitemap/JAC.xml
+
+Sitemap:https://www.ejpsychiatry.com/sitemap/JPJSitemap/EJP.xml
+
+Sitemap:https://www.newbornjournal.org/sitemap/JPJSitemap/JNB.xml
+
+Sitemap:https://www.ijccr.org/sitemap/JPJSitemap/IJCCR.xml
+
+Sitemap:https://www.sarjournal.org/sitemap/JPJSitemap/SAR.xml
+
+Sitemap:https://www.ijcdas.com/sitemap/JPJSitemap/IJCDAS.xml
+
+Sitemap:https://www.ijirsbrc.org/sitemap/JPJSitemap/IJIRS.xml
+
+Sitemap:https://www.apgh.net/sitemap/JPJSitemap/APGH.xml
+
+Sitemap:https://www.ijrc.in/sitemap/JPJSitemap/IJRC.xml
+
+Sitemap:https://www.ijecmo.com/sitemap/JPJSitemap/IJECMO.xml
+
+Sitemap:https://www.jogyp.com/sitemap/JPJSitemap/JOGYP.xml
+
+Sitemap:https://www.djas.org/sitemap/JPJSitemap/DJAS.xml
+
+Sitemap:https://www.rmo.com.mx/sitemap/JPJSitemap/RMO.xml
+
+Sitemap:https://www.njem.org.in/sitemap/JPJSitemap/NJEM.xml
+
+Sitemap:https://www.britishjournalglobalhealth.co.uk/sitemap/JPJSitemap/BJOTGH.xml
+
+Sitemap:https://www.clindiabetol.com/sitemap/JPJSitemap/JODEC.xml
+
+Sitemap:https://www.dentbiohealth.com/sitemap/JPJSitemap/JDBAHS.xml
+
+Sitemap:https://www.jtric.com/sitemap/JPJSitemap/JTIC.xml
+
+Sitemap:https://www.journalimlea.org/sitemap/JPJSitemap/JIMLEA.xml
+
+Sitemap:https://www.jimcr.com/sitemap/JPJSitemap/IMCR.xml
+
+Sitemap:	https://www.agunisco.com/sitemap/JPJSitemap/AUSC.xml
+
+Sitemap:	https://www.jacmjournal.org/sitemap/JPJSitemap/JACM.xml
+
+Sitemap:	https://www.ijoa.net/sitemap/JPJSitemap/IJOA.xml
+
+Sitemap:	https://www.journal.amuindia.org/sitemap/JPJSitemap/JAMU.xml
+
+Sitemap:	https://www.theteleophthalmology.com/sitemap/JPJSitemap/TT.xml
+
+Sitemap:	https://www.jaopn.com/sitemap/JPJSitemap/JAOPN.xml
+
+Sitemap:	https://www.ijamrjournal.com/sitemap/JPJSitemap/IJAMR.xml
+
+Sitemap:	https://www.ijcnrs.com/sitemap/JPJSitemap/IJCNRS.xml 
+
+Sitemap:	https://www.gmcnagpurjournal.com/sitemap/JPJSitemap/JGMC.xml 
+
+Sitemap:	https://www.dentistryinsights.com/sitemap/JPJSitemap/JMDI.xml
+
+Sitemap:	https://www.acofs.com/sitemap/JPJSitemap/ACOFS.xml 
+
+Sitemap:	https://www.jocird.org/sitemap/JPJSitemap/JOCIRD.xml 
+
+Sitemap:	https://www.ijrpl.org/sitemap/JPJSitemap/IJRPL.xml 
+
+Sitemap:	https://www.thetmj.org/sitemap/JPJSitemap/TMJ.xml 
+
+Sitemap:	https://www.jablm.acclmp.com/sitemap/JPJSitemap/JABLM.xml 
+
+Sitemap:	https://www.joaortho.com/sitemap/JPJSitemap/JOA.xml 
+
+Sitemap:	https://www.aijms.org/sitemap/JPJSitemap/AIJMS.xml 
+
+Sitemap:	https://www.cmhjhr.com/sitemap/JPJSitemap/CJHR.xml 
+
+Sitemap:	https://www.jhealthbiomedres.com/sitemap/JPJSitemap/JHBR.xml 
+
+Sitemap:	https://www.avash.org/sitemap/JPJSitemap/AVASH.xml 
+
+Sitemap:	https://www.johbr.com/sitemap/JPJSitemap/JOHBR.xml 
+
+Sitemap:	https://www.hppi.in/sitemap/JPJSitemap/HPPI.xml
+
+Sitemap:	https://www.ijcmd.com/sitemap/JPJSitemap/IJCMD.xml
+
+Sitemap:	https://www.annalsofip.com/sitemap/JPJSitemap/ANNALSOFIP.xml
+
+Sitemap:	https://www.pacsjournal.com/sitemap/JPJSitemap/JPACS.xml
+
+Sitemap:	https://www.gcsrj.com/sitemap/JPJSitemap/GCSRJ.xml
+
+Sitemap:	https://www.jactem.org/sitemap/JPJSitemap/JACTEM.xml
+
+Sitemap:	https://www.vjim.org/sitemap/JPJSitemap/VJIM.xml
+
+Sitemap:	https://www.apijcr.com/sitemap/JPJSitemap/APIJCR.xml
+
+Sitemap:	https://www.jcerebra.com/sitemap/JPJSitemap/CJNAN.xml
+
+Sitemap:	https://www.mhheartjournal.com/sitemap/JPJSitemap/MHJ.xml
+
+Sitemap:	https://www.ijbap.com/sitemap/JPJSitemap/IJBAP.xml
+
+Sitemap:	https://www.gjtmonline.com/sitemap/JPJSitemap/GJTM.xml
+
+Sitemap:	https://www.jotih.com/sitemap/JPJSitemap/JOTI.xml
+
+Sitemap:	 https://www.pmedjournal.com/sitemap/JPJSitemap/PMJ.xml
+
+
+
+

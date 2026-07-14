@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<decorators defaultdir="/decorators">
+	<excludes>
+		<pattern>/40*.jsp</pattern>
+		<pattern>/simpleCaptcha*</pattern>
+		<pattern>/validateCaptcha*</pattern>
+		<pattern>/downloadChapterPdfWithName*</pattern>
+		<pattern>/*ajax=true*</pattern>
+		<pattern>/struts/*</pattern>
+		<pattern>/resources/*</pattern>
+		<pattern>/pdfviewer/*</pattern>
+		<pattern>*/renderArticlePdf*</pattern>
+		<pattern>*/renderVideo*</pattern>
+		<pattern>*/downloadBookEpub*</pattern>
+		<pattern>*/validatePayment*</pattern>
+		<pattern>*/examResultSetBrowse*</pattern>
+		<pattern>*/saveNotesSetBrowse*</pattern>
+		<pattern>*/saveSearchSetBrowse*</pattern>
+		<pattern>*/bookMarksSetBrowse*</pattern>
+		<pattern>*/fetchBookReviewRatingBrowse*</pattern>
+		<pattern>*/fetchVideoRatingDetails*</pattern>
+		<pattern>*/fetchChapterRatingBrowse*</pattern>
+		<pattern>*/fetchFavouriteBooksBrowse*</pattern>
+		<pattern>*/fetchFavouriteVideosBrowse*</pattern>
+		<pattern>*/fetchFavouriteVideoAtlasBrowse*</pattern>
+		<pattern>*/fetchFavouriteCaseBrowse*</pattern>
+		<pattern>*/fetchFavouriteJournalBrowse*</pattern>
+		<pattern>*/ciplaUserFetch*</pattern>
+		<pattern>*/ciplaUserBookMarksSetBrowse*</pattern>
+		<pattern>*/renderJournalVideo*</pattern>
+		<pattern>*/error*.jsp</pattern>
+		<pattern>*/dataAccessFailure*</pattern>
+		<pattern>*/mostViewed*</pattern>
+		<pattern>*/fetchIssueByJournalIdAndVolumeId*</pattern>
+		<pattern>*/fetchArticleByIssueNumber*</pattern>
+		<pattern>*/onlineFirstArticles*</pattern>
+		<pattern>*/prePublishArticles*</pattern>
+		<pattern>*/pendingDetails*</pattern>
+		<pattern>*/getCityList/*</pattern>
+		<pattern>*/fetchDocumentTypeCount*</pattern>
+		<pattern>*/fetchBookTypeCount*</pattern>	
+		<pattern>*/fetchPubYearCount*</pattern>
+		<pattern>*/fetchSubjectCategoryCount*</pattern>
+		<pattern>*/fetchSubjectCount*</pattern>
+		<pattern>*/fetchAuthorCount*</pattern>
+		<pattern>*/fetchSubscriptionContentCount*</pattern>
+		<pattern>*/guidermNews*</pattern>
+		<pattern>*/recentNews*</pattern>
+				
+	</excludes>
+
+	<decorator name="auths" page="exclude.jsp">
+		<pattern>*/authenticate*</pattern>
+		<pattern>*/signup*</pattern>
+		<pattern>*/saveSignup*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+	</decorator>
+
+	<decorator name="fullHtmlText" page="fullHtmlTextPageLayout.jsp">
+		<pattern>*/fullHtmlText*</pattern>
+	</decorator>
+	<decorator name="homePage" page="homePageLayout.jsp">
+		<pattern>*/home*</pattern>
+		<pattern>*/aheadOfPrintArticlesBrowse*</pattern>
+	</decorator>
+	<decorator name="ehomePage" page="eHomePageLayout.jsp">
+		<pattern>*/eHome*</pattern>
+	</decorator>
+	<decorator name="noCategoryPage" page="noCategoryPageLayout.jsp">
+		<pattern>*/speciality*</pattern>
+		<pattern>*/caseSpecialities*</pattern>
+		<pattern>*/oscesSpecialities*</pattern>
+		<pattern>*/partners*</pattern>
+		<pattern>*/librarian*</pattern>
+		<pattern>*/mcqs*</pattern>
+		<pattern>*/contactUs*</pattern>
+		<pattern>*/freeTrial*</pattern>
+		<pattern>*/events*</pattern>
+		<pattern>*/eAlert*</pattern>
+		<pattern>*/recommendations*</pattern>
+		<pattern>*/staticContentDisplay*</pattern>
+		<pattern>*/contentList*</pattern>
+		<pattern>*/forgotPasswordAction*</pattern>
+		<pattern>*/forgotPassword*</pattern>
+		<pattern>*/myAccount*</pattern>
+		<pattern>*/examInstructions*</pattern>
+		<pattern>*/institutesExamInstructions*</pattern>
+		<pattern>*/quesSelection*</pattern>
+		<pattern>*/caseList*</pattern>
+		<pattern>*/oscesList*</pattern>		
+		<pattern>*/caseDetail*</pattern>
+		<pattern>*/oscesDetail*</pattern>
+		<pattern>*/archiveAllArticle*</pattern>
+		<pattern>*/jaypeeAccessstatsArticles*</pattern>
+		<pattern>*/ciplaPagePublicationArticles*</pattern>
+		<pattern>*/jaypeePublicationArticles*</pattern>
+		<pattern>*/jaypeeEditorialBoard*</pattern>
+		
+		<!-- <pattern>*/lockedJournalVideo*</pattern> -->
+		
+	</decorator>
+	
+	<decorator name="mcqExamLayout" page="mcqExamLayout.jsp">
+		<pattern>*/mcqQuestion*</pattern>
+		<pattern>*/institutesMcqQuestion*</pattern>
+		<pattern>*/mcqExamResult*</pattern>
+	</decorator>
+	<decorator name="journalHomeLayout" page="journalHomeLayout.jsp">
+		<pattern>*/journalHome*</pattern>
+		<pattern>*/publications*</pattern>
+		<pattern>/upcomingConference*</pattern>
+		<pattern>/searchByBrowse*</pattern>
+		<pattern>/journalHomeStaticPageContent*</pattern>
+		<pattern>/journalEAlertSignUp*</pattern>
+		<pattern>*/addArtifactToCart*</pattern>
+		<pattern>*/confirmOrderDetails*</pattern>
+         	<pattern>*/abstractArticleContentBrowse*</pattern>
+		
+		
+	</decorator>
+
+	<decorator name="journalHeaderLayout" page="journalHeaderLayout.jsp">
+		<pattern>*/journalStaticPage*</pattern>
+		<pattern>*/editorialBoard*</pattern>
+		<pattern>*/manuscriptTrack*</pattern>
+		<pattern>*/invoice*</pattern>
+		<pattern>*/reprints*</pattern>
+		<pattern>*/rights*</pattern>
+		<pattern>*/publicationDetails*</pattern>
+		<pattern>*/publicationArticles*</pattern>
+		<pattern>*/purchaseForm*</pattern>
+		<pattern>*/publicationOnlineArticles*</pattern>
+		<pattern>*/archiveArticle*</pattern>
+		<pattern>*/mostDownloadedArticles*</pattern>
+		<pattern>*/subscribeJournal*</pattern>
+		<pattern>*/showCart*</pattern>
+		<pattern>/searchJournalAction*</pattern>
+		<pattern>*/ciplaPublicationArticles*</pattern>
+		<pattern>*/addArtifactToCart*</pattern>
+		<pattern>*/aheadOfPrintArticles*</pattern>
+		<pattern>*/journalRelatedVideoDetails*</pattern>
+		<pattern>*/accessstatsArticles*</pattern>
+		<pattern>*/journalVideoDetails*</pattern>
+		<pattern>*/onlineFirstArticles*</pattern>
+		<pattern>*/prePublishArticles*</pattern>
+		<pattern>*/pendingDetails*</pattern>
+		<pattern>*/confirmOrderDetails*</pattern>
+		<pattern>*/confirmOrderMail*</pattern>
+		<pattern>*/removeArtifactToCart*</pattern>
+		<pattern>*/articleBoard*</pattern>
+		<pattern>*/abstractArticleContentBrowse*</pattern>
+	</decorator>
+
+	<decorator name="articleLayout" page="articleLayout.jsp">
+		<pattern>*/renderArticle*</pattern>
+		<pattern>*/showMetrics*</pattern>
+	</decorator>
+
+	<decorator name="contactUsLayout" page="contactUsLayout.jsp">
+		<pattern>*/journalContactUs*</pattern>
+	</decorator>
+	
+	<decorator name="chapterLayout" page="chapterReaderLayout.jsp">
+		<pattern>*/chapterReader*</pattern>
+		<pattern>*/ciplaChapterReader*</pattern>
+	</decorator>
+ 	
+	<decorator name="pdfViewer" page="pdfViewerLayout.jsp">
+		<pattern>*/pdfReader*</pattern>
+		<pattern>*/articlePdfReader*</pattern>
+		<pattern>*/renderSearchArticlePdfReader*</pattern>
+	</decorator>
+	
+	<decorator name="ePubReader" page="ePubReaderLayout.jsp">
+		<pattern>*/ePubReader*</pattern>
+		
+	</decorator>
+
+	<decorator name="videoPlayer" page="videoPlayerLayout.jsp">
+		<pattern>*/videoDetails*</pattern>
+		<pattern>*/ciplaVideoDetails*</pattern>
+		<pattern>*/jaypeeJournalVideoDetails*</pattern>
+		<pattern>*/lockedJournalVideo*</pattern> <!-- SCHOLARSTOR-1115 -->
+		<pattern>*/ciplaJournalVideoDetails*</pattern>
+	</decorator>
+
+	<decorator name="searchLayout" page="searchLayout.jsp">
+		<pattern>*/searchAction*</pattern>
+		<pattern>*/booleanSearchResult*</pattern>
+		<pattern>*/advSearchAction*</pattern>
+		<pattern>*/advanceSearchResult*</pattern>
+		<pattern>*/filterSearch*</pattern>
+		<pattern>*/ciplaSearch*</pattern>
+		<pattern>*/abstractArticleContentBrowse*</pattern>
+	</decorator>
+	<decorator  name="subscriptionContent" page="subscriptionContentLayout.jsp">
+		<pattern>*/subscribedContent*</pattern>
+		
+	</decorator>
+    <!-- <decorator name="commonLayout" page="layout.jsp">
+        <pattern>*/userSubscribe*</pattern>
+        <pattern>*/addToCart*</pattern>
+        <pattern>*/subscriptionAction*</pattern>
+        <pattern>*/subscriptionCountryAction*</pattern>
+        <pattern>*/subscriptionDurationAction*</pattern>
+		<pattern>*/deleteFromCart*</pattern>
+		<pattern>*/secureCheckOut*</pattern>
+		<pattern>*/mySubscriptions*</pattern>
+		<pattern>*/makePayment*</pattern>
+		<pattern>*/redirectToPaymentGateway*</pattern>
+		<pattern>*/showCart*</pattern>
+		<pattern>*/showSubscriptions*</pattern>
+		<pattern>*/showOrders*</pattern>
+		<pattern>*/showOrderDetail*</pattern>
+		<pattern>*/showStaticContent*</pattern>
+    </decorator> -->
+
+	<decorator name="ciplaMedLayout" page="ciplaMedLayout.jsp">
+
+	</decorator>
+	<!-- <decorator name="ciplaNoCategoryPage" page="ciplaNoCategory.jsp">
+		<pattern>*/ciplaMcqs*</pattern>
+		<pattern>*/ciplaQuesSelection*</pattern>
+		<pattern>*/ciplaCaseSpecialities*</pattern>
+		<pattern>*/ciplaUserExamInstructions*</pattern>
+		<pattern>*/ciplaUserAccount*</pattern>
+		<pattern>*/ciplaBooks*</pattern>
+		<pattern>*/ciplaJournals*</pattern>
+		<pattern>*/ciplaVideoes*</pattern>
+		<pattern>*/ciplaVideoListings*</pattern>
+		<pattern>*/ciplaUserReloadMyAccount*</pattern>
+		<pattern>*/ciplaSpeciality*</pattern>
+		<pattern>*/ciplaUserAccount*</pattern>
+		<pattern>*/ciplaUserSubscribedContent*</pattern>
+		<pattern>*/ciplaContactUs*</pattern>
+		<pattern>*/ciplaEAlert*</pattern>
+		<pattern>*/ciplaCaseList*</pattern>
+		<pattern>*/ciplaCaseBrowse*</pattern>
+		<pattern>*/ciplaHome*</pattern>
+		<pattern>*/ciplaMyPage*</pattern>
+		<pattern>*/ciplaMcqQuestion*</pattern>
+		<pattern>*/ciplaMcqExamResult*</pattern>
+		<pattern>*/ciplaVideoAtlas*</pattern>
+		<pattern>*/ciplaSubscribedContent*</pattern>
+		<pattern>*/ciplaBrowseJournal*</pattern>
+		<pattern>*/ciplaImageBank*</pattern>
+		<patter>*/browseCiplaImageBank*</patter>
+		
+
+	 </decorator> -->
+    <decorator name="emedicineLayout" page="emedicineLayout.jsp">
+		<pattern>*/eMedicine*</pattern>
+	</decorator>
+	
+	<decorator name="default" page="default.jsp">
+		<pattern>/*</pattern>
+	</decorator>
+
+	<decorator name="bookLayout" page="bookReaderLayout.jsp">
+		<pattern>*/bookDetails*</pattern>
+		<pattern>*/ciplaBooksDetail*</pattern>
+		<!-- <pattern>*/videoAtlasDetails*</pattern>
+		<pattern>*/ciplaVideoAtlasDetails*</pattern> -->
+	</decorator>
+	
+	<decorator name="ciplaCaseLayout" page="ciplaCaseLayout.jsp">
+		<pattern>*/ciplaCaseDetails*</pattern>
+	</decorator>
+	
+	<decorator name="sunPharmaLayout" page="sunPharmaLayout.jsp">
+		
+	</decorator>
+	<decorator name="sunPharmaNoCategoryPage" page="sunPharmaNoCategory.jsp">
+		<pattern>*/sunPharmaHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerification*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/sunPharmaContent*</pattern>
+		<pattern>*/sunPharmaContact*</pattern>
+		<pattern>*/sunpharmaForgotPassword*</pattern>
+		<pattern>*/sunpharmaForgotPasswordAction*</pattern>
+	</decorator>
+	<decorator name="entPharmaNoCategoryPage" page="entPharmaNoCategory.jsp">
+		<pattern>*/entPharmaHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerificationEnt*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/entPharmaContent*</pattern>
+		<pattern>*/entPharmaContact*</pattern>
+		<pattern>*/entPharmaDisclaimer*</pattern>
+		<pattern>*/entpharmaForgotPassword*</pattern>
+		<pattern>*/entpharmaForgotPasswordAction*</pattern>
+	</decorator>
+	<decorator name="organsPharmaNoCategoryPage" page="organPharmaNoCategory.jsp">
+		<pattern>*/organsPharmaHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerificationOrgans*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/organsPharmaContent*</pattern>
+		<pattern>*/organsPharmaContact*</pattern>
+		<pattern>*/organspharmaForgotPassword*</pattern>
+		<pattern>*/organspharmaForgotPasswordAction*</pattern>
+	</decorator>
+	<decorator name="orthoPharmaNoCategoryPage" page="orthoPharmaNoCategory.jsp">
+		<pattern>*/orthoPharmaHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerificationOrtho*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/orthoPharmaContent*</pattern>
+		<pattern>*/orthoPharmaContact*</pattern>
+		<pattern>*/orthopharmaForgotPassword*</pattern>
+		<pattern>*/orthopharmaForgotPasswordAction*</pattern>
+	</decorator>
+
+	<decorator name="iMedicineNoCategoryPage" page="iMedicineNoCategory.jsp">
+		<pattern>*/iMedicineHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerificationIMedi*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/iMedicineViewContent*</pattern>
+		<pattern>*/iMedicineContact*</pattern>
+		<pattern>*/imedicineForgotPassword*</pattern>
+		<pattern>*/imedicineForgotPasswordAction*</pattern>
+	</decorator>
+	<decorator name="obgynPharmaNoCategoryPage" page="obgynPharmaNoCategory.jsp">
+		<pattern>*/obgynPharmaHome*</pattern>
+		<pattern>*/register*</pattern>
+		<pattern>*/redeemCoupenVerificationObgyn*</pattern>
+		<pattern>*/saveRegistration*</pattern>
+		<pattern>*/obgynPharmaContent*</pattern>
+		<pattern>*/obgynPharmaContact*</pattern>
+		<pattern>*/obgynPharmaDisclaimer*</pattern>
+		<pattern>*/obgynpharmaForgotPassword*</pattern>
+		<pattern>*/obgynpharmaForgotPasswordAction*</pattern>
+		<pattern>*/privacy-Policy*</pattern>
+		<pattern>*/termAndCondition*</pattern>
+	</decorator>
+	<decorator name="articlePdfReaderLayout" page="articlePdfReaderLayout.jsp">
+		<pattern>*/browseJournal*</pattern>
+		<pattern>*/articleAbstract*</pattern>
+		
+	</decorator>
+	<decorator name="guidermLayoutPage" page="guidermLayout.jsp">
+		<pattern>*/guidermHome*</pattern>
+		<!-- <pattern>*/guidermRedeemCoupenVerification*</pattern> -->
+		<pattern>*/saveGuiRegistration*</pattern>
+		<pattern>*/redeemCoupenVerificationGuid*</pattern>
+		<pattern>*/abc*</pattern>
+		<pattern>*/getNewsById*</pattern>
+		<pattern>*/api/searchNewsFullText/{searchText}*</pattern>
+		<pattern>*/guidermCopyright*</pattern>
+		<pattern>*/guidermForgotPassword*</pattern>
+		<pattern>*/guidermForgotPasswordAction*</pattern>
+	</decorator>
+</decorators>
